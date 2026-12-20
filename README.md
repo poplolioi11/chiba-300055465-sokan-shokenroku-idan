@@ -2,13 +2,13 @@
 
 寬延元年（1748），朝鮮通信使訪日時，兩地醫者與文人如何透過漢字交談？千葉大學藏《桑韓鏘鏗錄醫譚》三冊收錄這次往來的書信、筆談與唱和。上冊目次列出參與者和醫談題目，下冊可讀到溫泉、小兒養育等問答。研究者可以對照署名、書信和答語，追查同一話題在交流中的用字。
 
-三冊 72 幅均可定位原圖，提供逐欄本、漢文閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。兩份獨立 AI 讀稿經逐欄回圖裁定，附校訂紀錄。疑讀另標，未經人工全文校訂。
+三冊 72 幅均可定位原圖，提供逐欄本、漢文閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。兩份獨立 AI 讀稿經逐欄回圖裁定，另回查重複頓點與返點。疑讀另標，未經人工全文校訂。
 
 Sōkan shōkenroku idan records exchanges between Japanese scholars and members of the 1748 Joseon embassy to Japan. The three volumes at Chiba University preserve letters, conversations in written Chinese and exchanged poems. A list of participants and topics in the first volume leads to medical dialogues in the third, including questions about hot springs and childcare. Names and signatures link the correspondence to the exchanges.
 
 All 72 frames link to their images. The release includes column and reading editions in TXT, JSON, TSV, TEI XML and PDF. Two independent AI readings checked against the image, with a decision log. Doubtful readings are marked. No full human collation.
 
-**v0.2.0** · [本版下載](https://github.com/poplolioi11/chiba-300055465-sokan-shokenroku-idan/releases/tag/v0.2.0) · [書誌](https://kokusho.nijl.ac.jp/biblio/300055465) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300055465/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300055465-sokan-shokenroku-idan)
+**v0.2.1** · [本版下載](https://github.com/poplolioi11/chiba-300055465-sokan-shokenroku-idan/releases/tag/v0.2.1) · [書誌](https://kokusho.nijl.ac.jp/biblio/300055465) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300055465/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300055465-sokan-shokenroku-idan)
 
 ## 閱讀與查證 · Reading and verification
 
@@ -17,6 +17,7 @@ All 72 frames link to their images. The release includes column and reading edit
 [閱讀 PDF](reading.pdf)　[純文字](reading.txt)　[逐欄本](columns.txt)　[原圖索引](frames.tsv)
 
 - 上冊自 003 扉頁起，009 有人名目次，011 左面和 012 右面為醫談目次。卷上、卷中、卷下正文分別見 012 左、026 左、051 左。057 左起醫譚，069 有刊記與跋。
+- v0.2.1 按原圖修正 10 幅的 13 處重複頓點和 1 處重複返點。校記依 fromVersion、toVersion 分輪，先查 0.1.0 → 0.2.0，再查 0.2.0 → 0.2.1。後一輪為定點回查。
 - 053R03 的「⿱般車」以表意文字描述序列記一個上般下車的字。三個碼位對應一個字位，暫未定讀。金問、活答等小框在閱讀本中合寫於圓括號。
 - 070 和 071 為同一開的兩次拍攝。逐欄本及原圖索引保留兩幅，閱讀本略去 071。011 左的醫談目次依上下段分讀，痼積接在瘰癧之後。013R06 兩個方框、015L01 一個方框為原刻空框，在 TEI 以 g 標出，未計入未辨。
 
@@ -26,7 +27,7 @@ In 053R03 the three-character sequence ⿱般車 describes one unresolved glyph.
 
 - [版面索引](regions.tsv) 列各幅的圖像區域。x、y 自左上起算，w、h 為寬及高，按 view_width、view_height 與原圖尺寸的比例換算。observed_index 為獨立版面觀察順序。邊界是估計值。
 - The region index gives estimated rectangles in pixels on scaled views. It does not supply individual character coordinates.
-- [small-text.tsv](small-text.tsv) 列 3561 段小字及訓讀標記。start、end 以逐欄原字串 Unicode 碼位從零起算，含括號，終點不含。depth 1 為最外層，2 為其內的註記。欄內位置與讀序不推定為單字座標。獨立於括號外的返點仍在逐欄本，可按欄內字元直接定位。
+- [small-text.tsv](small-text.tsv) 列 3560 段小字及訓讀標記。start、end 以逐欄原字串 Unicode 碼位從零起算，含括號，終點不含。depth 1 為最外層，2 為其內的註記。欄內位置與讀序不推定為單字座標。獨立於括號外的返點仍在逐欄本，可按欄內字元直接定位。
 
 ## 檔案與限制 · Files and limitations
 
@@ -41,12 +42,12 @@ In 053R03 the three-character sequence ⿱般車 describes one unresolved glyph.
 
 ## Notes
 
-<p>千葉大學藏 81582–81584。館目題「桑韓鏘鏗録医譚」，扉頁大題「桑韓鏘鏗錄」。第 070、071 幅為同一開的兩次拍攝。逐欄本保留兩幅，閱讀本以第 070 幅為主。原圖不隨附。僅供歷史研究。</p><p>Chiba University Library, Inohana Branch, 81582–81584. Source DOI 10.20730/300055465. The catalogue title includes the medical section. Frames 070 and 071 show the same opening. Both remain in the column edition and only 070 is read in sequence. No source scans are distributed. For historical research.</p>
+<p>本次另據原圖訂正 13 處重複頓點及 1 處重複返點。千葉大學藏 81582–81584。館目題「桑韓鏘鏗録医譚」，扉頁大題「桑韓鏘鏗錄」。第 070、071 幅為同一開的兩次拍攝。逐欄本保留兩幅，閱讀本以第 070 幅為主。原圖不隨附。僅供歷史研究。</p><p>Chiba University Library, Inohana Branch, 81582–81584. This patch removes thirteen duplicated punctuation marks and one repeated reading mark. Source DOI 10.20730/300055465. The catalogue title includes the medical section. Frames 070 and 071 show the same opening. Both remain in the column edition and only 070 is read in sequence. No source scans are distributed. For historical research.</p>
 
 無人工全文雙校、專家審定或準確率測量。字形以可編碼近似形式表達。影像與私人工作檔未附，未提供完整重跑流程。Independent AI readings may share errors. No expert certification, accuracy estimate or complete reproduction workflow is provided.
 
 ## 引用和訂正 · Citation and corrections
 
-曲宸宇（Chen-Yu Chu）整理。Chu, Chen-Yu (2026). *《桑韓鏘鏗錄醫譚》三冊（寬延元年刊，千葉大學附屬圖書館亥鼻分館，國書 300055465） / Sōkan shōkenroku idan — Medical Dialogues and Literary Exchanges with the Joseon Embassy to Japan (1748)*. v0.2.0. GitHub. https://github.com/poplolioi11/chiba-300055465-sokan-shokenroku-idan/releases/tag/v0.2.0
+曲宸宇（Chen-Yu Chu）整理。Chu, Chen-Yu (2026). *《桑韓鏘鏗錄醫譚》三冊（寬延元年刊，千葉大學附屬圖書館亥鼻分館，國書 300055465） / Sōkan shōkenroku idan — Medical Dialogues and Literary Exchanges with the Joseon Embassy to Japan (1748)*. v0.2.1. GitHub. https://github.com/poplolioi11/chiba-300055465-sokan-shokenroku-idan/releases/tag/v0.2.1
 
 請透過 [GitHub Issues](https://github.com/poplolioi11/chiba-300055465-sokan-shokenroku-idan/issues) 提供版本、幅欄、現讀、建議讀法與原圖依據。Use the version URL and column ID to report a correction. See [rights](LICENSE.md).
