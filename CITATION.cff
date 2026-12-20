@@ -1,0 +1,52 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite this version of the dataset.",
+  "type": "dataset",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "title": "《桑韓鏘鏗錄醫譚》三冊（寬延元年刊，千葉大學附屬圖書館亥鼻分館，國書 300055465） / Sōkan shōkenroku idan — Medical Dialogues and Literary Exchanges with the Joseon Embassy to Japan (1748)",
+  "url": "https://github.com/poplolioi11/chiba-300055465-sokan-shokenroku-idan/releases/tag/v0.1.0",
+  "version": "0.1.0",
+  "date-released": "2026-12-20",
+  "keywords": [
+    "醫學史",
+    "History of medicine",
+    "東亞醫學史",
+    "History of East Asian medicine",
+    "日本醫學史",
+    "History of Japanese medicine",
+    "朝鮮醫學史",
+    "History of Korean medicine",
+    "朝鮮通信使",
+    "Joseon embassies to Japan",
+    "江戶時代",
+    "Edo period",
+    "日朝交流",
+    "Japan–Korea relations",
+    "醫學交流",
+    "Medical exchange",
+    "醫學問答",
+    "Medical dialogues",
+    "醫學術語",
+    "Medical terminology",
+    "漢文",
+    "Literary Chinese",
+    "漢文訓讀",
+    "Kanbun kundoku",
+    "筆談",
+    "Brush talk",
+    "漢詩",
+    "Classical Chinese poetry",
+    "數位人文",
+    "Digital humanities",
+    "桑韓鏘鏗錄",
+    "Sōkan shōkenroku"
+  ],
+  "repository-code": "https://github.com/poplolioi11/chiba-300055465-sokan-shokenroku-idan",
+  "license": "CC-BY-4.0"
+}

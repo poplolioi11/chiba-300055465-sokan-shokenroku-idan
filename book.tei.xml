@@ -1,0 +1,1215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《桑韓鏘鏗錄醫譚》三冊（寬延元年刊，千葉大學附屬圖書館亥鼻分館，國書 300055465） / Sōkan shōkenroku idan — Medical Dialogues and Literary Exchanges with the Joseon Embassy to Japan (1748)</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300055465-sokan-shokenroku-idan/releases/tag/v0.1.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「桑韓鏘鏗録医譚」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055465">81582–81584</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>〖 〗為暫讀，□ 為未辨或原刻方框。逐欄本以〔 〕標小字與訓點，以｜隔雙行。閱讀本保留可辨的句讀及夾注，省去旁訓，不補現代標點。 ab represents a contents entry or vertical column. Small type is encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text><body><div><head>桑韓鏘鏗錄醫譚</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/0"/>
+<pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/1"/>
+<pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/2"/>
+<ab xml:id="c003R01" type="column" n="R01">十三家唱和筆語尺牘醫談</ab>
+<ab xml:id="c003R02" type="column" n="R02"><hi rend="small">桑｜韓</hi>鏘鏗錄</ab>
+<ab xml:id="c003R03" type="column" n="R03">平安　書林廣文堂藏</ab>
+<ab xml:id="c003L01" type="label" n="L01">桑韓鏘鏗錄序</ab>
+<ab xml:id="c003L02" type="column" n="L02">丙戌<hi rend="small">ノ</hi>年</ab>
+<ab xml:id="c003L03" type="column" n="L03">國家受<hi rend="small">ケレ</hi>圖<hi rend="small">ヲ</hi>。越<hi rend="small">コユルコト</hi>三年。韓使修<hi rend="small">レ</hi>甲苧之<hi rend="small">若</hi>好</ab>
+<ab xml:id="c003L04" type="column" n="L04">于<hi rend="small">ハク</hi>人來聘<hi rend="small">ス</hi>。所<hi rend="small">ノレ</hi>過<hi rend="small">ル</hi>邦國。掃<hi rend="small">レ</hi>轍<hi rend="small">ヲ</hi>供<hi rend="small">ニ</hi>給<hi rend="small">シ</hi>珍</ab>
+<ab xml:id="c003L05" type="column" n="L05">羞<hi rend="small">ヲ一</hi>。各<hi rend="small">々</hi>賦<hi rend="small">セレ</hi>詩<hi rend="small">ヲ</hi>以<hi rend="small">テ</hi>代<hi rend="small">ツトニ</hi>康衢之三<hi rend="small">ニ一</hi>云<hi rend="small">フ</hi>。一</ab>
+<ab xml:id="c003L06" type="column" n="L06">日刋刻氏袖<hi rend="small">ニシニ</hi>又桑韓鏘鏗錄<hi rend="small">ト云</hi>者<hi rend="small">ヲ一</hi>來<hi rend="small">テ</hi>。</ab>
+<ab xml:id="c003L07" type="column" n="L07">屬<hi rend="small">スニ</hi>余<hi rend="small">ニ</hi>序<hi rend="small">ヲ一</hi>。蓋<hi rend="small">シ</hi>其之諸君子。贈<hi rend="small">ニ</hi>答<hi rend="small">スル</hi>韓</ab>
+<pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/3"/>
+<ab xml:id="c004R01" type="column" n="R01">人<hi rend="small">ニ一</hi>者也。乃笑<hi rend="small">テ</hi>曰<hi rend="small">ク</hi>。余非<hi rend="small">メニ</hi>高晏先生<hi rend="small">ニシテ</hi>而太</ab>
+<ab xml:id="c004R02" type="column" n="R02">冲<hi rend="small">カ</hi>之敎。自道<hi rend="small">ニヘシト</hi>之<hi rend="small">ヲ</hi>乎<hi rend="small">シムニ</hi>生<hi rend="small">ヲ一</hi>。且<hi rend="small">ツ</hi>諸君子皆</ab>
+<ab xml:id="c004R03" type="column" n="R03">無<hi rend="small">シニ</hi>一面之切於不佞<hi rend="small">ニ一</hi>。何<hi rend="small">ソ</hi>令<hi rend="small">メシメン下ニ</hi>不佞<hi rend="small">ヲ一</hi>汚<hi rend="small">サ</hi></ab>
+<ab xml:id="c004R04" type="column" n="R04">其重<hi rend="small">キヲ一</hi>。一再辭<hi rend="small">ス</hi>焉。不<hi rend="small">レ</hi>可<hi rend="small">キカ</hi>。余顧<hi rend="small">フニ</hi>此編無</ab>
+<ab xml:id="c004R05" type="column" n="R05">足<hi rend="small">リ三</hi>以<hi rend="small">テ</hi>觀<hi rend="small">ルニ二</hi>王者之盛<hi rend="small">ヲ一</hi>。亦足<hi rend="small">ル三</hi>以<hi rend="small">テ</hi>覩<hi rend="small">ルニ二</hi>徂徠</ab>
+<ab xml:id="c004R06" type="column" n="R06">先生之化<hi rend="small">ヲ一</hi>。斯<hi rend="small">ノ</hi>二<hi rend="small">ツノ</hi>者<hi rend="small">ハ</hi>吾<hi rend="small">カ</hi>所<hi rend="small">ニ</hi>樂<hi rend="small">テ</hi>言<hi rend="small">フ一</hi>也。昔<hi rend="small">シ</hi></ab>
+<ab xml:id="c004R07" type="column" n="R07">天朝之式<hi rend="small">ミサカリニ</hi>有<hi rend="small">ヤレ</hi>德也。文敎敷<hi rend="small">ニ</hi>四海<hi rend="small">ニ一</hi>。聖</ab>
+<ab xml:id="c004L01" type="column" n="L01">主賢相之倫<hi rend="small">。</hi>宣<hi rend="small">ノ</hi>音鏘鏗<hi rend="small">トメ</hi>。伯仲<hi rend="small">スニ</hi></ab>
+<ab xml:id="c004L02" type="column" n="L02">唐人<hi rend="small">ニ一</hi>。泰康離<hi rend="small">ヨリ</hi>而<hi rend="small">メ</hi>後。搢紳之士。載<hi rend="small">ニ</hi>祀<hi rend="small">シ</hi>於</ab>
+<ab xml:id="c004L03" type="column" n="L03">廟堂<hi rend="small">ニ一</hi>。奉<hi rend="small">メニ</hi>三尺<hi rend="small">ヲ一</hi>武斷<hi rend="small">ス</hi>。然<hi rend="small">ヤ</hi>及<hi rend="small">テニ</hi>室町之</ab>
+<ab xml:id="c004L04" type="column" n="L04">時。海内務<hi rend="small">テニ</hi>合從連橫<hi rend="small">ヲ一</hi>以<hi rend="small">テ三</hi>攻伐<hi rend="small">ヲ一</hi>爲<hi rend="small">レ</hi>賢。</ab>
+<ab xml:id="c004L05" type="column" n="L05">目不<hi rend="small">ルレ</hi>識<hi rend="small">ニ</hi>一丁<hi rend="small">ヲ一</hi>者。比<hi rend="small">ハメ</hi>皆是<hi rend="small">ナリ</hi>也。自<hi rend="small">ニ</hi></ab>
+<ab xml:id="c004L06" type="column" n="L06">神祖奄<hi rend="small">ニ</hi>海内<hi rend="small">一</hi>。甲不<hi rend="small">レ</hi>解<hi rend="small">カレ</hi>冑<hi rend="small">ヲ</hi>。兵不<hi rend="small">ルハレ</hi>解<hi rend="small">カレ</hi>刃<hi rend="small">ヲ</hi>。</ab>
+<ab xml:id="c004L07" type="column" n="L07">慶雍之化。卓<hi rend="small">ニ</hi>越上古<hi rend="small">ヲ一</hi>。於<hi rend="small">テレ</hi>是<hi rend="small">ニ</hi>文敎</ab>
+<pb n="005" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/4"/>
+<ab xml:id="c005R01" type="column" n="R01">勃然<hi rend="small">トメ</hi>而興。家歌<hi rend="small">ニ</hi>習<hi rend="small">ヒ一</hi>人夕<hi rend="small">ニ</hi>誦<hi rend="small">ス</hi>。而<hi rend="small">メ</hi>學術之</ab>
+<ab xml:id="c005R02" type="column" n="R02">間。未<hi rend="small">タレ</hi>得<hi rend="small">スニ</hi>學<hi rend="small">フレ</hi>之<hi rend="small">ヲ</hi>者<hi rend="small">ヲ一</hi>。蓋<hi rend="small">シ</hi>自<hi rend="small">リニ</hi>爲<hi rend="small">ス</hi>學術<hi rend="small">ヲ一</hi>。所<hi rend="small">謂ナルハ</hi></ab>
+<ab xml:id="c005R03" type="column" n="R03">名卑<hi rend="small">トメ</hi>取<hi rend="small">ニ</hi>法<hi rend="small">ヲ</hi>宋人<hi rend="small">ニ一</hi>。而<hi rend="small">メ</hi>此磋之乎<hi rend="small">トメ</hi>奴隸</ab>
+<ab xml:id="c005R04" type="column" n="R04">雞黃<hi rend="small">ニ一</hi>。投<hi rend="small">スレハニ</hi>後學者<hi rend="small">ニ一</hi>。唯是割烹一</ab>
+<ab xml:id="c005R05" type="column" n="R05">味<hi rend="small">ノミ</hi>而已。未<hi rend="small">タレ</hi>足<hi rend="small">ス三</hi>以<hi rend="small">テ</hi>鳴<hi rend="small">スニ二</hi>國家之盛<hi rend="small">一</hi>。</ab>
+<ab xml:id="c005R06" type="column" n="R06">令也。汚<hi rend="small">シトレ</hi>化<hi rend="small">ヲ</hi>如<hi rend="small">クレ</hi>此矣<hi rend="small">レ</hi>哉<hi rend="small">ナリ</hi>。文敎如<hi rend="small">キハレ</hi>彼<hi rend="small">カ</hi></ab>
+<ab xml:id="c005R07" type="column" n="R07">變<hi rend="small">レ</hi>鄙欲<hi rend="small">シ</hi>也。此<hi rend="small">レ</hi>何<hi rend="small">ソ</hi>異<hi rend="small">ナランヤ三</hi>子游之譏<hi rend="small">ルニ二</hi>仲尼</ab>
+<ab xml:id="c005L01" type="column" n="L01">之門<hi rend="small">ニ一</hi>哉<hi rend="small">ヤ</hi>。及<hi rend="small">テニ</hi>徂徠先生興<hi rend="small">ルニ一</hi>。文章之士</ab>
+<ab xml:id="c005L02" type="column" n="L02">革<hi rend="small">ムレ</hi>面<hi rend="small">ヲ</hi>。祇<hi rend="small">ニ</hi>少陵<hi rend="small">ヲ一</hi>。好<hi rend="small">スニ</hi>青蓮<hi rend="small">ヲ一</hi>。而又童子<hi rend="small">モ</hi></ab>
+<ab xml:id="c005L03" type="column" n="L03">率<hi rend="small">ヰテレ</hi>道<hi rend="small">ヲニ</hi>大唐<hi rend="small">ヨリ一</hi>而<hi rend="small">メ</hi>不<hi rend="small">レ</hi>去。是以<hi rend="small">テ</hi>此已<hi rend="small">ニ</hi>鏘鏗</ab>
+<ab xml:id="c005L04" type="column" n="L04">乎<hi rend="small">トメ</hi>同<hi rend="small">スニ</hi>音<hi rend="small">ヲ</hi>大雅<hi rend="small">ニ一</hi>。此<hi rend="small">レ</hi>足<hi rend="small">ツテ三</hi>以<hi rend="small">テ</hi>鳴<hi rend="small">スニ二</hi>國家之</ab>
+<ab xml:id="c005L05" type="column" n="L05">盛<hi rend="small">ヲ一</hi>也。寧平之際。於<hi rend="small">テレ</hi>斯<hi rend="small">ニ</hi>爲<hi rend="small">スレ</hi>哉<hi rend="small">ナリト</hi>。夫文</ab>
+<ab xml:id="c005L06" type="column" n="L06">章之道。與<hi rend="small">トニ</hi>世運<hi rend="small">一</hi>興廢<hi rend="small">ス</hi>。斯<hi rend="small">ルキハニ</hi>之<hi rend="small">ヲ</hi>鑑<hi rend="small">ル</hi>貞</ab>
+<ab xml:id="c005L07" type="column" n="L07">觀<hi rend="small">ノ</hi>。野<hi rend="small">コトニニ</hi>緣<hi rend="small">レ</hi>木<hi rend="small">ニ</hi>求<hi rend="small">ルカレ</hi>魚<hi rend="small">ヲ</hi>也。薦賢令<hi rend="small">メ</hi>諸</ab>
+<pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/5"/>
+<ab xml:id="c006R01" type="column" n="R01">君子<hi rend="small">ヲ一</hi>生<hi rend="small">セ中</hi>之時<hi rend="small">ニ上</hi>。何<hi rend="small">ヲ</hi>以<hi rend="small">カ</hi>得<hi rend="small">ンヤ下</hi>謂<hi rend="small">メニ</hi>其才<hi rend="small">ヲ一</hi>而翺翔<hi rend="small">中</hi></ab>
+<ab xml:id="c006R02" type="column" n="R02">于文章林<hi rend="small">ニ上</hi>。而唯碌々<hi rend="small">タル</hi>一武人而已。此編<hi rend="small">ヤ</hi></ab>
+<ab xml:id="c006R03" type="column" n="R03">也。不<hi rend="small">ンレ</hi>切<hi rend="small">ナニ</hi>於唐<hi rend="small">ヲ一</hi>如何。而在<hi rend="small">ニ</hi>唐調<hi rend="small">ニ一</hi>。譬<hi rend="small">ヘハニ</hi>諸<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c006R04" type="column" n="R04">草木<hi rend="small">ニ一</hi>。若臭味<hi rend="small">ナリ</hi>也。求<hi rend="small">ムルニ二</hi>之<hi rend="small">ヲ</hi>徂徠先生以</ab>
+<ab xml:id="c006R05" type="column" n="R05">前<hi rend="small">ニ一</hi>。其調未<hi rend="small">タレ</hi>嘗<hi rend="small">ス三</hi>視<hi rend="small">ニ</hi>如<hi rend="small">クナルレ</hi>此者<hi rend="small">ヲ一</hi>。俗之囿<hi rend="small">スルヤレ</hi>人<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c006R06" type="column" n="R06">如久<hi rend="small">シ</hi>矣。諸君子雖<hi rend="small">レ</hi>莫<hi rend="small">レ</hi>生<hi rend="small">セハニ</hi>其間<hi rend="small">ニ一</hi>。何<hi rend="small">ヲ</hi>以<hi rend="small">テカ</hi></ab>
+<ab xml:id="c006R07" type="column" n="R07">得<hi rend="small">ン下</hi>發<hi rend="small">シニ</hi>鏘鏗之音<hi rend="small">ヲ一</hi>臭<hi rend="small">中</hi>味<hi rend="small">スルヲ</hi>唐人<hi rend="small">ニ上</hi>。而唯碌<hi rend="small">タル</hi></ab>
+<ab xml:id="c006L01" type="column" n="L01">碌黃音而已。吾故<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>。足<hi rend="small">三</hi>以<hi rend="small">テ</hi>觀<hi rend="small">ルニ二</hi></ab>
+<ab xml:id="c006L02" type="column" n="L02">國家之盛<hi rend="small">ヲ一</hi>。亦足<hi rend="small">テ三</hi>以<hi rend="small">テ</hi>觀<hi rend="small">ルニ二</hi>徂徠先生之化<hi rend="small">ヲ一</hi>。</ab>
+<ab xml:id="c006L03" type="column" n="L03">斯二<hi rend="small">ツノ</hi>者<hi rend="small">ハ</hi>吾<hi rend="small">カ</hi>所<hi rend="small">ト二</hi>樂<hi rend="small">テ</hi>言<hi rend="small">フ一</hi>也。若<hi rend="small">シ三</hi>乃汚<hi rend="small">スハ二</hi>諸君子</ab>
+<ab xml:id="c006L04" type="column" n="L04">重<hi rend="small">ヲ一</hi>。則又何<hi rend="small">ソ</hi>辭<hi rend="small">セン</hi>焉</ab>
+<ab xml:id="c006L05" type="column" n="L05">寛延紀元戊辰閏十月</ab>
+<ab xml:id="c006L06" type="column" n="L06"><unclear>無</unclear>省原</ab>
+<pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/6"/>
+<ab xml:id="c007R01" type="column" n="R01">雲菴衣笠親實書</ab>
+<ab xml:id="c007L01" type="label" n="L01">桑韓鏘鏗錄醫譚序</ab>
+<ab xml:id="c007L02" type="column" n="L02">金峯百醫生、今茲<hi rend="small">ノ</hi>夏、於<hi rend="small">テニ</hi>浪花</ab>
+<ab xml:id="c007L03" type="column" n="L03">津邑<hi rend="small">ノ</hi>之精舍<hi rend="small">ニ一</hi>、所<hi rend="small">ノレ</hi>交<hi rend="small">ニ</hi>會<hi rend="small">スル</hi>于韓客<hi rend="small">ニ一</hi></ab>
+<ab xml:id="c007L04" type="column" n="L04">之筆話詩文、綴<hi rend="small">テ</hi>爲<hi rend="small">ニ</hi>一書<hi rend="small">ト一</hi>、号<hi rend="small">スニ</hi>桑</ab>
+<ab xml:id="c007L05" type="column" n="L05">韓鏘鏗錄<hi rend="small">ト一</hi>、夫、此<hi rend="small">ノ</hi>書<hi rend="small">ヤ</hi>也、百氏爲<hi rend="small">スルハニ</hi></ab>
+<pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/7"/>
+<ab xml:id="c008R01" type="column" n="R01">于活菴探玄松齋之輩<hi rend="small">ニ一</hi>、則論<hi rend="small">ニ</hi></ab>
+<ab xml:id="c008R02" type="column" n="R02">談<hi rend="small">シ</hi>於醫道<hi rend="small">ヲ一</hi>、遇<hi rend="small">フトキハニ</hi>于矩軒濟庵海</ab>
+<ab xml:id="c008R03" type="column" n="R03">皐之徒<hi rend="small">ニ一</hi>、則贈<hi rend="small">ニ</hi>答於詩文<hi rend="small">ヲ一</hi>、其筆戰<hi rend="small">ノ</hi></ab>
+<ab xml:id="c008R04" type="column" n="R04">之間、沛然<hi rend="small">トメ</hi>而乃猶有<hi rend="small">下</hi>欲<hi rend="small">スルニ</hi>破<hi rend="small">リレ</hi>堅<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c008R05" type="column" n="R05">拉<hi rend="small">クタカントレ</hi>強<hi rend="small">ヲ</hi>之勢<hi rend="small">上</hi>、其<hi rend="small">ノ</hi>猛又可<hi rend="small">シレ</hi>謂<hi rend="small">シツ</hi>焉、粤<hi rend="small">コヽニ</hi></ab>
+<ab xml:id="c008L01" type="column" n="L01">百氏、依<hi rend="small">テニ</hi>人<hi rend="small">ノ</hi>之求<hi rend="small">ニ一</hi>、令爲<hi rend="small">メニ</hi>梓刻<hi rend="small">一</hi>、而</ab>
+<ab xml:id="c008L02" type="column" n="L02">乞<hi rend="small">フニ</hi>予<hi rend="small">ニ</hi>序<hi rend="small">ヲレ</hi>、予前<hi rend="small">ニ</hi>爲<hi rend="small">ルニ</hi>　官舍<hi rend="small">ノ</hi>之吏</ab>
+<ab xml:id="c008L03" type="column" n="L03">務<hi rend="small">ト一</hi>、故<hi rend="small">ニ</hi>恒<hi rend="small">ニ</hi>見<hi rend="small">ニ</hi>聞<hi rend="small">スルトキハ</hi>於百氏<hi rend="small">ノ</hi>之筆話</ab>
+<ab xml:id="c008L04" type="column" n="L04">則以<hi rend="small">テニ一</hi>予<hi rend="small">カ</hi>言<hi rend="small">ヲ一</hi>謂<hi rend="small">ハンモレ</hi>序<hi rend="small">ト</hi>而<hi rend="small">メ</hi>爲<hi rend="small">カレ</hi>有<hi rend="small">リトレ</hi>由耶、</ab>
+<ab xml:id="c008L05" type="column" n="L05">寬延元戊辰季秋日奧軌同</ab>
+<pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/8"/>
+<ab xml:id="c009R01" type="column" n="R01">直敍題</ab>
+<ab xml:id="c009R02" type="column" n="R02">雲菴衣笠親賢恭書</ab>
+<ab xml:id="c009R03" type="column" n="R03">于平安服膺齋</ab>
+<ab xml:id="c009L01" type="label" n="L01">桑韓鏘鏗錄</ab>
+<ab xml:id="c009L02" type="column" n="L02">目次</ab>
+<ab xml:id="c009L03" type="column" n="L03">上卷</ab>
+<ab xml:id="c009L04" type="column" n="L04">南溟<hi rend="small">姓度會名末濟字巨川一字子楫号南溟｜大廟祠官見叙從四位下勢州山田人</hi></ab>
+<ab xml:id="c009L05" type="column" n="L05"><hi rend="small">唱和十二首</hi></ab>
+<ab xml:id="c009L06" type="column" n="L06">霽寰<hi rend="small">姓林名世榮稱丹下別号霽寰｜大廟祠官正五位下唱和四首疑問二件</hi></ab>
+<ab xml:id="c009L07" type="column" n="L07">霞窻<hi rend="small">姓篠名融字士達別号霞窻美濃州人｜士明篠先生弟也年十六</hi></ab>
+<ab xml:id="c009L08" type="column" n="L08"><hi rend="small">鳴海驛唱咏六首　大津驛唱咏五首｜浪華　送別二首</hi></ab>
+<pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/9"/>
+<ab xml:id="c010R01" type="column" n="R01">玉川<hi rend="small">姓股野名充美字才介別号玉川生年｜十九播州龍野儒臣龍溪先生之令子</hi></ab>
+<ab xml:id="c010R02" type="column" n="R02"><hi rend="small">也戊辰四月十八夜室津唱咏八首有｜七言古詩</hi></ab>
+<ab xml:id="c010R03" type="column" n="R03">中卷</ab>
+<ab xml:id="c010R04" type="column" n="R04">薰峒<hi rend="small">本多茶立大江州膳所茶亭贈答六月｜二十七日也書牘三件唱和十七首</hi></ab>
+<ab xml:id="c010R05" type="column" n="R05"><hi rend="small">附錄｜韓客湖上八景之作八首</hi></ab>
+<ab xml:id="c010R06" type="column" n="R06">南洲<hi rend="small">八住元迪江州膳所茶亭唱和｜五首</hi></ab>
+<ab xml:id="c010L01" type="column" n="L01">東湖<hi rend="small">松井長茂字原泉号東湖俗稱惣介｜江州茶亭贈答有書有傳有贊詩八首</hi></ab>
+<ab xml:id="c010L02" type="column" n="L02">翠栢<hi rend="small">姓北名春倫字子彝号翠柏五月四日｜大津唱和二首六月二十七日大津唱</hi></ab>
+<ab xml:id="c010L03" type="column" n="L03"><hi rend="small">咏三首</hi></ab>
+<ab xml:id="c010L04" type="column" n="L04">九松軒<hi rend="small">姓西河名翼字黎獻号九松軒｜尾張州人唱和共二十一首</hi></ab>
+<ab xml:id="c010L05" type="column" n="L05">幽篁軒<hi rend="small">姓西河名熙字亮采号幽篁軒｜尾張州人唱咏十首</hi></ab>
+<ab xml:id="c010L06" type="column" n="L06">下卷</ab>
+<pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/10"/>
+<ab xml:id="c011R01" type="column" n="R01">鷗鷺軒<hi rend="small">姓櫻井名養仙字見甫号鷗鷺軒</hi></ab>
+<ab xml:id="c011R02" type="column" n="R02">常山<hi rend="small">姓內山名祐之字中良　十左衛門｜筑後州柳川儒臣</hi></ab>
+<ab xml:id="c011L01" type="label" n="L01">桑韓鏘鏗錄醫談</ab>
+<ab xml:id="c011L02" type="column" n="L02">目次</ab>
+<ab xml:id="c011L03" type="column" n="L03">骨蒸　火動</ab>
+<ab xml:id="c011L04" type="column" n="L04">鼓脹　膈噎</ab>
+<ab xml:id="c011L05" type="column" n="L05">溫泉　癭瘤</ab>
+<ab xml:id="c011L06" type="column" n="L06">瘰癧　痼積　諸病多寡</ab>
+<ab xml:id="c011L07" type="column" n="L07">汗吐下方　平生保養服藥</ab>
+<ab xml:id="c011L08" type="column" n="L08">小兒養育　處劑兩目輕重</ab>
+<ab xml:id="c011L09" type="column" n="L09">分量　諸子同坐雜語</ab>
+<ab xml:id="c011L10" type="column" n="L10">人參製法　藥州<unclear>茲</unclear></ab>
+<pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/11"/>
+<ab xml:id="c012R01" type="column" n="R01"><unclear>泥</unclear>書三篇　詩六首</ab>
+<ab xml:id="c012L01" type="label" n="L01">桑韓鏘鏗錄卷之上</ab>
+<ab xml:id="c012L02" type="column" n="L02">奉<hi rend="small">レ</hi>請<hi rend="small">ニ</hi>朝鮮國學士矩軒朴公書記李柳李三公<hi rend="small">一</hi></ab>
+<ab xml:id="c012L03" type="column" n="L03">南溟</ab>
+<ab xml:id="c012L04" type="column" n="L04">邦好不<hi rend="small">レ</hi>渝<hi rend="small">カハラ</hi>、王吏無<hi rend="small">レ</hi>監<hi rend="small">モロイ</hi>、東都禮竣<hi rend="small">ニ</hi>、文旆西<hi rend="small">ニ</hi>旋<hi rend="small">ル</hi>、天扶<hi rend="small">ケテニ</hi>斯<hi rend="small">ノ</hi>文<hi rend="small">一</hi>、</ab>
+<ab xml:id="c012L05" type="column" n="L05">使皇實返、行李安穩、敬賀敬賀、實<hi rend="small">ニ</hi>兩國<hi rend="small">ノ</hi>之慶<hi rend="small">ナリ</hi>也、雖<hi rend="small">レ</hi>然<hi rend="small">ト</hi></ab>
+<ab xml:id="c012L06" type="column" n="L06">山海跋涉、觸<hi rend="small">レ</hi>寒<hi rend="small">ニ</hi>冒<hi rend="small">ルレ</hi>暑<hi rend="small">ヲ</hi>、賢勞萬狀、言<hi rend="small">フニレ</hi>之靡<hi rend="small">シレ</hi>聲<hi rend="small">ルヲ</hi>、不佞姓<hi rend="small">ハ</hi>度<hi rend="small">ハタ</hi></ab>
+<ab xml:id="c012L07" type="column" n="L07">會<hi rend="small">ライ</hi>名<hi rend="small">ハ</hi>未濟字<hi rend="small">ハ</hi>巨川号<hi rend="small">スニ</hi>南溟<hi rend="small">ト一</hi>、賴<hi rend="small">テニ</hi>祖先<hi rend="small">ノ</hi>之餘蔭<hi rend="small">ニ一</hi>、忝<hi rend="small">リ</hi>任<hi rend="small">シニ</hi></ab>
+<ab xml:id="c012L08" type="column" n="L08">大廟祠官<hi rend="small">ニ一</hi>、世々家<hi rend="small">スニ</hi>于勢州山田<hi rend="small">ニ一</hi>、<hi rend="small">圖書編、山田<hi rend="small">ヲ</hi>作<hi rend="small">ルニ</hi>腰大<hi rend="small">ニ一</hi>、蓋<hi rend="small">シ</hi>｜記<hi rend="small">スニ</hi>國音俗呼<hi rend="small">一</hi>也、</hi></ab>
+<ab xml:id="c012L09" type="column" n="L09">去<hi rend="small">ルヲレ</hi>此<hi rend="small">コヲ</hi>三百里強、前<hi rend="small">ニ</hi>聞<hi rend="small">テニ</hi>星軺渡跋<hi rend="small">スト一</hi>、方<hi rend="small">ニ</hi>切<hi rend="small">ニ</hi>封人<hi rend="small">ニ</hi>請見<hi rend="small">ノ</hi>之情<hi rend="small">ニ一</hi>、故<hi rend="small">ニ</hi></ab>
+<pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/12"/>
+<ab xml:id="c013R01" type="column" n="R01">先<hi rend="small">ツ</hi>來<hi rend="small">テニ</hi>于此<hi rend="small">ニ一</hi>、翹企<hi rend="small">キ</hi>有<hi rend="small">リレ</hi>日、今<hi rend="small">ヤ</hi>也、天賜<hi rend="small">リニ</hi>良緣<hi rend="small">ヲ一</hi>、得<hi rend="small">レ</hi>執謁<hi rend="small">スルヿヲ</hi>左右<hi rend="small">ニ一</hi>、惟</ab>
+<ab xml:id="c013R02" type="column" n="R02">懌曷<hi rend="small">ソ</hi>勝<hi rend="small">ン</hi>、敢<hi rend="small">テ</hi>問<hi rend="small">フ</hi>各位貴姓名登科<hi rend="small">ノ</hi>之年、惟冀<hi rend="small">クハ</hi>敎示<hi rend="small">セヨ</hi>則幸</ab>
+<ab xml:id="c013R03" type="column" n="R03">甚</ab>
+<ab xml:id="c013R04" type="column" n="R04">矩軒書<hi rend="small">メ</hi>曰<hi rend="small">ツ</hi>僕姓<hi rend="small">ハ</hi>朴名<hi rend="small">ハ</hi>敬行字<hi rend="small">ハ</hi>仁則号<hi rend="small">ス</hi>矩軒<hi rend="small">ト一</hi>、歷<hi rend="small">フニ</hi>官<hi rend="small">ヲ</hi>国子</ab>
+<ab xml:id="c013R05" type="column" n="R05">監典籍<hi rend="small">ニ一</hi></ab>
+<ab xml:id="c013R06" type="column" n="R06">濟菴書<hi rend="small">メ</hi>曰<hi rend="small">ク</hi>僕姓<hi rend="small">ハ</hi>李名<hi rend="small">ハ</hi>鳳煥字<hi rend="small">ハ</hi>聖章号<hi rend="small">ス</hi>濟菴<hi rend="small">ト一</hi>、<g type="printed-frame">□</g><g type="printed-frame">□</g>奉吏、</ab>
+<ab xml:id="c013R07" type="column" n="R07">以<hi rend="small">テニ</hi>上使書記<hi rend="small">ヲ一</hi>來<hi rend="small">ル</hi></ab>
+<ab xml:id="c013R08" type="column" n="R08">奉呈製述官矩軒朴公案下　南溟</ab>
+<ab xml:id="c013R09" type="column" n="R09">登瀛素屬上仙才、望日浮槎萬里來、玉帛善鄰稱魯</ab>
+<ab xml:id="c013R10" type="column" n="R10">衛、珠璣大價見鄒枚、彩毫夢繞雞林樹、白雪歌飛鴨</ab>
+<ab xml:id="c013L01" type="column" n="L01">水隈、千載不虛名下士、靑眸肝膽向君開、</ab>
+<ab xml:id="c013L02" type="column" n="L02">奉和南溟惠韻　矩軒</ab>
+<ab xml:id="c013L03" type="column" n="L03">玉雪眉浮錦繡才、勢州詞客浪江來、櫪間騏驥思千</ab>
+<ab xml:id="c013L04" type="column" n="L04">里、袖裏珊瑚折幾枚、滄海逢君南斗下、秋風送我白</ab>
+<ab xml:id="c013L05" type="column" n="L05">雲隈、禪樓少慰河梁恨、明日天涯彩帆開、</ab>
+<ab xml:id="c013L06" type="column" n="L06">奉謝矩軒朴公見惠高和　南溟</ab>
+<ab xml:id="c013L07" type="column" n="L07">萬里銀河一望賒、悠然逸興動星華、支機元是君家</ab>
+<ab xml:id="c013L08" type="column" n="L08">物、天上漫無勞客槎、</ab>
+<ab xml:id="c013L09" type="column" n="L09">奉呈書記濟菴李君　南溟</ab>
+<ab xml:id="c013L10" type="column" n="L10">行色晴望浪水邊、金鞍玉勒照桑天、千秋禹穴探書</ab>
+<pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/13"/>
+<ab xml:id="c014R01" type="column" n="R01">日、萬里仙槎送使年、坐引春風薰桂州、歌成白雪出</ab>
+<ab xml:id="c014R02" type="column" n="R02">詩篇、由來此會應難得、忍別鴻臚館下川、</ab>
+<ab xml:id="c014R03" type="column" n="R03">是日、諸客紛然<hi rend="small">トメ</hi>請<hi rend="small">フレ</hi>和<hi rend="small">ヲ</hi>、濟菴乃忽去<hi rend="small">リレ</hi>席<hi rend="small">ヲ</hi>、暫<hi rend="small">クシテ</hi>而復<hi rend="small">タ</hi>來<hi rend="small">ル</hi>、</ab>
+<ab xml:id="c014R04" type="column" n="R04">遂<hi rend="small">ニ</hi>書<hi rend="small">シ</hi>示<hi rend="small">メ</hi>云<hi rend="small">ク</hi>、</ab>
+<ab xml:id="c014R05" type="column" n="R05">稟<hi rend="small">ス</hi>　南溟</ab>
+<ab xml:id="c014R06" type="column" n="R06">朴公已<hi rend="small">ニ</hi>惠<hi rend="small">マルニ</hi>鄙咏<hi rend="small">ヲ一</hi>、未<hi rend="small">タレ</hi>領<hi rend="small">ニ</hi>足下<hi rend="small">ノ</hi>之高作<hi rend="small">ヲ一</hi>、如<hi rend="small">シ</hi>不<hi rend="small">メレ</hi>訝<hi rend="small">カラニ</hi>未成<hi rend="small">ヲ一</hi>、</ab>
+<ab xml:id="c014R07" type="column" n="R07">枉<hi rend="small">ケテ</hi>賜<hi rend="small">ハニ</hi>瓊報<hi rend="small">ヲ一</hi>、則<hi rend="small">テ</hi>幸甚、</ab>
+<ab xml:id="c014R08" type="column" n="R08">戲贈南溟詞案　濟菴</ab>
+<ab xml:id="c014R09" type="column" n="R09">不和瓊琚贈、炎雲惱殺人、惟留鳥跡筆、梁月或傳神、</ab>
+<ab xml:id="c014R10" type="column" n="R10">奉謝濟菴戲贈高韻　南溟</ab>
+<ab xml:id="c014L01" type="column" n="L01">秋晴開海嶽、萬里照歸人、書記文如湧、定知泣鬼神、</ab>
+<ab xml:id="c014L02" type="column" n="L02">席上走筆謹呈濟菴李詞案　南溟</ab>
+<ab xml:id="c014L03" type="column" n="L03">香積樓臺接九霄、上邦詞客此逍遙、定知君以凌雲</ab>
+<ab xml:id="c014L04" type="column" n="L04">氣、筆底天花隨意飄、<hi rend="small">方<hi rend="small">ニ</hi>諸客頻<hi rend="small">ニ</hi>要<hi rend="small">スニ</hi>和詩或<hi rend="small">ハ</hi>書<hi rend="small">スルヲレ</hi>字<hi rend="small">ヲ一</hi>濟菴｜運筆立<hi rend="small">トコロニ</hi>應<hi rend="small">ス</hi>其<hi rend="small">ノ</hi>意氣豪邁、和答敏</hi></ab>
+<ab xml:id="c014L05" type="column" n="L05"><hi rend="small">捷、可<hi rend="small">レ</hi>嘉矣、故｜句中及<hi rend="small">フトレ</hi>之<hi rend="small">ニ</hi>云<hi rend="small">フ</hi>、</hi></ab>
+<ab xml:id="c014L06" type="column" n="L06">奉和南溟詞案　濟菴</ab>
+<ab xml:id="c014L07" type="column" n="L07">清秋粉堞望羲霄、薝蔔花前客夢遙、浮雲聚散元無</ab>
+<ab xml:id="c014L08" type="column" n="L08">定、海月蕭晨錦帆飄、</ab>
+<ab xml:id="c014L09" type="column" n="L09">奉謝濟菴詞案見惠高和　南溟</ab>
+<ab xml:id="c014L10" type="column" n="L10">萬里酒汗修好年、遍觀十五國風篇、多歡傾蓋如相</ab>
+<pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/14"/>
+<ab xml:id="c015R01" type="column" n="R01">識、詩就翩々夏可憐、</ab>
+<ab xml:id="c015R02" type="column" n="R02">奉和南溟詩案　濟菴</ab>
+<ab xml:id="c015R03" type="column" n="R03">離別偏傷老大年、滄溟髮白遠遊篇、人情秋氣俱蕭</ab>
+<ab xml:id="c015R04" type="column" n="R04">索、木颼寺前江可憐、</ab>
+<ab xml:id="c015R05" type="column" n="R05">稟<hi rend="small">ス</hi>　南溟</ab>
+<ab xml:id="c015R06" type="column" n="R06">乍<hi rend="small">ニ</hi>接<hi rend="small">シニ</hi>高範<hi rend="small">一</hi>、謬<hi rend="small">テ</hi>荷<hi rend="small">スニ</hi>盛眷<hi rend="small">ヲ一</hi>、鐫感曷<hi rend="small">ソ</hi>窮<hi rend="small">ン</hi>、日已<hi rend="small">ニ</hi>昏曛、吾輩</ab>
+<ab xml:id="c015R07" type="column" n="R07">將<hi rend="small">ニ</hi>辭<hi rend="small">シ</hi>去<hi rend="small">ントス</hi>、承<hi rend="small">ル</hi>歸期在<hi rend="small">レ</hi>邇、良覿不<hi rend="small">レ</hi>再<hi rend="small">セ</hi>、殊念之<hi rend="small">レ</hi>使<hi rend="small">シムニレ</hi>人悵然<hi rend="small">タラ一</hi>、</ab>
+<ab xml:id="c015R08" type="column" n="R08">答　濟菴</ab>
+<ab xml:id="c015R09" type="column" n="R09">如<hi rend="small">クレ</hi>喩<hi rend="small">ノ</hi>、歸期有<hi rend="small">レ</hi>限、離恨無<hi rend="small">レ</hi>限、可<hi rend="small">シレ</hi>嗟<hi rend="small">ス</hi>、々<hi rend="small">レ</hi>々、</ab>
+<ab xml:id="c015R10" type="column" n="R10">奉呈書記醉雪柳公　南溟</ab>
+<ab xml:id="c015L01" type="column" n="L01">暘谷寅賓日、箕封爛使星、峨冠承<g type="printed-frame">□</g>整、玉鳥度雲聲、</ab>
+<ab xml:id="c015L02" type="column" n="L02">揮筆紗驚坐、尚玄言入冥、春風滄海潤、定識眼偏靑、</ab>
+<ab xml:id="c015L03" type="column" n="L03">奉呈書記海皐李公　南溟</ab>
+<ab xml:id="c015L04" type="column" n="L04">奎壁耀天東、仙槎向此通、令聞千里走、博學一時宗、</ab>
+<ab xml:id="c015L05" type="column" n="L05">南北方音異、心腸床榻同、探來太室氣、仰見詞林雄、</ab>
+<ab xml:id="c015L06" type="column" n="L06"><hi rend="small">醉雪、海皐、俱恙、茲託濟菴去、｜故無和、</hi></ab>
+<ab xml:id="c015L07" type="column" n="L07">謹呈矩軒朴學士書　霽寰</ab>
+<ab xml:id="c015L08" type="column" n="L08">日者、諸大夫北來<hi rend="small">ス</hi>也、起<hi rend="small">ツテ</hi>謂<hi rend="small">ヘラク</hi>一<hi rend="small">タヒレ</hi>登<hi rend="small">ラハ</hi>龍門<hi rend="small">ニ一</hi>、以<hi rend="small">テナサント</hi>爲<hi rend="small">ニ</hi>宗族光寵<hi rend="small">ヲ一</hi></ab>
+<ab xml:id="c015L09" type="column" n="L09">而<hi rend="small">メ</hi>執掌卯申、爲<hi rend="small">メニ</hi>其制<hi rend="small">セラレレ</hi>肘、不能<hi rend="small">レレ</hi>遂<hi rend="small">ルヿニ</hi>披雲<hi rend="small">ノ</hi>之願<hi rend="small">ヲ一</hi>、其爲<hi rend="small">ルヿ一</hi>耿結、</ab>
+<ab xml:id="c015L10" type="column" n="L10">殆<hi rend="small">ント</hi>如<hi rend="small">シニ</hi>魚鉤<hi rend="small">ヲ一</hi>、準<hi rend="small">ニ</hi>擬<hi rend="small">シ</hi>旋旆<hi rend="small">ノ</hi>之日<hi rend="small">ヲ一</hi>、當<hi rend="small">ニ</hi>一<hi rend="small">タヒ</hi>促<hi rend="small">メレ</hi>膝<hi rend="small">ヲ</hi>快<hi rend="small">ク</hi>擺<hi rend="small">リニ</hi>胸臆<hi rend="small">ヲ一</hi>而以<hi rend="small">ス</hi></ab>
+<pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/15"/>
+<ab xml:id="c016R01" type="column" n="R01">官事未<hi rend="small">タレ</hi>竣<hi rend="small">ラス</hi>、不<hi rend="small">レ</hi>允<hi rend="small">テ</hi>他<hi rend="small">ニ</hi>之<hi rend="small">クヲ一</hi>、豈<hi rend="small">ニ</hi>好事多<hi rend="small">キカレ</hi>魔一面有<hi rend="small">テレ</hi>數而然乎、</ab>
+<ab xml:id="c016R02" type="column" n="R02">何<hi rend="small">ソ</hi>天意<hi rend="small">ノ</hi>之不<hi rend="small">ルヤレ</hi>快<hi rend="small">カラ二</hi>人意<hi rend="small">ニ一</hi>耶、方<hi rend="small">ニ</hi>今伯兄南溟<hi rend="small">ナル</hi>者<hi rend="small">ハ</hi>告<hi rend="small">ケテ二</hi>西<hi rend="small">ノ</hi>上<hi rend="small">ヲ一</hi>、而</ab>
+<ab xml:id="c016R03" type="column" n="R03">慕藺<hi rend="small">ノ</hi>之情不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>已<hi rend="small">ム</hi>、乃錄<hi rend="small">シ二</hi>拙詩一絶、疑問二件<hi rend="small">ヲ一</hi>、茲<hi rend="small">ニ</hi>託<hi rend="small">シテ</hi>以<hi rend="small">テ</hi></ab>
+<ab xml:id="c016R04" type="column" n="R04">奉呈<hi rend="small">ス</hi>、倂<hi rend="small">ニ</hi>瀆<hi rend="small">ス二</hi>清聽<hi rend="small">ヲ一</hi>、顧<hi rend="small">ニ</hi>非<hi rend="small">二</hi>理不文<hi rend="small">一</hi>、非<hi rend="small">スレ</hi>所<hi rend="small">三</hi>以<hi rend="small">ニ</hi>仰<hi rend="small">二</hi>望<hi rend="small">スル</hi>于高明達<hi rend="small">一</hi></ab>
+<ab xml:id="c016R05" type="column" n="R05">足<hi rend="small">ルハ三</hi>以<hi rend="small">テ</hi>蒙<hi rend="small">ルニ二</hi>軒渠<hi rend="small">ヲ一</hi>耳、唯仁人君子敎<hi rend="small">テレ</hi>人<hi rend="small">ヲ</hi>而不<hi rend="small">レ</hi>倦、幸<hi rend="small">ニ</hi>察<hi rend="small">シテ二</hi>愚衷<hi rend="small">一</hi></ab>
+<ab xml:id="c016R06" type="column" n="R06">枉<hi rend="small">テ</hi>蒙<hi rend="small">ラハ二</hi>清誨<hi rend="small">ヲ一</hi>、豈不<hi rend="small">ンヤ二</hi>感刻<hi rend="small">セ一</hi>、王程有<hi rend="small">レ</hi>涯、君子難<hi rend="small">シレ</hi>淹<hi rend="small">メ</hi>、邈爾<hi rend="small">タル</hi>海</ab>
+<ab xml:id="c016R07" type="column" n="R07">嶠、會面無<hi rend="small">レ</hi>緣、悵然<hi rend="small">ノ</hi>之懷、望<hi rend="small">テレ</hi>風<hi rend="small">ヲ</hi>引<hi rend="small">クレ</hi>領<hi rend="small">ヲ</hi>而<hi rend="small">ノミ</hi>已、但祈<hi rend="small">ム</hi>高明、金<hi rend="small">二</hi></ab>
+<ab xml:id="c016R08" type="column" n="R08">玉<hi rend="small">ニシテ</hi>其身<hi rend="small">ヲ一</hi>早<hi rend="small">ク</hi><unclear>促</unclear><hi rend="small">センヿヲ二</hi>錦歸<hi rend="small">ヲ一</hi>、餘不備統希諒察、</ab>
+<ab xml:id="c016R09" type="column" n="R09">寄呈矩軒朴學士案下　霽寰</ab>
+<ab xml:id="c016R10" type="column" n="R10">自然氷玉出塵情、五色氤氳滿化城、海外神仙時一</ab>
+<ab xml:id="c016L01" type="column" n="L01">過、人間還有跡滄瀛、</ab>
+<ab xml:id="c016L02" type="column" n="L02">和寄霽寰詞宗　矩軒</ab>
+<ab xml:id="c016L03" type="column" n="L03">慇懃萬里縞衣情、付與飛鴿過浪城、莫恨逢場無一</ab>
+<ab xml:id="c016L04" type="column" n="L04">面、詩中顏色皆神瀛、</ab>
+<ab xml:id="c016L05" type="column" n="L05">疑問二件　奉<hi rend="small">二</hi></ab>
+<ab xml:id="c016L06" type="column" n="L06">矩軒朴先生足下<hi rend="small">二一</hi>　霽寰</ab>
+<ab xml:id="c016L07" type="column" n="L07">鄭衛併<hi rend="small">セテ</hi>言<hi rend="small">テ</hi>以<hi rend="small">テ</hi>爲<hi rend="small">スルヿ二</hi>淫聲<hi rend="small">ト一</hi>、其言始<hi rend="small">メテ</hi>見<hi rend="small">ユ二</hi>樂記<hi rend="small">ニ一</hi>、曰<hi rend="small">ク</hi>鄭衛之音<hi rend="small">ハ</hi>亂</ab>
+<ab xml:id="c016L08" type="column" n="L08">國<hi rend="small">ノ</hi>之音<hi rend="small">セ</hi>也、此<hi rend="small">ス</hi>於<hi rend="small">テ二</hi>慢<hi rend="small">ニ一</hi>矣、今竊<hi rend="small">ニ</hi>稽<hi rend="small">フルニ二</hi>諸<hi rend="small">ヲ</hi>論語左史<hi rend="small">ノ</hi>之書<hi rend="small">ニ一</hi>、似<hi rend="small">タリレ</hi>有<hi rend="small">ニ</hi></ab>
+<ab xml:id="c016L09" type="column" n="L09">大<hi rend="small">ニ</hi>不<hi rend="small">ルレ</hi>合者焉、恐<hi rend="small">クハ</hi>出<hi rend="small">テ</hi>戰國雜家<hi rend="small">ノ</hi>之說<hi rend="small">ニ一</hi>、錯<hi rend="small">二</hi>竄<hi rend="small">スルカ</hi>于記禮<hi rend="small">一</hi>耶、襄</ab>
+<ab xml:id="c016L10" type="column" n="L10">公二十九年、記<hi rend="small">ス二</hi>吳札觀<hi rend="small">ルヿヲ二</hi>於周樂<hi rend="small">ヲ一</hi>、而鄭衛與<hi rend="small">カレ</hi>爲、其言曰<hi rend="small">ク</hi>、</ab>
+<pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/16"/>
+<ab xml:id="c017R01" type="column" n="R01">美<hi rend="small">ナル</hi>哉淵乎<hi rend="small">ト</hi>憂<hi rend="small">テ</hi>而不<hi rend="small">ルレ</hi>困<hi rend="small">マ</hi>者也、吾聞<hi rend="small">ク</hi>衛康叔武公之德如<hi rend="small">シレ</hi></ab>
+<ab xml:id="c017R02" type="column" n="R02">是<hi rend="small">ノ</hi>、是<hi rend="small">レ</hi>其衛風<hi rend="small">カ</hi>乎、於<hi rend="small">テ二</hi>鄭<hi rend="small">ニ一</hi>也、則<hi rend="small">チ</hi>曰<hi rend="small">ク</hi>、美<hi rend="small">ナル</hi>哉其<hi rend="small">ノ</hi>細已甚<hi rend="small">シ</hi>民不<hi rend="small">レ</hi>堪</ab>
+<ab xml:id="c017R03" type="column" n="R03">也、是<hi rend="small">レ</hi>其<hi rend="small">レ</hi>先<hi rend="small">ツ</hi>亡<hi rend="small">ヒンカト</hi>乎、夫子嘗<hi rend="small">テ</hi>曰<hi rend="small">ク</hi>、鄭聲<hi rend="small">ハ</hi>淫也、又<hi rend="small">タ</hi>曰<hi rend="small">ク</hi>、放<hi rend="small">ツ二</hi>鄭聲<hi rend="small">ヲ一</hi>、又</ab>
+<ab xml:id="c017R04" type="column" n="R04">曰<hi rend="small">ク</hi>、惡<hi rend="small">ム二</hi>鄭聲<hi rend="small">ノ</hi>之亂<hi rend="small">ルヲ二</hi>雅樂一也、在<hi rend="small">テ二</hi>衛<hi rend="small">ニ一</hi>也、則<hi rend="small">ス</hi>曰<hi rend="small">ク</hi>、魯衛<hi rend="small">ノ</hi>之政<hi rend="small">ハ</hi>兄弟<hi rend="small">ト</hi></ab>
+<ab xml:id="c017R05" type="column" n="R05">也、拠<hi rend="small">レハ二</hi>此<hi rend="small">ノ</hi>諸語<hi rend="small">ニ一</hi>、則所<hi rend="small">レ</hi>謂淫<hi rend="small">ナル</hi>者<hi rend="small">ハ</hi>率<hi rend="small">ネ</hi>皆單<hi rend="small">ニ</hi>曰<hi rend="small">テ二</hi>鄭聲<hi rend="small">ト一</hi>、而未<hi rend="small">タ三</hi>嘗<hi rend="small">テ</hi>有<hi rend="small">ラ二</hi></ab>
+<ab xml:id="c017R06" type="column" n="R06">加<hi rend="small">フルニレ</hi>之<hi rend="small">一</hi>以<hi rend="small">スルレ</hi>衛<hi rend="small">ヲ</hi>者<hi rend="small">一</hi>也、蓋<hi rend="small">シ</hi>音<hi rend="small">ハ</hi>者、生<hi rend="small">ナリ二</hi>人心<hi rend="small">ニ一</hi>通<hi rend="small">スル二</hi>政事<hi rend="small">ニ一</hi>者也、故<hi rend="small">ニ</hi>其政平<hi rend="small">ナレハ</hi></ab>
+<ab xml:id="c017R07" type="column" n="R07">則其音安<hi rend="small">クメ</hi>以<hi rend="small">テ</hi>樂<hi rend="small">ム</hi>、其政乖<hi rend="small">クルトキハ</hi>則其音怨<hi rend="small">ニシテ</hi>以<hi rend="small">テ</hi>怒<hi rend="small">ル</hi>、國<hi rend="small">ノ</hi>之將<hi rend="small">ニレ</hi>亡<hi rend="small">ントスルヤ</hi>、其<hi rend="small">ノ</hi></ab>
+<ab xml:id="c017R08" type="column" n="R08">民困<hi rend="small">ム</hi>、故<hi rend="small">ニ</hi>其音悲<hi rend="small">ニシテ</hi>以<hi rend="small">テ</hi>思<hi rend="small">フ</hi>、音<hi rend="small">ノ</hi>於<hi rend="small">ケル二</hi>政敎<hi rend="small">ニ一</hi>、其猶<hi rend="small">ヲ二</hi>影響<hi rend="small">ノ</hi>於<hi rend="small">ルカレ</hi>形相從</ab>
+<ab xml:id="c017R09" type="column" n="R09">而不<hi rend="small">二</hi>相離<hi rend="small">一</hi>、自然而<hi rend="small">ノ</hi>之符也、今乃謂<hi rend="small">フ二</hi>衛<hi rend="small">ヲ</hi>以<hi rend="small">テ</hi>爲<hi rend="small">ルトキハ二</hi>淫聲<hi rend="small">ト一</hi>則應<hi rend="small">ニ下</hi>爲<hi rend="small">サルヘシ</hi></ab>
+<ab xml:id="c017R10" type="column" n="R10">國亦分崩離析、亡<hi rend="small">シテ</hi>無<hi rend="small">カル上レ</hi>有矣、而<hi rend="small">メ</hi>夫子稱<hi rend="small">メ二</hi>其政<hi rend="small">ヲ一</hi>以<hi rend="small">テ</hi>媲<hi rend="small">ヘラル二</hi>于一</ab>
+<ab xml:id="c017L01" type="column" n="L01">變<hi rend="small">メ</hi>至<hi rend="small">ル二</hi>道<hi rend="small">ニ一</hi>之魯<hi rend="small">ニ一</hi>、左史又記<hi rend="small">メ</hi>爲<hi rend="small">ス二</hi>康叔武公<hi rend="small">ノ</hi>之德<hi rend="small">ト一</hi>、夫<hi rend="small">レ</hi>曰<hi rend="small">レ</hi>淫<hi rend="small">ト</hi>、曰<hi rend="small">レ</hi></ab>
+<ab xml:id="c017L02" type="column" n="L02">放<hi rend="small">ト</hi>、曰<hi rend="small">フレ</hi>惡<hi rend="small">ト</hi>、與<hi rend="small">ト下</hi>是<hi rend="small">レ</hi>其<hi rend="small">レ</hi>先<hi rend="small">ツ</hi>亡<hi rend="small">ヒンカト</hi>乎云<hi rend="small">フ</hi>者<hi rend="small">上</hi>條理絲亂、無<hi rend="small">シ二</hi>復顯別<hi rend="small">一</hi>、且<hi rend="small">ツ</hi></ab>
+<ab xml:id="c017L03" type="column" n="L03">魯論二十篇言<hi rend="small">フレ</hi>詩<hi rend="small">ヲ</hi>最<hi rend="small">モ</hi>多<hi rend="small">シ</hi>矣、而無<hi rend="small">シ二</hi>一辭及<hi rend="small">フ二</hi>于此<hi rend="small">ニ一</hi>、此<hi rend="small">レ</hi>夫子</ab>
+<ab xml:id="c017L04" type="column" n="L04">偶々未<hi rend="small">タレ二</hi>之<hi rend="small">レ</hi>及<hi rend="small">ハ一</hi>耶、夫子所<hi rend="small">二</hi>雅<hi rend="small">ニ</hi>言<hi rend="small">フ一</hi>詩書<hi rend="small">ニメ</hi>而何<hi rend="small">ソ</hi>獨<hi rend="small">リ</hi>詳<hi rend="small">カニシテ二</hi>于鄭<hi rend="small">ニ一</hi>而遺<hi rend="small">スヤ二</hi></ab>
+<ab xml:id="c017L05" type="column" n="L05">于衛<hi rend="small">ヲ一</hi>哉、仁鄙混合、欲<hi rend="small">メレ</hi>詔<hi rend="small">ント二</hi>之<hi rend="small">ヲ</hi>後世<hi rend="small">ニ一</hi>、吁又如何<hi rend="small">セン</hi>哉、何<hi rend="small">ヲ</hi>以<hi rend="small">カ</hi>聖</ab>
+<ab xml:id="c017L06" type="column" n="L06">人如<hi rend="small">クレ</hi>是<hi rend="small">ノ</hi>之<hi rend="small">レ</hi>違<hi rend="small">スルヤ</hi>也、吾<hi rend="small">レ</hi>甚<hi rend="small">タ</hi>惑<hi rend="small">ヒタリ</hi>焉、顧<hi rend="small">フニ</hi>夫子<hi rend="small">ノ</hi>之所<hi rend="small">ハレ</hi>行、專似<hi rend="small">タリ下</hi>在<hi rend="small">テ二</hi>鄭</ab>
+<ab xml:id="c017L07" type="column" n="L07">聲<hi rend="small">ニ一</hi>而不<hi rend="small">ルレ</hi>在<hi rend="small">二</hi>衛<hi rend="small">ニ一</hi>者<hi rend="small">ニ上</hi>也、不<hi rend="small">レ</hi>知<hi rend="small">ラ</hi>高明以<hi rend="small">テ</hi>爲<hi rend="small">ス二</hi>如何<hi rend="small">トカ一</hi>、</ab>
+<ab xml:id="c017L08" type="column" n="L08">敎家要略<hi rend="small">ニ</hi>云<hi rend="small">ク</hi>、儒者多<hi rend="small">ク</hi>執<hi rend="small">テ二</hi>古<hi rend="small">ニ一</hi>不<hi rend="small">二</hi>墓祭<hi rend="small">一</hi>之說<hi rend="small">ヲ</hi>、雖<hi rend="small">モ二</hi>朱子<hi rend="small">ト一</hi>亦謂、</ab>
+<ab xml:id="c017L09" type="column" n="L09">神主<hi rend="small">ハ</hi>在<hi rend="small">テレ</hi>廟<hi rend="small">ニ</hi>、而墓所<hi rend="small">ハ</hi>藏<hi rend="small">スルノミ二</hi>形骸<hi rend="small">ヲ一</hi>耳、故<hi rend="small">ニ</hi>不<hi rend="small">トレ</hi>宜<hi rend="small">シカラレ</hi>祭<hi rend="small">ル</hi>、然<hi rend="small">レトモ</hi>周禮已<hi rend="small">ニ</hi>有<hi rend="small">リ二</hi></ab>
+<ab xml:id="c017L10" type="column" n="L10">冢人<hi rend="small">ノ</hi>之官<hi rend="small">一</hi>、凡<hi rend="small">ソ</hi>墓祭<hi rend="small">スルトキハ</hi>則、以<hi rend="small">テ</hi>爲<hi rend="small">スレ</hi>尸<hi rend="small">ヲ</hi>、蓋<hi rend="small">シ</hi>此<hi rend="small">ノ</hi>禮始<hi rend="small">ル二</hi>於周公<hi rend="small">ニ一</hi>、豈<hi rend="small">ニ</hi>溺<hi rend="small">レテ二</hi></ab>
+<pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/17"/>
+<ab xml:id="c018R01" type="column" n="R01">禮<hi rend="small">フイシ二</hi>之<hi rend="small">一</hi>非<hi rend="small">ストレ</hi>古<hi rend="small">ニ</hi>也耶、且<hi rend="small">ツ</hi>孝子於<hi rend="small">テ二</hi>故衾遺履<hi rend="small">ニ一</hi>、尚<hi rend="small">ホ</hi>當<hi rend="small">ニ</hi>起<hi rend="small">スレ</hi>敬、形骸<hi rend="small">ノ</hi></ab>
+<ab xml:id="c018R02" type="column" n="R02">所<hi rend="small">レ</hi>在、拜<hi rend="small">メ</hi>而記<hi rend="small">スレ</hi>之<hi rend="small">ヲ</hi>、礼不<hi rend="small">レ</hi>爲<hi rend="small">レ</hi>過<hi rend="small">ト</hi>、縱使<hi rend="small">ヒ</hi>上古所<hi rend="small">ニモレ</hi>無<hi rend="small">キ</hi>、當<hi rend="small">ニ</hi>以<hi rend="small">テレ</hi>義<hi rend="small">ヲ</hi>起<hi rend="small">スレ</hi></ab>
+<ab xml:id="c018R03" type="column" n="R03">例<hi rend="small">ヲヤ</hi>、周公<hi rend="small">ノ</hi>之文明<hi rend="small">ナル</hi>甚<hi rend="small">シ</hi>、而<hi rend="small">メ</hi>可<hi rend="small">ケンヤ二</hi>棄<hi rend="small">テレ</hi>之<hi rend="small">ヲ</hi>以<hi rend="small">テ</hi>自蹈<hi rend="small">ム二</hi>於薄<hi rend="small">ヲ一</hi>哉、僕謂<hi rend="small">フ</hi>此<hi rend="small">ノ</hi></ab>
+<ab xml:id="c018R04" type="column" n="R04">說似<hi rend="small">タリトレ</hi>是、且<hi rend="small">ツ</hi>墓祭<hi rend="small">ノ</hi>之事、孟子中已<hi rend="small">ニ</hi>有<hi rend="small">リレ</hi>之、東郭乞<hi rend="small">フレ</hi>墦<hi rend="small">ニ</hi>、唯言<hi rend="small">フ二</hi></ab>
+<ab xml:id="c018R05" type="column" n="R05">其<hi rend="small">ノ</hi>可<hi rend="small">キヲレ</hi>鄙<hi rend="small">ム一</hi>耳、未<hi rend="small">タ三</hi>嘗<hi rend="small">テ</hi>謂<hi rend="small">ハ二</hi>禮<hi rend="small">ノ</hi>之失<hi rend="small">ト一</hi>也、敢<hi rend="small">テ</hi>以<hi rend="small">テ</hi>爲<hi rend="small">ナスレ</hi>問<hi rend="small">ヲ</hi>、</ab>
+<ab xml:id="c018R06" type="column" n="R06">答　矩軒</ab>
+<ab xml:id="c018R07" type="column" n="R07">所<hi rend="small">レ</hi>敎<hi rend="small">フル</hi>衛聲<hi rend="small">ノ</hi>之辨、考拠極<hi rend="small">テ</hi>詳悉、而<hi rend="small">メ</hi>以<hi rend="small">テレ</hi>詩<hi rend="small">ヲ</hi>觀<hi rend="small">ルニレ</hi>之<hi rend="small">ヲ</hi>、溱洧<hi rend="small">ノ</hi>一篇、</ab>
+<ab xml:id="c018R08" type="column" n="R08">不可<hi rend="small">レ</hi>謂<hi rend="small">レ</hi>不<hi rend="small">ストレ</hi>淫<hi rend="small">ナラ</hi>也、衛<hi rend="small">ノ</hi>之政雖<hi rend="small">三</hi>能<hi rend="small">ク</hi>與<hi rend="small">トレ</hi>魯為<hi rend="small">ト二</hi>兄弟<hi rend="small">一</hi>、而<hi rend="small">レトモ</hi>有<hi rend="small">レ</hi>遜<hi rend="small">ル二</hi>于</ab>
+<ab xml:id="c018R09" type="column" n="R09">文王二南<hi rend="small">ノ</hi>之敎<hi rend="small">一</hi>、則<hi rend="small">ス</hi>江漢<hi rend="small">ノ</hi>之遊女、安<hi rend="small">ソ</hi>得<hi rend="small">ンヤ三</hi>以<hi rend="small">テ</hi>坐化<hi rend="small">スルヿ一</hi>耶、<hi rend="small">今按<hi rend="small">スルニ</hi>｜溱洧<hi rend="small">ノ</hi></hi></ab>
+<ab xml:id="c018R10" type="column" n="R10"><hi rend="small">之篇詩載<hi rend="small">テ</hi>在<hi rend="small">テ二</hi>鄭風<hi rend="small">ニ一</hi>、而擧<hi rend="small">テ</hi>以<hi rend="small">テ</hi>驗<hi rend="small">スレ</hi>衛<hi rend="small">ヲ</hi>最可<hi rend="small">シレ</hi>｜疑<hi rend="small">フ</hi>、恐<hi rend="small">クハ</hi>是<hi rend="small">レレ</hi>忽卒失記、</hi></ab>
+<ab xml:id="c018L01" type="column" n="L01">墓祭<hi rend="small">ノ</hi>之說、所<hi rend="small">レ</hi>敎甚<hi rend="small">タ</hi>的、朱子亦<hi rend="small">タ</hi>以<hi rend="small">テ</hi>爲<hi rend="small">ス二</hi>春秋行<hi rend="small">フトレ</hi>之、故<hi rend="small">ニ</hi>我國<hi rend="small">ノ</hi></ab>
+<ab xml:id="c018L02" type="column" n="L02">士大夫皆行<hi rend="small">フノミレ</hi>之<hi rend="small">ヲ</hi>耳、</ab>
+<ab xml:id="c018L03" type="column" n="L03">方<hi rend="small">ニ</hi>對<hi rend="small">二</hi>諸詞客<hi rend="small">ニ一</hi>、汨擾罔<hi rend="small">シレ</hi>暇、聊々作<hi rend="small">スレ</hi>答<hi rend="small">ヲ</hi>、未<hi rend="small">タ</hi>悉<hi rend="small">クナラ二</hi>所<hi rend="small">ノレ</hi>領<hi rend="small">スル</hi>言<hi rend="small">ヲ一</hi>者、可<hi rend="small">シレ</hi></ab>
+<ab xml:id="c018L04" type="column" n="L04">歎<hi rend="small">ス</hi>可<hi rend="small">レ</hi>歎、</ab>
+<ab xml:id="c018L05" type="column" n="L05">寄呈李柳李三書記梧右二首　霽寰</ab>
+<ab xml:id="c018L06" type="column" n="L06">承聞、東都盛禮已畢、文旆復駐浪華、而官吏鞅掌、不</ab>
+<ab xml:id="c018L07" type="column" n="L07">能走接光範、景仰翹跂、徒切望河、故不自揣、漫裁短</ab>
+<ab xml:id="c018L08" type="column" n="L08">律、託伯兄南溟者、茲以奉呈并祈郢政、</ab>
+<ab xml:id="c018L09" type="column" n="L09">叱取長途上、乘槎積水前、樓船人各望、城闕遂茫然、</ab>
+<ab xml:id="c018L10" type="column" n="L10">東向唯看日、西歸如上天、遠遊應有助、書記更翩翩、</ab>
+<pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/18"/>
+<ab xml:id="c019R01" type="column" n="R01">文星北拱日、紫氣東來時、特立推尊器、病瘳傳妙辭、</ab>
+<ab xml:id="c019R02" type="column" n="R02">雲間明月色、天上鳳皇姿、事故逢今日、望嗟浪水涯、</ab>
+<ab xml:id="c019R03" type="column" n="R03"><hi rend="small">伯氏報云、李柳二書記、時違羅恙、唯濟菴列會着｜汝詩而拜之、須臾諸客雜沓、唱和暇及于他、不暇</hi></ab>
+<ab xml:id="c019R04" type="column" n="R04"><hi rend="small">和于汝、故三書記共無和耳</hi></ab>
+<ab xml:id="c019R05" type="column" n="R05">篠融</ab>
+<ab xml:id="c019R06" type="column" n="R06">謹白<hi rend="small">ス</hi>、學士朴公、書記二李君、各案下、此<hi rend="small">ニ</hi>行也、往來萬</ab>
+<ab xml:id="c019R07" type="column" n="R07">餘里、跋<hi rend="small">二</hi>涉<hi rend="small">シ</hi>山海<hi rend="small">ヲ一</hi>、勞倦可<hi rend="small">シレ</hi>知<hi rend="small">ヌ</hi>、時是<hi rend="small">レ</hi>炎暑如<hi rend="small">シレ</hi>燒<hi rend="small">クカ</hi>、而<hi rend="small">メ</hi>諸公案</ab>
+<ab xml:id="c019R08" type="column" n="R08">下、舟車無<hi rend="small">レ</hi>恙、體度安閑、再<hi rend="small">ヒ</hi>臨<hi rend="small">ス二</hi>于此<hi rend="small">ニ一</hi>、恭喜恭喜、僕、賤名</ab>
+<ab xml:id="c019R09" type="column" n="R09">融、賤字士達、賤号霞窻、篠笠江士明<hi rend="small">カ</hi>弟<hi rend="small">ナリ</hi>也、家兄往日</ab>
+<ab xml:id="c019R10" type="column" n="R10">蒙<hi rend="small">リ二</hi>諸公<hi rend="small">ノ</hi>垂靑<hi rend="small">ヲ一</hi>、賜<hi rend="small">フ二</hi>玉和若干首<hi rend="small">ヲ一</hi>、今日　携<hi rend="small">テレ</hi>僕、待<hi rend="small">メ</hi>迎<hi rend="small">フ二</hi>諸公<hi rend="small">ヲ一</hi>、僕</ab>
+<ab xml:id="c019L01" type="column" n="L01">因<hi rend="small">テ</hi>得<hi rend="small">レ</hi>奉<hi rend="small">ルヲ二</hi>雅面<hi rend="small">ヲ一</hi>、何<hi rend="small">ノ</hi>幸<hi rend="small">カ</hi>加<hi rend="small">ンレ</hi>之<hi rend="small">ニ</hi>、何<hi rend="small">ノ</hi>幸加<hi rend="small">ンレ</hi>之<hi rend="small">ニ</hi>、鄙什呈<hi rend="small">ス二</hi>各案下<hi rend="small">ニ一</hi>、伏<hi rend="small">メ</hi></ab>
+<ab xml:id="c019L02" type="column" n="L02">冀<hi rend="small">クハ</hi>、賜<hi rend="small">テ二</hi>高咏<hi rend="small">ヲ一</hi>、至願、至禱、</ab>
+<ab xml:id="c019L03" type="column" n="L03">奉呈矩軒朴公　霞窻</ab>
+<ab xml:id="c019L04" type="column" n="L04">雞林詞客姓名高、傾蓋先知賦筆豪、君是登瀛唐學</ab>
+<ab xml:id="c019L05" type="column" n="L05">士、文章五彩鳳皇毛、</ab>
+<ab xml:id="c019L06" type="column" n="L06">奉和霞窻惠韻　矩軒</ab>
+<ab xml:id="c019L07" type="column" n="L07">詩名一代弟兄高、山海玲瓏放筆豪、千里名駒生翼</ab>
+<ab xml:id="c019L08" type="column" n="L08">野、口明硯出五花毛、</ab>
+<ab xml:id="c019L09" type="column" n="L09">奉呈書記二李君　霞窻</ab>
+<ab xml:id="c019L10" type="column" n="L10">鳴海賓筵彩筆開、翩々五色實奇哉、詩篇自有驚人</ab>
+<pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/19"/>
+<ab xml:id="c020R01" type="column" n="R01">語、元識風流書記才、</ab>
+<ab xml:id="c020R02" type="column" n="R02">奉和霞窻　濟菴</ab>
+<ab xml:id="c020R03" type="column" n="R03">旅人眉宇爲誰開、詩似泠風一快哉、天地浮萍難再</ab>
+<ab xml:id="c020R04" type="column" n="R04">合、吳江楓落想仙才、</ab>
+<ab xml:id="c020R05" type="column" n="R05">和贈篠君惠韻　海皐</ab>
+<ab xml:id="c020R06" type="column" n="R06">離亭揮翰暑雲開、山海奇觀說壯哉、白晳少年頻邂</ab>
+<ab xml:id="c020R07" type="column" n="R07">逅、濃州先數篠君才、</ab>
+<ab xml:id="c020R08" type="column" n="R08">奉呈敬菴黃公　霞窻</ab>
+<ab xml:id="c020R09" type="column" n="R09">星軺萬里自東回、今日暫停鳴海隈、君是風流能寫</ab>
+<ab xml:id="c020R10" type="column" n="R10">字、元存晉代右軍才、　敬菴無和</ab>
+<ab xml:id="c020L01" type="column" n="L01">奉呈矩軒朴公<hi rend="small">大津驛唱和</hi>　霞窻</ab>
+<ab xml:id="c020L02" type="column" n="L02">星軺重駐太湖濱、賓館相逢眞復新、漢代衣冠今却</ab>
+<ab xml:id="c020L03" type="column" n="L03">在、本知禮義國中人、</ab>
+<ab xml:id="c020L04" type="column" n="L04">奉和霞窻惠韻　矩軒</ab>
+<ab xml:id="c020L05" type="column" n="L05">別意迢迢雲水濱、湖樓前度景還新、錦幕開來舊時</ab>
+<ab xml:id="c020L06" type="column" n="L06">面、路左欣迎雙璧人、</ab>
+<ab xml:id="c020L07" type="column" n="L07">奉呈書記二李君　霞窻</ab>
+<ab xml:id="c020L08" type="column" n="L08">滿堂詞客漢年風、詩就筆端吐彩虹、相偶相憐歡歌</ab>
+<ab xml:id="c020L09" type="column" n="L09">極、奈何言語也難通、</ab>
+<ab xml:id="c020L10" type="column" n="L10">奉和霞窻　濟菴</ab>
+<pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/20"/>
+<ab xml:id="c021R01" type="column" n="R01">松籟蟬聲滿袖風、畫橋烟水影如虹、秋來多少南飛</ab>
+<ab xml:id="c021R02" type="column" n="R02">雁、別後無由尺素通、</ab>
+<ab xml:id="c021R03" type="column" n="R03">奉和霞窻　海皐</ab>
+<ab xml:id="c021R04" type="column" n="R04">鮫錦相輝鵬背風、歸舟欲浮米家虹、浮生何限班荊</ab>
+<ab xml:id="c021R05" type="column" n="R05">語、泛古星槎此路通、</ab>
+<ab xml:id="c021R06" type="column" n="R06">奉送矩軒朴公歸朝鮮　霞窻</ab>
+<ab xml:id="c021R07" type="column" n="R07">扶桑日出錦帆開、滄海樓臺蜃氣堆、歸去雞林人萬</ab>
+<ab xml:id="c021R08" type="column" n="R08">里、夕陽春處思難裁、</ab>
+<ab xml:id="c021R09" type="column" n="R09">奉送書記二李君歸朝鮮　霞窻</ab>
+<ab xml:id="c021R10" type="column" n="R10">浪華朝發木蘭舟、帆影高懸大海流、遙思星軺歸去</ab>
+<ab xml:id="c021L01" type="column" n="L01">日、漢江城裡是深秋、</ab>
+<ab xml:id="c021L02" type="column" n="L02">謹呈製述官朴公安下　玉川</ab>
+<ab xml:id="c021L03" type="column" n="L03">海門縹渺五雲開、忽覩星槎天際來、風使聲名傳異</ab>
+<ab xml:id="c021L04" type="column" n="L04">域、仙郎本是大夫才、</ab>
+<ab xml:id="c021L05" type="column" n="L05">奉和玉川寄來韻　矩軒</ab>
+<ab xml:id="c021L06" type="column" n="L06">滄濤滿眼靄雲開、孤棹閒閒萬里來、彩幅燈前珍重</ab>
+<ab xml:id="c021L07" type="column" n="L07">意、播州山水映奇才、</ab>
+<ab xml:id="c021L08" type="column" n="L08">奉呈正使官書記李公案下　玉川</ab>
+<ab xml:id="c021L09" type="column" n="L09">渤澥滄波咫尺通、莫言萬里大荒東、旌旗忽向海門</ab>
+<ab xml:id="c021L10" type="column" n="L10">駐、揮淚衣冠上國風、</ab>
+<pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/21"/>
+<ab xml:id="c022R01" type="column" n="R01">奉和玉川寄來韻　濟菴</ab>
+<ab xml:id="c022R02" type="column" n="R02">鯨濤滿眼一槎通、暝靄雲端月出東、隔水數峯人不</ab>
+<ab xml:id="c022R03" type="column" n="R03">見、詩同湘瑟語天風、</ab>
+<ab xml:id="c022R04" type="column" n="R04">奉呈副使官書記柳公安下　玉川</ab>
+<ab xml:id="c022R05" type="column" n="R05">錦帆朝逐海東雲、路入滄溟望不分、萬里行程且莫</ab>
+<ab xml:id="c022R06" type="column" n="R06">嘆、山河呈勝盡邀君、　病而在舟故無和</ab>
+<ab xml:id="c022R07" type="column" n="R07">奉呈從事官書記李公安下　玉川</ab>
+<ab xml:id="c022R08" type="column" n="R08">銜命追隨韓使臣、海山萬里水雲新、壯游載筆誰相</ab>
+<ab xml:id="c022R09" type="column" n="R09">似、金馬當年獻賦人、</ab>
+<ab xml:id="c022R10" type="column" n="R10">奉和玉川惠寄韻　海皐</ab>
+<ab xml:id="c022L01" type="column" n="L01">山海千重度漢臣、日東風氣百年新、隔面詩來空想</ab>
+<ab xml:id="c022L02" type="column" n="L02">德、蒹葭秋水意中人、</ab>
+<ab xml:id="c022L03" type="column" n="L03">奉贈製述官朴公書記官李柳李三公</ab>
+<ab xml:id="c022L04" type="column" n="L04">玉川</ab>
+<ab xml:id="c022L05" type="column" n="L05">鄱陽之隅滄海濱、別開雄府是室津、島嶼盤紆多佳</ab>
+<ab xml:id="c022L06" type="column" n="L06">境、魚鹽輻湊半萬人、館舍供張何嚴肅、道是聘使此</ab>
+<ab xml:id="c022L07" type="column" n="L07">投宿、仙槎忽下天河水、只見滄波變紅紫、談空樓船</ab>
+<ab xml:id="c022L08" type="column" n="L08">破晴雲、舳艫千里無涯涘、蘭橈桂楫又幾多、錦纜牙</ab>
+<ab xml:id="c022L09" type="column" n="L09">檣團綾羅、馮夷鼓浪蛟龍舞、流喝齊和棹郎歌、大砲</ab>
+<ab xml:id="c022L10" type="column" n="L10">一聲倒山川、旌旗煒煒夕陽前、一時驚聽簫笛起、鳴</ab>
+<pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/22"/>
+<ab xml:id="c023R01" type="column" n="R01">飛鸞鳳影聯翩、漢代衣冠禮容盛、萬人共稱使乎賢、</ab>
+<ab xml:id="c023R02" type="column" n="R02">翰林記室皆國士、到處屢賦瓊琚篇、此夕喧譁猶未</ab>
+<ab xml:id="c023R03" type="column" n="R03">已、東方已白錦帆懸、君不見、海東神山蓬壺壯、扶桑</ab>
+<ab xml:id="c023R04" type="column" n="R04">枝頭旭日上、萬仞芙蓉千秋雪、軺車題詩堪擊節、吾</ab>
+<ab xml:id="c023R05" type="column" n="R05">曹執鞭欲相從、薄官只恨多牽掣、</ab>
+<ab xml:id="c023R06" type="column" n="R06">桑韓鏘鏗錄卷之上終</ab>
+<pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/23"/>
+<pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/24"/>
+<pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/25"/>
+<ab xml:id="c026L01" type="label" n="L01">桑韓鏘鏗錄卷之中</ab>
+<ab xml:id="c026L02" type="column" n="L02">謹奉<hi rend="small">ス二</hi>書<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c026L03" type="column" n="L03">朝鮮國學士案下<hi rend="small">ニ一</hi>兼<hi rend="small">テ</hi>呈<hi rend="small">ス二</hi>書記案下<hi rend="small">ニ一</hi></ab>
+<ab xml:id="c026L04" type="column" n="L04">薰峒</ab>
+<ab xml:id="c026L05" type="column" n="L05">曩者<hi rend="small">ニ</hi>、自<hi rend="small">リ二</hi>聞<hi rend="small">テ二</hi>霓旌東向<hi rend="small">フト一</hi>、渴望不<hi rend="small">レ</hi>休<hi rend="small">セ</hi>、迢迢<hi rend="small">タル</hi>海陸、舟輿無<hi rend="small">レ</hi>恙、</ab>
+<ab xml:id="c026L06" type="column" n="L06">文候勝祐、恭喜恭喜、僕姓<hi rend="small">ハ</hi>本多名<hi rend="small">ハ</hi>茶字<hi rend="small">ハ</hi>立大、膳所侯<hi rend="small">ノ</hi></ab>
+<ab xml:id="c026L07" type="column" n="L07">從臣、近江州<hi rend="small">ノ</hi>之產<hi rend="small">ナリ</hi>也、而今致仕、号<hi rend="small">ス二</hi>薰峒<hi rend="small">ト一</hi>、僕有<hi rend="small">テ二</hi>小亭<hi rend="small">一</hi>臨<hi rend="small">ム二</hi></ab>
+<ab xml:id="c026L08" type="column" n="L08">琵琶湖<hi rend="small">ニ一</hi>、琵琶湖<hi rend="small">ハ</hi>則近江第一<hi rend="small">ノ</hi>勝地<hi rend="small">ニシテ</hi>、而其<hi rend="small">ノ</hi>尤勝景<hi rend="small">ナル</hi>者有<hi rend="small">レ</hi></ab>
+<ab xml:id="c026L09" type="column" n="L09">八、曰<hi rend="small">ク</hi>、粟津<hi rend="small">ノ</hi>晴嵐、曰<hi rend="small">ク</hi>、勢多<hi rend="small">ノ</hi>夕照、曰<hi rend="small">ク</hi>、石山<hi rend="small">ノ</hi>秋月、曰<hi rend="small">ク</hi>、矢橋<hi rend="small">ノ</hi>歸</ab>
+<pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/26"/>
+<ab xml:id="c027R01" type="column" n="R01">帆、曰<hi rend="small">ク</hi>、堅田<hi rend="small">ノ</hi>落鴈、曰<hi rend="small">ク</hi>、比良<hi rend="small">ノ</hi>暮雪、曰<hi rend="small">ク</hi>、唐崎夜雨、曰<hi rend="small">ク</hi>、三井<hi rend="small">ノ</hi>晚</ab>
+<ab xml:id="c027R02" type="column" n="R02">鐘、是<hi rend="small">レ</hi>則<hi rend="small">チ</hi>湖上<hi rend="small">ノ</hi>之壯觀<hi rend="small">ニシテ</hi>、而吐<hi rend="small">キレ</hi>奇<hi rend="small">ヲ</hi>鍾<hi rend="small">メテレ</hi>秀<hi rend="small">ヲ</hi>、媚<hi rend="small">フル二</hi>小亭<hi rend="small">ニ一</hi>者也、伏<hi rend="small">テ</hi>冀<hi rend="small">クハ</hi>、</ab>
+<ab xml:id="c027R03" type="column" n="R03">煩<hi rend="small">シ二</hi>諸公<hi rend="small">ノ</hi>之椽筆<hi rend="small">ヲ一</hi>、賜<hi rend="small">ヘテ二</hi>所謂<hi rend="small">ル</hi>八景<hi rend="small">ノ</hi>之貴作各<hi rend="small">ノ</hi>一篇<hi rend="small">ヲ一</hi>、僕固<hi rend="small">ニ</hi>當<hi rend="small">ニ下</hi></ab>
+<ab xml:id="c027R04" type="column" n="R04">勒<hi rend="small">シテ二</hi>左右<hi rend="small">ニ一</hi>、而圖<hi rend="small">ル中</hi>面馨<hi rend="small">ヲ上</hi>、然<hi rend="small">ルニ</hi>頃有<hi rend="small">二</hi>微恙<hi rend="small">一</hi>、不<hi rend="small">レ</hi>可<hi rend="small">二</hi>以<hi rend="small">テ</hi>風<hi rend="small">ス一</hi>、於<hi rend="small">テレ</hi>是<hi rend="small">ニ</hi>猥<hi rend="small">ニ</hi>呈<hi rend="small">ス二</hi></ab>
+<ab xml:id="c027R05" type="column" n="R05">書及<hi rend="small">ヒ</hi>八景<hi rend="small">ノ</hi>畫<hi rend="small">ヲ一</hi>、以<hi rend="small">テ</hi>瀆<hi rend="small">ス二</hi>電覽<hi rend="small">ヲ一</hi>、昔年信使來聘、輒乞<hi rend="small">二</hi>諸公<hi rend="small">ノ</hi>之</ab>
+<ab xml:id="c027R06" type="column" n="R06">作<hi rend="small">ヲ一</hi>、前<hi rend="small">ニ</hi>有<hi rend="small">リ二</hi>湖上四時<hi rend="small">ノ</hi>之詩<hi rend="small">一</hi>、後<hi rend="small">ニハ</hi>有<hi rend="small">リ二</hi>湖上八景<hi rend="small">ノ</hi>之作<hi rend="small">一</hi>、而今所<hi rend="small">レ</hi></ab>
+<ab xml:id="c027R07" type="column" n="R07">乞<hi rend="small">ノ</hi>之高作得<hi rend="small">ルレハレ</hi>之<hi rend="small">ヲ</hi>、則又新<hi rend="small">ニ</hi>生<hi rend="small">シテ二</hi>光輝<hi rend="small">ヲ</hi>小亭<hi rend="small">ニ一</hi>、僕老齡<hi rend="small">ノ</hi>之幸何</ab>
+<ab xml:id="c027R08" type="column" n="R08">事如<hi rend="small">ンレ</hi>之、前年所<hi rend="small">ノレ</hi>得諸作、併<hi rend="small">テ</hi>以<hi rend="small">テ</hi>錄上<hi rend="small">ス</hi>、若<hi rend="small">シ</hi>諸公有<hi rend="small">ラハ二</hi>所<hi rend="small">二</hi>感</ab>
+<ab xml:id="c027R09" type="column" n="R09">興<hi rend="small">スル一</hi>與、又別<hi rend="small">ニ</hi>供<hi rend="small">ス二</hi>白紙<hi rend="small">ヲ一</hi>、請<hi rend="small">フ</hi>諸公官階<hi rend="small">サヘ</hi>書<hi rend="small">セヨレ</hi>之、即為<hi rend="small">二</hi>一軸<hi rend="small">ト一</hi>長<hi rend="small">ク</hi>以<hi rend="small">テ</hi></ab>
+<ab xml:id="c027R10" type="column" n="R10">爲<hi rend="small">ン二</hi>鴻寶<hi rend="small">ト一</hi>、書<hi rend="small">ハ</hi>不<hi rend="small">レ</hi>盡<hi rend="small">レ</hi>意<hi rend="small">ヲ</hi>、萬惟<hi rend="small">レ</hi>丙照</ab>
+<ab xml:id="c027L01" type="column" n="L01">謹稟<hi rend="small">ス</hi></ab>
+<ab xml:id="c027L02" type="column" n="L02">矩軒朴公案下<hi rend="small">ニ一</hi>兼<hi rend="small">テ</hi>稟<hi rend="small">ス二</hi>書記柳二李諸君案下<hi rend="small">ニ一</hi></ab>
+<ab xml:id="c027L03" type="column" n="L03">薰峒</ab>
+<ab xml:id="c027L04" type="column" n="L04">惟六月炎暑如<hi rend="small">シレ</hi>燬<hi rend="small">クカ</hi>、而<hi rend="small">メ</hi>各案下行止無<hi rend="small">シレ</hi>恙、東都<hi rend="small">ノ</hi>盛禮已<hi rend="small">ニ</hi></ab>
+<ab xml:id="c027L05" type="column" n="L05">竟<hi rend="small">テ</hi>、歸軺再<hi rend="small">ヒ</hi>憩<hi rend="small">フ二</hi>于此<hi rend="small">ニ一</hi>、欣々祝々、僕曩<hi rend="small">サキ</hi>者<hi rend="small">ニ</hi>、因<hi rend="small">テ二</hi>三秀和尚<hi rend="small">ニ一</hi>、呈<hi rend="small">シ二</hi></ab>
+<ab xml:id="c027L06" type="column" n="L06">書且<hi rend="small">ツ</hi>琵湖八景<hi rend="small">ノ</hi>畫<hi rend="small">ヲ一</hi>、及<hi rend="small">ヒ</hi>正德享保修聘<hi rend="small">ノ</hi>之時、兩學士及<hi rend="small">ヒ</hi></ab>
+<ab xml:id="c027L07" type="column" n="L07">書記諸公<hi rend="small">ノ</hi>所<hi rend="small">レ</hi>詠、四時八景之作、併<hi rend="small">テ</hi>以<hi rend="small">テ</hi>錄上<hi rend="small">ス</hi>、更<hi rend="small">ニ</hi>復乞<hi rend="small">フ二</hi>其<hi rend="small">ノ</hi></ab>
+<ab xml:id="c027L08" type="column" n="L08">高作<hi rend="small">ヲ一</hi>、其書定<hi rend="small">テ</hi>達<hi rend="small">セン二</hi>館下<hi rend="small">ニ一</hi>備<hi rend="small">ン二</hi>電覽<hi rend="small">ニ一</hi>、然<hi rend="small">レトモ</hi>未<hi rend="small">タレ</hi>領<hi rend="small">セ二</hi>德音<hi rend="small">ヲ一</hi>、寤寐思服<hi rend="small">ス</hi>、</ab>
+<ab xml:id="c027L09" type="column" n="L09">日々以<hi rend="small">テ</hi>相待<hi rend="small">ツ</hi>、既<hi rend="small">ニシテ</hi>而今日歸旆暫<hi rend="small">ク</hi>停<hi rend="small">ル二</hi>於此<hi rend="small">ニ一</hi>、僕因<hi rend="small">テ</hi>就<hi rend="small">テ二</hi>左右<hi rend="small">ニ一</hi>得<hi rend="small">レ</hi></ab>
+<ab xml:id="c027L10" type="column" n="L10">奉<hi rend="small">ルヿヲ二</hi>顏色<hi rend="small">ニ一</hi>、雀躍何<hi rend="small">ノ</hi>限<hi rend="small">アラン</hi>、曩者、所<hi rend="small">二</hi>錄上<hi rend="small">スル一</hi>四時<hi rend="small">ノ</hi>之集<hi rend="small">ハ</hi>、藥園松祐</ab>
+<pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/27"/>
+<ab xml:id="c028R01" type="column" n="R01">之序<hi rend="small">ヲ</hi>焉、而跋缺<hi rend="small">クヲ</hi>、八景之卷<hi rend="small">ハ</hi>、則耕牧子賜<hi rend="small">テレ</hi>跋<hi rend="small">ヲ</hi>而序缺<hi rend="small">ク</hi>焉、</ab>
+<ab xml:id="c028R02" type="column" n="R02">於<hi rend="small">テレ</hi>是<hi rend="small">ニ</hi>乃請<hi rend="small">フ二</hi>各公<hi rend="small">ノ</hi>之序跋<hi rend="small">一</hi>、浪華淹滯<hi rend="small">ノ</hi>之日、消暑之閑、搆<hi rend="small">ヘ二</hi></ab>
+<ab xml:id="c028R03" type="column" n="R03">思<hi rend="small">ヲ一</hi>成<hi rend="small">シレ</hi>稿<hi rend="small">ヲ</hi>、併<hi rend="small">テ下</hi>所<hi rend="small">ノ二</hi>其缺<hi rend="small">ル一</hi>之跋序<hi rend="small">ヲ</hi>及<hi rend="small">ヒ</hi>所<hi rend="small">ノ二</hi>新<hi rend="small">ニ</hi>乞<hi rend="small">フ一</hi>八景<hi rend="small">ノ</hi>之貴什<hi rend="small">ト</hi>、及<hi rend="small">ヒ</hi></ab>
+<ab xml:id="c028R04" type="column" n="R04">其<hi rend="small">ノ</hi>序跋<hi rend="small">ヲ上</hi>以<hi rend="small">テ</hi>賜<hi rend="small">ヘレ</hi>之<hi rend="small">ヲ</hi>、至願至祈、若<hi rend="small">シ</hi>其<hi rend="small">レ</hi>蒙<hi rend="small">テ二</hi>領許<hi rend="small">ヲ一</hi>得<hi rend="small">レ</hi>領<hi rend="small">スルヿヲレ</hi>之<hi rend="small">ヲ</hi>、裝<hi rend="small">メ</hi>為<hi rend="small">二</hi></ab>
+<ab xml:id="c028R05" type="column" n="R05">三軸<hi rend="small">ト一</hi>、永<hi rend="small">ク</hi>傳<hi rend="small">ヘレ</hi>之<hi rend="small">ヲ</hi>以<hi rend="small">テ</hi>為<hi rend="small">スルトキハ二</hi>家珍<hi rend="small">ト一</hi>、則可<hi rend="small">ケンレ</hi>謂<hi rend="small">ツ二</hi>並藏<hi rend="small">ムト二</hi>懸黎結綠<hi rend="small">ト</hi>與<hi rend="small">トヲ二</hi>和璧<hi rend="small">一</hi>、</ab>
+<ab xml:id="c028R06" type="column" n="R06">而光輝美<hi rend="small">シ</hi>翅夜光明月<hi rend="small">ノ</hi>比<hi rend="small">ニモアランヤ</hi>耶、其<hi rend="small">ノ</hi>榮何<hi rend="small">ヲ</hi>以<hi rend="small">テカ</hi>尚<hi rend="small">ヘン</hi>焉、濟菴</ab>
+<ab xml:id="c028R07" type="column" n="R07">海皐兩君、與<hi rend="small">ト二</hi>故製述官東郭君<hi rend="small">一</hi>同<hi rend="small">スレ</hi>姓<hi rend="small">ヲ</hi>、兩公得<hi rend="small">テレ</hi>非<hi rend="small">ルヿ二</hi>其<hi rend="small">ノ</hi>族<hi rend="small">ニ一</hi></ab>
+<ab xml:id="c028R08" type="column" n="R08">耶、東郭君<hi rend="small">ハ</hi>則正德中以<hi rend="small">テ二</hi>製述官<hi rend="small">ヲ一</hi>來<hi rend="small">ル</hi>、博物之君子也、日</ab>
+<ab xml:id="c028R09" type="column" n="R09">本至<hi rend="small">テ二</hi>于今<hi rend="small">ニ一</hi>賞嘆不<hi rend="small">レ</hi>已<hi rend="small">マ</hi>云<hi rend="small">ヌ</hi>、僕弱冠<hi rend="small">ニメ</hi>以<hi rend="small">テ二</hi>官事<hi rend="small">ヲ一</hi>預<hi rend="small">カル二</hi>接伴<hi rend="small">ニ一</hi>、懇々<hi rend="small">タル</hi></ab>
+<ab xml:id="c028R10" type="column" n="R10">情誼、言笑<hi rend="small">ノ</hi>之和、至<hi rend="small">テレ</hi>今<hi rend="small">ニ</hi>猶<hi rend="small">ヲ</hi>存<hi rend="small">ス二</hi>於懷<hi rend="small">ニ一</hi>、方<hi rend="small">ニ</hi>今<hi rend="small">ハ</hi>學士朴公書記</ab>
+<ab xml:id="c028L01" type="column" n="L01">柳二李四君之文名專<hi rend="small">ラトメ</hi>並<hi rend="small">ヒ</hi>馳<hi rend="small">テ二</hi>振<hi rend="small">フレ</hi>大雅<hi rend="small">ヲ</hi>於桑域<hi rend="small">ニ一</hi>、若<hi rend="small">ニ</hi>得<hi rend="small">テ二</hi></ab>
+<ab xml:id="c028L02" type="column" n="L02">一日<hi rend="small">ノ</hi>之閑暇<hi rend="small">ヲ一</hi>、與<hi rend="small">ト二</hi>諸君<hi rend="small">一</hi>接<hi rend="small">シ二</hi>杯酒<hi rend="small">ヲ</hi>於湖亭<hi rend="small">ニ一</hi>、遊眺遠望<hi rend="small">スルヿヲ</hi>則四</ab>
+<ab xml:id="c028L03" type="column" n="L03">時<hi rend="small">ハ</hi>維代々謝<hi rend="small">スト</hi>、而八景之地<hi rend="small">ハ</hi>在<hi rend="small">リ二</hi>眼<hi rend="small">ニ</hi>於<hi rend="small">テレ</hi>此<hi rend="small">ニ一</hi>乎、指<hi rend="small">下</hi>點<hi rend="small">メ</hi>故學士書</ab>
+<ab xml:id="c028L04" type="column" n="L04">記諸公嘗<hi rend="small">テ</hi>所<hi rend="small">ノ二</hi>題詠<hi rend="small">スル一</hi>之處<hi rend="small">ヲ上</hi>思<hi rend="small">ヒ二</hi>美人<hi rend="small">ヲ</hi>今天<hi rend="small">ノ</hi>一方<hi rend="small">ニ一</hi>、閒<hi rend="small">ニ</hi>開<hi rend="small">ケハ二</hi>其<hi rend="small">ノ</hi>詩篇<hi rend="small">ヲ一</hi>、</ab>
+<ab xml:id="c028L05" type="column" n="L05">則蓋<hi rend="small">シ</hi>墨痕猶滑<hi rend="small">ニメ</hi>有<hi rend="small">下</hi>與<hi rend="small">ト二</hi>琵湖風月<hi rend="small">一</hi>爭<hi rend="small">フレ</hi>光<hi rend="small">ヲ</hi>者<hi rend="small">上</hi>、而<hi rend="small">メ</hi>周<hi rend="small">二</hi>旋徜徉<hi rend="small">シ一</hi></ab>
+<ab xml:id="c028L06" type="column" n="L06">於水濱沙嶼之間<hi rend="small">ニ</hi>、吟<hi rend="small">二</hi>步歌行<hi rend="small">シテ</hi>綠樹翠竹<hi rend="small">ノ</hi>之下<hi rend="small">ニ一</hi>、或<hi rend="small">ハ</hi>連<hi rend="small">ネテレ</hi>榻<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c028L07" type="column" n="L07">設<hi rend="small">ケレ</hi>席<hi rend="small">ヲ</hi>酌<hi rend="small">ミレ</hi>酒<hi rend="small">ヲ</hi>啜<hi rend="small">リレ</hi>茶<hi rend="small">ヲ</hi>、賦<hi rend="small">シレ</hi>詩<hi rend="small">ヲ</hi>鳴<hi rend="small">シレ</hi>琴<hi rend="small">ヲ</hi>、其趣非<hi rend="small">ス二</hi>一<hi rend="small">ニシテ一</hi>也、為<hi rend="small">サハ二</hi>如<hi rend="small">クレ</hi>此冥遊<hi rend="small">一</hi></ab>
+<ab xml:id="c028L08" type="column" n="L08">不<hi rend="small">スヤ二</hi>又愉快<hi rend="small">ナラ一</hi>乎、然<hi rend="small">レトモ</hi>公程有<hi rend="small">レ</hi>限、私宴難<hi rend="small">シレ</hi>設<hi rend="small">ル</hi>、故<hi rend="small">ニ</hi>敘<hi rend="small">メ二</hi>述<hi rend="small">スト二</hi>中情<hi rend="small">ヲ一</hi>不<hi rend="small">レ</hi></ab>
+<ab xml:id="c028L09" type="column" n="L09">顧<hi rend="small">二</hi>不肖<hi rend="small">ヲ一</hi>、漫<hi rend="small">ニ</hi>吐<hi rend="small">ク二</hi>無用<hi rend="small">ノ</hi>之長語<hi rend="small">ヲ一</hi>、是<hi rend="small">レ</hi>但以<hi rend="small">テ二</hi>諸君汎愛<hi rend="small">ノ</hi>之餘<hi rend="small">ヲ一</hi>、幸<hi rend="small">ニ</hi></ab>
+<ab xml:id="c028L10" type="column" n="L10">蒙<hi rend="small">ハン二</hi>不<hi rend="small">レ</hi>拒<hi rend="small">ヲ一</hi>也、不<hi rend="small">レ</hi>堪<hi rend="small">二</hi>欣喜<hi rend="small">ニ一</hi>不<hi rend="small">レ</hi>堪<hi rend="small">二</hi>欣喜<hi rend="small">ニ一</hi>、摺扇各々八握、并<hi rend="small">ニ</hi>拙詩</ab>
+<pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/28"/>
+<ab xml:id="c029R01" type="column" n="R01">二篇、呈<hi rend="small">二</hi>上<hi rend="small">ス</hi>之<hi rend="small">ヲ</hi>四君<hi rend="small">ノ</hi>案下<hi rend="small">ニ一</hi>、扇面所<hi rend="small">レ</hi>寫<hi rend="small">ス</hi>則湖上八景也、笑</ab>
+<ab xml:id="c029R02" type="column" n="R02">需以<hi rend="small">テ</hi>慰<hi rend="small">セヨ二</hi>旅況<hi rend="small">ヲ一</hi>、幸甚幸甚、</ab>
+<ab xml:id="c029R03" type="column" n="R03">仙侶吟過淡海東、願來茶屋嘯松風、霓旌龍動五雲</ab>
+<ab xml:id="c029R04" type="column" n="R04">外、佩玉德分千客中、寧問詩豪腸有錦、方看文傑氣</ab>
+<ab xml:id="c029R05" type="column" n="R05">如虹、誰言我若舊相識、但把琴樽不背公、</ab>
+<ab xml:id="c029R06" type="column" n="R06">何事滯行賓館外、松間寸有酒茶香、富峯積雪縱忘</ab>
+<ab xml:id="c029R07" type="column" n="R07">暑、琵水長風歇獻涼、萬里烟霞屬誰手、千篇詩賦滿</ab>
+<ab xml:id="c029R08" type="column" n="R08">君囊、遙思他日雞林裡、應以雅名增寵光、</ab>
+<ab xml:id="c029R09" type="column" n="R09">奉呈矩軒朴公案下要清和　薰峒</ab>
+<ab xml:id="c029R10" type="column" n="R10">此日我靑眼方今榮識荊交歡猶未罄聊歎締詩盟</ab>
+<ab xml:id="c029L01" type="column" n="L01">奉和贈薰峒　矩軒</ab>
+<ab xml:id="c029L02" type="column" n="L02">蟬鳴松影重歸路共班荊湖上四時景先成萬里盟</ab>
+<ab xml:id="c029L03" type="column" n="L03">同　濟菴</ab>
+<ab xml:id="c029L04" type="column" n="L04">山水雲生越文章玉在荊琵湖烟百里鷗鷺幾年盟</ab>
+<ab xml:id="c029L05" type="column" n="L05">應覓題扇面呈矩軒詞伯　薰峒</ab>
+<ab xml:id="c029L06" type="column" n="L06">風清吹繡幃月白照金徽素手援絃去爲誰淚濕衣</ab>
+<ab xml:id="c029L07" type="column" n="L07">右聞箏曲</ab>
+<ab xml:id="c029L08" type="column" n="L08">和薰峒聞箏曲　矩軒</ab>
+<ab xml:id="c029L09" type="column" n="L09">樑間雙燕語呢々入瑤徽彈出渭城曲月生金縷衣</ab>
+<ab xml:id="c029L10" type="column" n="L10">應覓題扇面呈濟菴詞伯　薰峒</ab>
+<pb n="030" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/29"/>
+<ab xml:id="c030R01" type="column" n="R01">野色平原暮群童驅犢歸千林烟樹外牧笛數聲飛</ab>
+<ab xml:id="c030R02" type="column" n="R02">右牧笛</ab>
+<ab xml:id="c030R03" type="column" n="R03">賦牧笛和薰峒　濟菴</ab>
+<ab xml:id="c030R04" type="column" n="R04">山雨綠簑笠倒騎烏犢歸笛聲知遠近松外白烟飛</ab>
+<ab xml:id="c030R05" type="column" n="R05">應覓題扇面呈醉雪詞伯　薰峒</ab>
+<ab xml:id="c030R06" type="column" n="R06">隔葉紅顏女入花白面郎含情相顧去歌曲一聲長</ab>
+<ab xml:id="c030R07" type="column" n="R07">右采蓮曲</ab>
+<ab xml:id="c030R08" type="column" n="R08">和薰峒采蓮曲　醉雪</ab>
+<ab xml:id="c030R09" type="column" n="R09">采々橫塘口傍花何處郎相望不可近含恨意偏長</ab>
+<ab xml:id="c030R10" type="column" n="R10">應覓題扇面呈海皐詞伯　薰峒</ab>
+<ab xml:id="c030L01" type="column" n="L01">採菱歌起宴閑時數萬越兵來不知當時豈無忠烈</ab>
+<ab xml:id="c030L02" type="column" n="L02">士可悲亡國屬西施</ab>
+<ab xml:id="c030L03" type="column" n="L03">右吳城覽古</ab>
+<ab xml:id="c030L04" type="column" n="L04">和題薰峒吳城覽古　海皐</ab>
+<ab xml:id="c030L05" type="column" n="L05">城山習步採薪時吳越興亡豈自知醉月迷花渾一</ab>
+<ab xml:id="c030L06" type="column" n="L06">夢忠肝義膽竟誰施</ab>
+<ab xml:id="c030L07" type="column" n="L07">謹稟<hi rend="small">ス二</hi>矩軒朴公案下<hi rend="small">一</hi>　薰峒</ab>
+<ab xml:id="c030L08" type="column" n="L08">僕始<hi rend="small">テ</hi>得<hi rend="small">テレ</hi>執<hi rend="small">ルヲレ</hi>謁<hi rend="small">ヲ</hi>、挹<hi rend="small">ス二</hi>龍光<hi rend="small">ヲ一</hi>、往日仰望素願忽<hi rend="small">チ</hi>足<hi rend="small">ル</hi>、其喜可<hi rend="small">シレ</hi>知<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c030L09" type="column" n="L09">寡君總州本侯、封地在<hi rend="small">リ二</hi>近江<hi rend="small">ニ一</hi>、即膳所城也、今歲<hi rend="small">ノ</hi>之春</ab>
+<ab xml:id="c030L10" type="column" n="L10">始<hi rend="small">テ</hi>就<hi rend="small">クレ</hi>封<hi rend="small">ニ</hi>、僕觀<hi rend="small">ルニ二</hi>其爲<hi rend="small">ルヲレ</hi>人<hi rend="small">一</hi>、大器俊茂雅量特秀、而<hi rend="small">メ</hi>好<hi rend="small">ミレ</hi>學<hi rend="small">ヲ</hi>愛<hi rend="small">スレ</hi></ab>
+<pb n="031" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/30"/>
+<ab xml:id="c031R01" type="column" n="R01">賢<hi rend="small">ヲ</hi>、其<hi rend="small">ノ</hi>始<hi rend="small">テ</hi>入<hi rend="small">ルレ</hi>城<hi rend="small">ニ</hi>、先<hi rend="small">ツ</hi>問<hi rend="small">ヒ二</hi>民之疾苦<hi rend="small">ヲ一</hi>、速<hi rend="small">ニ</hi>振<hi rend="small">スクフ二</hi>其<hi rend="small">ノ</hi>所<hi rend="small">ヲレ</hi>苦<hi rend="small">ム一</hi>、濟<hi rend="small">ヒ二</hi>孤獨無<hi rend="small">レ</hi></ab>
+<ab xml:id="c031R02" type="column" n="R02">告<hi rend="small">ク</hi>者<hi rend="small">ヲ一</hi>、且<hi rend="small">ツ</hi>薄<hi rend="small">クシレ</hi>稅<hi rend="small">ヲ</hi>歛、明<hi rend="small">ニシ二</hi>賞罰<hi rend="small">ヲ一</hi>、而一善無<hi rend="small">シレ</hi>棄<hi rend="small">ルヿ</hi>、猶恐<hi rend="small">ル下</hi>野<hi rend="small">ニ</hi>有<hi rend="small">ンヿヲ二</hi>遺賢<hi rend="small">一</hi>、</ab>
+<ab xml:id="c031R03" type="column" n="R03">頃者城下設<hi rend="small">二</hi>學校<hi rend="small">ヲ一</hi>、命<hi rend="small">メ二</hi>儒士<hi rend="small">ニ一</hi>日<hi rend="small">ニ</hi>講<hi rend="small">セシム二</hi>經典<hi rend="small">ヲ一</hi>、諸士從<hi rend="small">テ</hi>而修<hi rend="small">ムレ</hi>文<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c031R04" type="column" n="R04">昔年湖西、有<hi rend="small">二</hi>藤樹先生<hi rend="small">ナル</hi>者<hi rend="small">一</hi>、德學並<hi rend="small">ヒ</hi>菓<hi rend="small">ル</hi>、可<hi rend="small">キレ</hi>謂<hi rend="small">ツ二</hi>眞儒<hi rend="small">ト一</hi>者也、</ab>
+<ab xml:id="c031R05" type="column" n="R05">沒後百年、而<hi rend="small">メ</hi>其<hi rend="small">ノ</hi>書院今尚依然<hi rend="small">トメ</hi>、國人亦多<hi rend="small">ク</hi>知<hi rend="small">レ二</hi>信<hi rend="small">スルヿヲレ</hi>學<hi rend="small">ヲ一</hi>而</ab>
+<ab xml:id="c031R06" type="column" n="R06">今<hi rend="small">ノ</hi>學校<hi rend="small">ノ</hi>之興<hi rend="small">ルヤ</hi>也、其<hi rend="small">ノ</hi>風俗之移<hi rend="small">ルヤ</hi>、亦速<hi rend="small">ヘシ</hi>矣、其<hi rend="small">ノ</hi>餘善政不<hi rend="small">レ</hi></ab>
+<ab xml:id="c031R07" type="column" n="R07">可<hi rend="small">カラ二</hi>枚擧<hi rend="small">ス一</hi>也、如<hi rend="small">キレ</hi>僕<hi rend="small">カ</hi>於<hi rend="small">テハ二</hi>武事<hi rend="small">ニ一</hi>則頗<hi rend="small">ル</hi>涉<hi rend="small">リ二</hi>古今<hi rend="small">ニ一</hi>、且<hi rend="small">ツ</hi>遊<hi rend="small">テ二</hi>僕<hi rend="small">カ</hi>之門<hi rend="small">ニ一</hi>、而</ab>
+<ab xml:id="c031R08" type="column" n="R08">出靑<hi rend="small">ノ</hi>者不<hi rend="small">レ</hi>少<hi rend="small">カラ</hi>、然<hi rend="small">メ</hi>於<hi rend="small">テハ二</hi>文事<hi rend="small">一</hi>則盲<hi rend="small">ナルヿ</hi>甚<hi rend="small">シ</hi>矣、雖<hi rend="small">モレ</hi>則甚<hi rend="small">シト一</hi>然<hi rend="small">レトモ</hi>素<hi rend="small">リ</hi>知<hi rend="small">ルレ</hi>爲<hi rend="small">ルヿヲ二</hi></ab>
+<ab xml:id="c031R09" type="column" n="R09">其<hi rend="small">ノ</hi>良<hi rend="small">一</hi>、寡君入<hi rend="small">ルヤレ</hi>城<hi rend="small">ニ</hi>之日獻<hi rend="small">ス二</hi>賀詩<hi rend="small">ヲ一</hi>、今別<hi rend="small">ニ</hi>錄<hi rend="small">メレ</hi>之<hi rend="small">ヲ</hi>、以<hi rend="small">テ</hi>冀<hi rend="small">フ二</hi>電覽<hi rend="small">ヲ一</hi>、幸<hi rend="small">ニ</hi></ab>
+<ab xml:id="c031R10" type="column" n="R10">惠<hi rend="small">ヘ二</hi>清和<hi rend="small">ヲ一</hi>惟<hi rend="small">レ</hi>祈<hi rend="small">ム</hi></ab>
+<ab xml:id="c031L01" type="column" n="L01">賀<hi rend="small">スル二</hi>君侯入<hi rend="small">ヲレ</hi>城<hi rend="small">ニ一</hi>詩一章煩<hi rend="small">メ二</hi>學士書記諸君<hi rend="small">ヲ一</hi>伏<hi rend="small">メ</hi>要<hi rend="small">ス二</hi>清和<hi rend="small">ヲ一</hi></ab>
+<ab xml:id="c031L02" type="column" n="L02">薰峒</ab>
+<ab xml:id="c031L03" type="column" n="L03">花迎劍佩滿城中五馬春風共自東沢國山川生色</ab>
+<ab xml:id="c031L04" type="column" n="L04">改珠還浦上氣融々</ab>
+<ab xml:id="c031L05" type="column" n="L05">和薰峒詞伯賀主君入城　矩軒</ab>
+<ab xml:id="c031L06" type="column" n="L06">有腳春光百里中口碑爭覩太湖東試看屈節迎賢</ab>
+<ab xml:id="c031L07" type="column" n="L07">意座上風流漢孔融</ab>
+<ab xml:id="c031L08" type="column" n="L08">同　濟菴</ab>
+<ab xml:id="c031L09" type="column" n="L09">山雞五色馴林中紫馬如雲爛自東黃堂琴瑟聲相</ab>
+<ab xml:id="c031L10" type="column" n="L10">合絳帳詩書禮馬融</ab>
+<pb n="032" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/31"/>
+<ab xml:id="c032R01" type="column" n="R01">奉和薰峒寄韻　海皐</ab>
+<ab xml:id="c032R02" type="column" n="R02">駐馬班荊驛路中千松蔭客白雲東琵湖八幅曾相</ab>
+<ab xml:id="c032R03" type="column" n="R03">和一笑芝眉氣已融</ab>
+<ab xml:id="c032R04" type="column" n="R04">啓　矩軒</ab>
+<ab xml:id="c032R05" type="column" n="R05">八景<hi rend="small">ノ</hi>之詩在<hi rend="small">ル二</hi>江戶<hi rend="small">一</hi>日附<hi rend="small">ス二</hi>之<hi rend="small">ヲ</hi>三秀和尚<hi rend="small">ニ一</hi>既<hi rend="small">ニ</hi>達<hi rend="small">スヤ</hi>否<hi rend="small">ヤ</hi></ab>
+<ab xml:id="c032R06" type="column" n="R06">復　薰峒</ab>
+<ab xml:id="c032R07" type="column" n="R07">就<hi rend="small">テ</hi>審<hi rend="small">ニスルニ</hi>諸公八景之作成<hi rend="small">ル二</hi>于東都<hi rend="small">一</hi>感佩何<hi rend="small">ソ</hi>喩<hi rend="small">セン</hi>今雖<hi rend="small">二</hi>和尚</ab>
+<ab xml:id="c032R08" type="column" n="R08">在<hi rend="small">リ二</hi>行中<hi rend="small">ニ一</hi>既<hi rend="small">ニ</hi>先<hi rend="small">ツテ</hi>於使節<hi rend="small">ニ一</hi>而到<hi rend="small">ル二</hi>于大津驛<hi rend="small">ニ一</hi>故不<hi rend="small">レ</hi>得<hi rend="small">レ</hi>其詩意<hi rend="small">フニ</hi></ab>
+<ab xml:id="c032R09" type="column" n="R09">明日送<hi rend="small">リ二</hi>西都<hi rend="small">ニ一</hi>傳<hi rend="small">ヘンレ</hi>之<hi rend="small">ヲ</hi>耳</ab>
+<ab xml:id="c032R10" type="column" n="R10">八景之詩　小華矩軒</ab>
+<ab xml:id="c032L01" type="column" n="L01">三井晚鐘</ab>
+<ab xml:id="c032L02" type="column" n="L02">茅亭睡後細花生暮寺鳴鐘非世情竹外數聲烟水</ab>
+<ab xml:id="c032L03" type="column" n="L03">白藥欄茶鼎一時清</ab>
+<ab xml:id="c032L04" type="column" n="L04">矢橋歸帆　仝</ab>
+<ab xml:id="c032L05" type="column" n="L05">片幅浮天行故遲映來欄上吟巾時烟波數點斜陽</ab>
+<ab xml:id="c032L06" type="column" n="L06">色帆底歸人應不知</ab>
+<ab xml:id="c032L07" type="column" n="L07">粟津晴嵐　濟菴</ab>
+<ab xml:id="c032L08" type="column" n="L08">野馬游絲渺不分蒸虛漾翠作氤氳津亭一半晨烟</ab>
+<ab xml:id="c032L09" type="column" n="L09">氣容易同歸化暮雲</ab>
+<ab xml:id="c032L10" type="column" n="L10">比良暮雪　仝</ab>
+<pb n="033" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/32"/>
+<ab xml:id="c033R01" type="column" n="R01">木石埋連魚鳥愁同雲一色散寒洲梅花絶岸占尋</ab>
+<ab xml:id="c033R02" type="column" n="R02">處曉起漁人白滿舟</ab>
+<ab xml:id="c033R03" type="column" n="R03">石山秋月　醉雪</ab>
+<ab xml:id="c033R04" type="column" n="R04">微々玉露洗屋顏桂渚雲收夜氣寒一色澄明三百</ab>
+<ab xml:id="c033R05" type="column" n="R05">里瓊壺蘸水月橫壺</ab>
+<ab xml:id="c033R06" type="column" n="R06">瀨田夕照　仝</ab>
+<ab xml:id="c033R07" type="column" n="R07">平湖冷々水烟籠半面山含落日紅一縷斜光橫不</ab>
+<ab xml:id="c033R08" type="column" n="R08">斷穿林度壑倒橋虹</ab>
+<ab xml:id="c033R09" type="column" n="R09">堅田落雁　矩軒</ab>
+<ab xml:id="c033R10" type="column" n="R10">蘆花如雪水增波望似孤飛落更多忽惹儔侶雲邊</ab>
+<ab xml:id="c033L01" type="column" n="L01">失捲起齊鳴入暮霞</ab>
+<ab xml:id="c033L02" type="column" n="L02">唐崎夜雨　矩軒</ab>
+<ab xml:id="c033L03" type="column" n="L03">隨風遠拂忽紛々湖色山光已不分悅憶湘篁江竹</ab>
+<ab xml:id="c033L04" type="column" n="L04">裡帝妃瑤瑟隔雲聞</ab>
+<ab xml:id="c033L05" type="column" n="L05">送矩軒朴公兼呈濟菴李公醉雪柳公</ab>
+<ab xml:id="c033L06" type="column" n="L06">海皐李公　勝元迪</ab>
+<ab xml:id="c033L07" type="column" n="L07">使臣佩玉照朱顏萬里翩々征節還到日漢江秋色</ab>
+<ab xml:id="c033L08" type="column" n="L08">好天邊先指赤間關</ab>
+<ab xml:id="c033L09" type="column" n="L09">和南洲詞宗惠韻　矩軒</ab>
+<ab xml:id="c033L10" type="column" n="L10">各天萬里山河白今日孤舟浩蕩還須醉松間一壺</ab>
+<pb n="034" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/33"/>
+<ab xml:id="c034R01" type="column" n="R01">酒清風挽我坐陽關</ab>
+<ab xml:id="c034R02" type="column" n="R02">和南洲詞宗惠韻　濟菴</ab>
+<ab xml:id="c034R03" type="column" n="R03">長亭美酒上離顏無數蟬聲送客還萬里雲萍難再</ab>
+<ab xml:id="c034R04" type="column" n="R04">合愧無詩賦動江關</ab>
+<ab xml:id="c034R05" type="column" n="R05">同　海皐</ab>
+<ab xml:id="c034R06" type="column" n="R06">萋々芳州向愁顏滄海離歌雲不還去後悠々天際</ab>
+<ab xml:id="c034R07" type="column" n="R07">恨長留明月照仙關</ab>
+<ab xml:id="c034R08" type="column" n="R08">同　紫峰</ab>
+<ab xml:id="c034R09" type="column" n="R09">一笑華筵好解顏雲出岫鳥知還相逢自有慇懃</ab>
+<ab xml:id="c034R10" type="column" n="R10">意別後何堪閉竹關</ab>
+<ab xml:id="c034L01" type="column" n="L01">謹稟<hi rend="small">ス二</hi>朝鮮國學士<hi rend="small">ニ一</hi>　原泉松井長茂</ab>
+<ab xml:id="c034L02" type="column" n="L02">僕嘗<hi rend="small">テ</hi>撰<hi rend="small">ス二</hi>松井孝士<hi rend="small">カ</hi>傳<hi rend="small">ヲ一</hi>、今錄上<hi rend="small">メ</hi>而祈<hi rend="small">ム二</hi>贊詞<hi rend="small">一</hi>也、蓋<hi rend="small">シ</hi>其<hi rend="small">ノ</hi>孝雖<hi rend="small">レ</hi></ab>
+<ab xml:id="c034L03" type="column" n="L03">有<hi rend="small">ト下</hi>不<hi rend="small">ルレ</hi>愧<hi rend="small">二</hi>古人<hi rend="small">ニ一</hi>者<hi rend="small">上</hi>、當時以<hi rend="small">テレ</hi>無<hi rend="small">ヲ二</hi>告官廳<hi rend="small">ニ一</hi>、不<hi rend="small">レ</hi>旌<hi rend="small">ケ二</hi>其<hi rend="small">ノ</hi>門閭<hi rend="small">一</hi>、既<hi rend="small">ニメ</hi>而</ab>
+<ab xml:id="c034L04" type="column" n="L04">孝子沒<hi rend="small">メ</hi>而無<hi rend="small">クレ</hi>後、英靈寥寥<hi rend="small">トメ</hi>、徒<hi rend="small">ニ</hi>寓<hi rend="small">スル二</hi>名<hi rend="small">ヲ</hi>於鬼錄<hi rend="small">ニ一</hi>而已、僕以<hi rend="small">テ二</hi></ab>
+<ab xml:id="c034L05" type="column" n="L05">同宗<hi rend="small">ノ</hi>之故<hi rend="small">ヲ一</hi>、爲<hi rend="small">ニレ</hi>之<hi rend="small">カ</hi>慨然<hi rend="small">トメ</hi>、作<hi rend="small">ルレ</hi>傳、然<hi rend="small">レトモ</hi>糞土<hi rend="small">ノ</hi>之言未<hi rend="small">タレ</hi>足<hi rend="small">レ</hi>取<hi rend="small">ルニ二</hi>信<hi rend="small">ヲ</hi>於</ab>
+<ab xml:id="c034L06" type="column" n="L06">今時<hi rend="small">一</hi>、又何<hi rend="small">ソ</hi>遺<hi rend="small">サンヤ二</hi>後人<hi rend="small">ニ一</hi>乎、幸<hi rend="small">ニ</hi>天假<hi rend="small">シ二</hi>奇緣<hi rend="small">ヲ一</hi>、得<hi rend="small">タリレ</hi>接<hi rend="small">スルヿヲ二</hi>大邦<hi rend="small">ノ</hi>之君</ab>
+<ab xml:id="c034L07" type="column" n="L07">子<hi rend="small">ヲ一</hi>、茲<hi rend="small">ニ</hi>冒<hi rend="small">テ</hi>錄<hi rend="small">二</hi>上<hi rend="small">シ</hi>其<hi rend="small">ノ</hi>傳<hi rend="small">ヲ一</hi>、以<hi rend="small">テ</hi>煩<hi rend="small">ハシ二</hi>瀆<hi rend="small">ス</hi>電覽<hi rend="small">ヲ一</hi>、公若<hi rend="small">シ</hi>賜<hi rend="small">ハハ二</hi>論贊<hi rend="small">一</hi>、則千</ab>
+<ab xml:id="c034L08" type="column" n="L08">載不<hi rend="small">レ</hi>朽、而非<hi rend="small">ス二</hi>獨<hi rend="small">リ</hi>地下<hi rend="small">ノ</hi>孝子開<hi rend="small">クノミニ二</hi>其面目<hi rend="small">ヲ一</hi>、其<hi rend="small">ノ</hi>名復燦然于</ab>
+<ab xml:id="c034L09" type="column" n="L09">世、又必有<hi rend="small">リレ</hi>錫<hi rend="small">フレ</hi>類<hi rend="small">ヒ</hi>、矣、然<hi rend="small">ルトキハ</hi>則勝<hi rend="small">レリ下</hi>於當時旌<hi rend="small">スルニ二</hi>其門閭<hi rend="small">ヲ一</hi>一等<hi rend="small">ニ上</hi></ab>
+<ab xml:id="c034L10" type="column" n="L10">食<hi rend="small">スルニ二</hi>于廟堂<hi rend="small">ニ一</hi>、亦是公<hi rend="small">ノ</hi>之賜也、僕犬馬<hi rend="small">ノ</hi>之齡已<hi rend="small">ニ</hi>過<hi rend="small">二</hi>半百<hi rend="small">ヲ一</hi>後</ab>
+<pb n="035" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/34"/>
+<ab xml:id="c035R01" type="column" n="R01">來善<hi rend="small">クシテ</hi>病<hi rend="small">シ</hi>保<hi rend="small">二</hi>壽<hi rend="small">ヲ</hi>難<hi rend="small">レ</hi>期<hi rend="small">シ</hi>、況<hi rend="small">ヤ</hi>隔<hi rend="small">レテ二</hi>殊域萬里<hi rend="small">ノ</hi>之遠<hi rend="small">ヲ一</hi>乎、若<hi rend="small">シ</hi>失<hi rend="small">フ</hi>時<hi rend="small">ハ二</hi>今日<hi rend="small">ノ</hi></ab>
+<ab xml:id="c035R02" type="column" n="R02">奇縁<hi rend="small">ヲ一</hi>則如<hi rend="small">レ</hi>何<hi rend="small">ソ</hi>遂<hi rend="small">ケン二</hi>此情<hi rend="small">ヲ一</hi>乃敬<hi rend="small">シテ</hi>伏<hi rend="small">メテ二</hi>案下<hi rend="small">ニ一</hi>而述<hi rend="small">フトモ下</hi>鄙意<hi rend="small">ヲ上</hi>言語異<hi rend="small">ニシテ</hi></ab>
+<ab xml:id="c035R03" type="column" n="R03">宜、故<hi rend="small">ニ</hi>執<hi rend="small">テ二</hi>禿筆<hi rend="small">ヲ一</hi>代<hi rend="small">ヘ二</hi>啓象<hi rend="small">ニ一</hi>敢<hi rend="small">テ</hi>布<hi rend="small">ク二</hi>區々<hi rend="small">ヲ一</hi>伏<hi rend="small">メ</hi>冀<hi rend="small">ハクハ</hi>君子包荒無<hi rend="small">レ</hi>罪<hi rend="small">スルコト</hi></ab>
+<ab xml:id="c035R04" type="column" n="R04">不<hi rend="small">レ</hi>恭<hi rend="small">ヲ</hi>、垂<hi rend="small">テ二</hi>青<hi rend="small">ヲ</hi>以<hi rend="small">テ</hi>𦱤<hi rend="small">ニ</hi>微志<hi rend="small">ヲ</hi>、莫<hi rend="small">シ</hi>惜<hi rend="small">ムコト二</hi>齒牙<hi rend="small">ノ</hi>餘論<hi rend="small">ヲ一</hi>為<hi rend="small">シレ</hi>榮<hi rend="small">ト</hi>為<hi rend="small">センレ</hi>幸<hi rend="small">ト</hi>、孝子<hi rend="small">カ</hi></ab>
+<ab xml:id="c035R05" type="column" n="R05">之事、具<hi rend="small">ニ</hi>載<hi rend="small">ス二</hi>于傳<hi rend="small">ニ一</hi>、故<hi rend="small">ニ</hi>不<hi rend="small">レ</hi>載<hi rend="small">セ</hi>焉、萬惟<hi rend="small">レ</hi>亮察</ab>
+<ab xml:id="c035R06" type="column" n="R06">松井孝子傳</ab>
+<ab xml:id="c035R07" type="column" n="R07">松井宗右<hi rend="small">ハ</hi>近江伊香<hi rend="small">ノ</hi>人、居<hi rend="small">二</hi>富永<hi rend="small">ノ</hi>莊井口村<hi rend="small">ニ一</hi>、家貧<hi rend="small">メ</hi>以<hi rend="small">テ二</hi>造</ab>
+<ab xml:id="c035R08" type="column" n="R08">紙<hi rend="small">ヲ一</hi>為<hi rend="small">スレ</hi>生<hi rend="small">ト</hi>為<hi rend="small">リレ</hi>人<hi rend="small">ト</hi>遜<hi rend="small">ニ</hi>謙、常<hi rend="small">ニ</hi>與<hi rend="small">ト二</hi>郷人<hi rend="small">一</hi>交<hi rend="small">テ</hi>恭<hi rend="small">ニ</hi>甚<hi rend="small">シ</hi>登<hi rend="small">ニ</hi>喪<hi rend="small">メレ</hi>母<hi rend="small">ヲ</hi>善<hi rend="small">ク</hi>事<hi rend="small">フレ</hi>父<hi rend="small">ニ</hi></ab>
+<ab xml:id="c035R09" type="column" n="R09">父寢<hi rend="small">ルトキハ</hi>則釋<hi rend="small">イテ二</hi>我衣<hi rend="small">ヲ一</hi>以<hi rend="small">テ</hi>祍<hi rend="small">センレ</hi>之、冬日以<hi rend="small">テレ</hi>身<hi rend="small">ヲ</hi>温<hi rend="small">ム二</hi>寢所<hi rend="small">ヲ一</hi>、父浴<hi rend="small">スルトキハ</hi>則以<hi rend="small">テ二</hi></ab>
+<ab xml:id="c035R10" type="column" n="R10">其衣<hi rend="small">ヲ一</hi>自<hi rend="small">ラ</hi>著<hi rend="small">シ</hi>、浴<hi rend="small">シ</hi>畢<hi rend="small">テ</hi>而衣<hi rend="small">スレ</hi>之、夏日供奉稱<hi rend="small">スレ</hi>之<hi rend="small">ニ一</hi>一日父病<hi rend="small">ニ</hi>欲<hi rend="small">スレ</hi></ab>
+<ab xml:id="c035L01" type="column" n="L01">鰣<hi rend="small">ヲ</hi>、宗右歎<hi rend="small">メテ</hi>以<hi rend="small">トン二</hi>所<hi rend="small">ノレ</hi>製<hi rend="small">スル</hi>之紙<hi rend="small">ヲ一</hi>易<hi rend="small">ント下</hi>鰣魚<hi rend="small">ヲ上</hi>到<hi rend="small">リ二</hi>鹽津飯浦尾上等<hi rend="small">ニ</hi></ab>
+<ab xml:id="c035L02" type="column" n="L02">而索<hi rend="small">メテレ</hi>之<hi rend="small">ヲ</hi>漁家皆無<hi rend="small">シレ</hi>鰣、而歸<hi rend="small">ノ</hi>路過<hi rend="small">リ二</hi>飯浦坂<hi rend="small">ヲ一</hi>有<hi rend="small">リ二</hi>鷹捉<hi rend="small">ヘレ</hi>鰣<hi rend="small">ヲ</hi>飛<hi rend="small">テ</hi></ab>
+<ab xml:id="c035L03" type="column" n="L03">而墮<hi rend="small">スレ</hi>之<hi rend="small">ヲ</hi>宗右獲<hi rend="small">テレ</hi>之<hi rend="small">ヲ</hi>大<hi rend="small">ニ</hi>喜<hi rend="small">ヒ</hi>歸<hi rend="small">テ</hi>與<hi rend="small">フレ</hi>父<hi rend="small">ニ</hi>焉、父葬後七日、具服<hi rend="small">メ</hi></ab>
+<ab xml:id="c035L04" type="column" n="L04">居<hi rend="small">ルニ二</hi>墓側<hi rend="small">ニ一</hi>日夜不<hi rend="small">レ</hi>怠<hi rend="small">ラ</hi>、事<hi rend="small">フルコトレ</hi>死<hi rend="small">ニ</hi>如<hi rend="small">シトレ</hi>生<hi rend="small">ルカ</hi>云<hi rend="small">フ</hi>、宗右生在<hi rend="small">テ二</hi>明暦中<hi rend="small">ニ一</hi>沒</ab>
+<ab xml:id="c035L05" type="column" n="L05">後殆<hi rend="small">ント</hi>四十年、其<hi rend="small">ノ</hi>奉養之事、不<hi rend="small">レ</hi>可<hi rend="small">ラレ</hi>殫<hi rend="small">ク</hi>知<hi rend="small">ル一</hi>也、而<hi rend="small">メ</hi>村人尚談<hi rend="small">メ二</hi></ab>
+<ab xml:id="c035L06" type="column" n="L06">其一二<hi rend="small">ヲ一</hi>以<hi rend="small">テ</hi>教<hi rend="small">フ二</hi>誨子弟<hi rend="small">ヲ一</hi>焉、余以<hi rend="small">テ二</hi>同宗之故<hi rend="small">ヲ一</hi>傳<hi rend="small">フルトレ</hi>之<hi rend="small">ヲ</hi>云<hi rend="small">フ</hi>爾、</ab>
+<ab xml:id="c035L07" type="column" n="L07">贊<hi rend="small">メ</hi>曰<hi rend="small">ク</hi>、家貧身單<hi rend="small">ニ</hi>、其孝不<hi rend="small">レ</hi>遷<hi rend="small">ラ</hi>、風夜温清、至誠動<hi rend="small">スレ</hi>天<hi rend="small">ヲ</hi>、魚</ab>
+<ab xml:id="c035L08" type="column" n="L08">鷹扶<hi rend="small">ケレ</hi>養<hi rend="small">ヲ</hi>、鰣躍<hi rend="small">ル二</hi>山巓<hi rend="small">ニ一</hi>、此<hi rend="small">ノ</hi>人昧<hi rend="small">メレ</hi>學<hi rend="small">ヲ</hi>、何<hi rend="small">ソ</hi>耻<hi rend="small">ン二</hi>前賢<hi rend="small">ニ一</hi>、</ab>
+<ab xml:id="c035L09" type="column" n="L09">松井孝子贊　小華矩軒</ab>
+<ab xml:id="c035L10" type="column" n="L10">夏日扇<hi rend="small">キレ</hi>枕<hi rend="small">ヲ</hi>、飛雀入<hi rend="small">ルレ</hi>室<hi rend="small">ニ</hi>、傳<hi rend="small">テ二</hi>之<hi rend="small">ヲ</hi>后生<hi rend="small">ニ一</hi>、古無<hi rend="small">二</hi>其匹<hi rend="small">モ一</hi>温<hi rend="small">メ二</hi>其浴衣<hi rend="small">ヲ一</hi></ab>
+<pb n="036" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/35"/>
+<ab xml:id="c036R01" type="column" n="R01">報<hi rend="small">ス一</hi>我<hi rend="small">カ</hi>鞠育<hi rend="small">ヲ</hi>、誠<hi rend="small">ノ</hi>之所<hi rend="small">レ</hi>格<hi rend="small">ル</hi>、尺魚生<hi rend="small">スレ</hi>陸<hi rend="small">ニ</hi>、松井<hi rend="small">カ</hi>之門、胡<hi rend="small">ソ</hi>不<hi rend="small">ル二</hi>朱楔<hi rend="small">セ</hi></ab>
+<ab xml:id="c036R02" type="column" n="R02">執<hi rend="small">レカ</hi>為<hi rend="small">ニランヤ一</hi>父母、視<hi rend="small">ヨ二</hi>此<hi rend="small">ノ</hi>贊語<hi rend="small">ヲ一</hi>、</ab>
+<ab xml:id="c036R03" type="column" n="R03">奉呈矩軒朴公左右伏要高和　東湖</ab>
+<ab xml:id="c036R04" type="column" n="R04">風流大學士偏羨鳳登瀛幸接芝眉咫金峯文氣横</ab>
+<ab xml:id="c036R05" type="column" n="R05">奉酬東湖韻　矩軒</ab>
+<ab xml:id="c036R06" type="column" n="R06">歸程指北斗宿債上東瀛小坐松風下湖明一鳥横</ab>
+<ab xml:id="c036R07" type="column" n="R07">奉呈濟菴李公左右伏要高和　東湖</ab>
+<ab xml:id="c036R08" type="column" n="R08">不厭暑威酷翩々倚馬才奇縁相遇處喜氣若凉回</ab>
+<ab xml:id="c036R09" type="column" n="R09">奉和東湖　濟菴</ab>
+<ab xml:id="c036R10" type="column" n="R10">班荆古松下花月見詩才琵江流不盡情與遠雲回</ab>
+<ab xml:id="c036L01" type="column" n="L01">奉呈醉雪柳公左右伏要高和　東湖</ab>
+<ab xml:id="c036L02" type="column" n="L02">文詞禪萬里修飾老先生遥憶三秋毎浮查弄月明</ab>
+<ab xml:id="c036L03" type="column" n="L03">奉和東湖見贈瓊韻　醉雪柳返</ab>
+<ab xml:id="c036L04" type="column" n="L04">湖山千里美馬首暮雲生珍重詩相贈瓊琚入眼明</ab>
+<ab xml:id="c036L05" type="column" n="L05">奉呈海皐李公左右　東湖</ab>
+<ab xml:id="c036L06" type="column" n="L06">歸旌逢坂路冠盖向林中酷暑更何獻扇生日本風</ab>
+<ab xml:id="c036L07" type="column" n="L07">奉和東湖惠韻　海皐</ab>
+<ab xml:id="c036L08" type="column" n="L08">西歸多邂逅茶酒万林中別意蟬声裏迢迢對兜風</ab>
+<ab xml:id="c036L09" type="column" n="L09">席上奉呈矩軒朴公　翠栢<hi rend="small">五月四日大津唱酬</hi></ab>
+<ab xml:id="c036L10" type="column" n="L10">萬里滄溟萬里山星軺今日到人間遇君為問行程</ab>
+<pb n="037" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/36"/>
+<ab xml:id="c037R01" type="column" n="R01">奚何處風烟開旅顔</ab>
+<ab xml:id="c037R02" type="column" n="R02">矩軒示<hi rend="small">メ</hi>云<hi rend="small">ク</hi>和尚居<hi rend="small">ルヤ二</hi>此<hi rend="small">ノ</hi>州<hi rend="small">ニ一</hi>否<hi rend="small">ヤ</hi>以<hi rend="small">テ二</hi>官事<hi rend="small">ニ一</hi>來<hi rend="small">レルカレ</hi>此<hi rend="small">ニ</hi>耶貴詩</ab>
+<ab xml:id="c037R03" type="column" n="R03">清鍊可<hi rend="small">シレ</hi>喜<hi rend="small">フ</hi>寄意鄭重敢<hi rend="small">テ</hi>不<hi rend="small">ンヤ二</hi>仰<hi rend="small">テ</hi>酬<hi rend="small">ヒ一</hi></ab>
+<ab xml:id="c037R04" type="column" n="R04">翠栢<hi rend="small">カ</hi>云<hi rend="small">ク</hi>僕<hi rend="small">カ</hi>居在<hi rend="small">二</hi>于京師<hi rend="small">ニ一</hi>來<hi rend="small">テ</hi>觀<hi rend="small">ル二</hi>信使之盛儀<hi rend="small">ヲ一</hi>非<hi rend="small">下</hi>以<hi rend="small">テ二</hi>官事<hi rend="small">ヲ一</hi>而來<hi rend="small">ルニ上</hi></ab>
+<ab xml:id="c037R05" type="column" n="R05">僕業<hi rend="small">トスレ</hi>醫<hi rend="small">ヲ</hi>矩軒<hi rend="small">カ</hi>云<hi rend="small">ク</hi>平生所<hi rend="small">ノ二</hi>著述<hi rend="small">スル一</hi>有<hi rend="small">ル二</hi>幾何<hi rend="small">カ一</hi>翠栢<hi rend="small">カ</hi>云<hi rend="small">ク</hi>僕不才</ab>
+<ab xml:id="c037R06" type="column" n="R06">碌々<hi rend="small">トシテ</hi>度<hi rend="small">ルレ</hi>日<hi rend="small">ヲ</hi>有<hi rend="small">ランヤ二</hi>何著述<hi rend="small">一</hi>哉僕今欲<hi rend="small">ス二</hi>出去<hi rend="small">ント一</hi>後又來<hi rend="small">ン</hi>見<hi rend="small">ン</hi>耳<hi rend="small">ノミ</hi></ab>
+<ab xml:id="c037R07" type="column" n="R07">矩軒<hi rend="small">カ</hi>曰<hi rend="small">ク</hi>小坐即當<hi rend="small">ニヘキ二</hi>和呈<hi rend="small">ス一</hi>耳<hi rend="small">ノミ</hi></ab>
+<ab xml:id="c037R08" type="column" n="R08">奉酬翠栢惠韻　矩軒</ab>
+<ab xml:id="c037R09" type="column" n="R09">萬里維舟熬背山肩輿始入万松間慇懃独有琵琶</ab>
+<ab xml:id="c037R10" type="column" n="R10">水泛々藏雲作好顔</ab>
+<ab xml:id="c037R11" type="column" n="R11">翠栢示云忽劇之際辱承謦咳剰賜高和感珍</ab>
+<ab xml:id="c037L01" type="column" n="L01">千百謹謝</ab>
+<ab xml:id="c037L02" type="column" n="L02">矩軒云拙詩何足致欵第恨行期忙甚</ab>
+<ab xml:id="c037L03" type="column" n="L03">無以程話耳</ab>
+<ab xml:id="c037L04" type="column" n="L04">奉呈矩軒　翠栢<hi rend="small">六月二十七日大津｜唱和</hi></ab>
+<ab xml:id="c037L05" type="column" n="L05">相遇重驩鄙客祛李投幸勿惜瓊琚却嗟聚散浮雲</ab>
+<ab xml:id="c037L06" type="column" n="L06">了飛去送君來訪予</ab>
+<ab xml:id="c037L07" type="column" n="L07">奉和翠栢韻　矩軒</ab>
+<ab xml:id="c037L08" type="column" n="L08">松裡蟬声洒客祛樓頭湖影落瑶琚路傍杯酒猶餘</ab>
+<ab xml:id="c037L09" type="column" n="L09">思旅舎清談更起予</ab>
+<ab xml:id="c037L10" type="column" n="L10">奉呈濟菴　翠栢</ab>
+<pb n="038" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/37"/>
+<ab xml:id="c038R01" type="column" n="R01">才子胷中雲夢寬龍蛇筆下湧波瀾連城名價榮旋</ab>
+<ab xml:id="c038R02" type="column" n="R02">日明月清風隨玉鞍</ab>
+<ab xml:id="c038R03" type="column" n="R03">奉和翠栢　濟菴</ab>
+<ab xml:id="c038R04" type="column" n="R04">萬里雲槎眼力寬方壺歸客一觀瀾盛唐風韻開霞</ab>
+<ab xml:id="c038R05" type="column" n="R05">幅愛子騷場老據鞍</ab>
+<ab xml:id="c038R06" type="column" n="R06">奉呈海皐　翠栢</ab>
+<ab xml:id="c038R07" type="column" n="R07">詞客飄然訪異方暑氣不厭驛程長芙蓉白雪琵琶</ab>
+<ab xml:id="c038R08" type="column" n="R08">水藏得奚囊滿目凉</ab>
+<ab xml:id="c038R09" type="column" n="R09">奉和翠栢　海皐</ab>
+<ab xml:id="c038R10" type="column" n="R10">邂逅伊人水一方蒹葭滿目白雲長江州送客無今</ab>
+<ab xml:id="c038L01" type="column" n="L01">古惆悵蟬聲坐晚凉</ab>
+<ab xml:id="c038L02" type="column" n="L02">送矩軒朴公西歸　翠栢</ab>
+<ab xml:id="c038L03" type="column" n="L03">浮雲落日寺樓前握手離筵共黯然別後相思千里</ab>
+<ab xml:id="c038L04" type="column" n="L04">夢應隨明月到君辺</ab>
+<ab xml:id="c038L05" type="column" n="L05">送濟菴西歸　仝</ab>
+<ab xml:id="c038L06" type="column" n="L06">送別西瀛万里波祖筵豈忍唱離歌歸來若見扶桑</ab>
+<ab xml:id="c038L07" type="column" n="L07">月試問相思何地多</ab>
+<ab xml:id="c038L08" type="column" n="L08">送海皐西歸　仝</ab>
+<ab xml:id="c038L09" type="column" n="L09">逢別一場夢去來万里人東風如可逐飄蕩灌江濱</ab>
+<ab xml:id="c038L10" type="column" n="L10">呈醉雪柳公座下　仝</ab>
+<pb n="039" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/38"/>
+<ab xml:id="c039R01" type="column" n="R01">三島烟霞繞十洲羨君桂櫂極勝遊定知織女引歸</ab>
+<ab xml:id="c039R02" type="column" n="R02">路昨夜五雲海上浮</ab>
+<ab xml:id="c039R03" type="column" n="R03">四海有兄弟醉郷是故郷團欒江上舫千里勿相忘</ab>
+<ab xml:id="c039R04" type="column" n="R04">韓客<hi rend="small">ノ</hi>云方<hi rend="small">ニ</hi>有<hi rend="small">二</hi>客擾<hi rend="small">一</hi>未<hi rend="small">タレ</hi>能<hi rend="small">ス二</hi>即和<hi rend="small">スル一</hi>當<hi rend="small">ニヘシ下</hi>於<hi rend="small">テ二</hi>舟中<hi rend="small">ニ一</hi>追和<hi rend="small">シ上</hi>付<hi rend="small">メ二</hi></ab>
+<ab xml:id="c039R05" type="column" n="R05">蘭菴<hi rend="small">一</hi>使<hi rend="small">シメンレ</hi>達<hi rend="small">セ</hi>耳</ab>
+<ab xml:id="c039L01" type="column" n="L01">啓<hi rend="small">ス二</hi>製述官矩軒朴公<hi rend="small">ノ</hi>案下<hi rend="small">ニ一</hi>　九松軒</ab>
+<ab xml:id="c039L02" type="column" n="L02">泛<hi rend="small">メレ</hi>聞<hi rend="small">ク</hi>大薫向<hi rend="small">フト二</hi>東<hi rend="small">ニ一</hi>而來<hi rend="small">テ</hi>要<hi rend="small">メレ</hi>覓<hi rend="small">ント二</hi>行色<hi rend="small">ヲ一</hi>、百舍重繭倍道兼行<hi rend="small">メ</hi></ab>
+<ab xml:id="c039L03" type="column" n="L03">來<hi rend="small">リ</hi>淹留<hi rend="small">スル二</hi>驛舎<hi rend="small">ニ一</hi>者、蓋<hi rend="small">シ</hi>多<hi rend="small">シ</hi>矣、今<hi rend="small">ヤ</hi>也税<hi rend="small">ス二</hi>駕<hi rend="small">ヲ</hi>此<hi rend="small">ノ</hi>亭<hi rend="small">ニ一</hi>、顧<hi rend="small">フニ</hi>夫<hi rend="small">レ</hi>在<hi rend="small">テ二</hi>地形<hi rend="small">ニ一</hi></ab>
+<ab xml:id="c039L04" type="column" n="L04">相錯<hi rend="small">ル</hi>如<hi rend="small">クレ</hi>繡<hi rend="small">ノ</hi>、天不<hi rend="small">ンハレ</hi>假<hi rend="small">サ二</hi>良縁<hi rend="small">ヲ一</hi>則日月悠々<hi rend="small">トメ</hi>空<hi rend="small">シク</hi>望<hi rend="small">マン二</hi>河漢<hi rend="small">ヲ一</hi>、況<hi rend="small">ンヤ</hi>於<hi rend="small">テヲヤ二</hi></ab>
+<ab xml:id="c039L05" type="column" n="L05">各地在<hi rend="small">ルニ二</hi>重譯<hi rend="small">一</hi>乎、不<hi rend="small">ンハレ</hi>遇<hi rend="small">ハ</hi></ab>
+<ab xml:id="c039L06" type="column" n="L06">大平<hi rend="small">ノ</hi>時<hi rend="small">ニ</hi>、如<hi rend="small">ンソ</hi>何目<hi rend="small">ニ</hi>觀<hi rend="small">ンヤ二</hi>貴國彬々<hi rend="small">ノ</hi>君子鶴鷺<hi rend="small">ノ</hi>行<hi rend="small">ヲ一</hi>、承<hi rend="small">リ</hi>聞<hi rend="small">ク</hi>閣下</ab>
+<ab xml:id="c039L07" type="column" n="L07">奉<hi rend="small">メ二</hi>製述<hi rend="small">ノ</hi>官<hi rend="small">ヲ一</hi>來<hi rend="small">ル</hi>、非<hi rend="small">ンハ下</hi>德迥<hi rend="small">ヒ二</hi>三代<hi rend="small">ノ</hi>之賢<hi rend="small">ニ一</hi>、文傾<hi rend="small">ク二</hi>六朝<hi rend="small">ノ</hi>之傑<hi rend="small">ニ一</hi>者<hi rend="small">ニ上</hi>、豈<hi rend="small">ニ</hi></ab>
+<ab xml:id="c039L08" type="column" n="L08">當<hi rend="small">ランヤ二</hi>此<hi rend="small">ノ</hi>選<hi rend="small">ニ一</hi>乎、千方里<hi rend="small">ノ</hi>海陸侵<hi rend="small">シ二</hi>寒暑<hi rend="small">ヲ一</hi>來<hi rend="small">ル</hi>、貴體無<hi rend="small">シレ</hi>恙、恭喜々々</ab>
+<ab xml:id="c039L09" type="column" n="L09">々、僕姓<hi rend="small">ハ</hi>西河、名<hi rend="small">ハ</hi>翼、字<hi rend="small">ハ</hi>黎獻、号<hi rend="small">ス二</hi>九松軒<hi rend="small">ト一</hi>質樸鈍<hi rend="small">ナルコト</hi>如<hi rend="small">シ二</hi>稚<hi rend="small">ノ</hi>可<hi rend="small">キレ</hi></ab>
+<ab xml:id="c039L10" type="column" n="L10">愧々々、欲<hi rend="small">スレトモ下</hi>追<hi rend="small">ヒ二</hi>伐封之迹<hi rend="small">ヲ一</hi>一<hi rend="small">タヒ</hi>接<hi rend="small">セント中</hi>手伐<hi rend="small">ニ上</hi>、不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>欺<hi rend="small">ク二</hi>宇宙之奇</ab>
+<pb n="040" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/39"/>
+<ab xml:id="c040R01" type="column" n="R01">雷<hi rend="small">ヲ一</hi>足幾<hi rend="small">トカ</hi>向<hi rend="small">テ</hi>到<hi rend="small">ル二</hi>其<hi rend="small">ノ</hi>閾<hi rend="small">ニ一</hi>趑趄<hi rend="small">ス</hi>、徒<hi rend="small">ニ</hi>仰<hi rend="small">テ二</hi>玉山<hi rend="small">ヲ一</hi>不<hi rend="small">レ</hi>能<hi rend="small">レ</hi>近<hi rend="small">クヲ</hi>可<hi rend="small">シレ</hi>恨<hi rend="small">ム</hi>々々、</ab>
+<ab xml:id="c040R02" type="column" n="R02">叨<hi rend="small">ニ</hi>奉<hi rend="small">二</hi>呈<hi rend="small">ス</hi>野詩二首鄙尚數件<hi rend="small">ヲ一</hi>伏<hi rend="small">メ</hi>冀<hi rend="small">ハ</hi>不<hi rend="small">レ</hi>咎<hi rend="small">メ二</hi>鄙行<hi rend="small">ヲ一</hi>賜<hi rend="small">ハン二</hi>和答<hi rend="small">ヲ一</hi></ab>
+<ab xml:id="c040R03" type="column" n="R03">珍藏十襲焉、</ab>
+<ab xml:id="c040R04" type="column" n="R04">奉呈朴矩軒</ab>
+<ab xml:id="c040R05" type="column" n="R05">星使停車日已曛、風揺老虎繡旗分、瑶琴操出五湖</ab>
+<ab xml:id="c040R06" type="column" n="R06">水、玉句畫成三楚雲、疊雪簾前霜鶴警、披霞窓下篆</ab>
+<ab xml:id="c040R07" type="column" n="R07">羅裙、毎由相遇語心事、一曲陽關不耐聞、</ab>
+<ab xml:id="c040R08" type="column" n="R08">兩國尋盟音信通、三韓使節見文雄、不思一去延陵</ab>
+<ab xml:id="c040R09" type="column" n="R09">後、更有此人觀土風、</ab>
+<ab xml:id="c040R10" type="column" n="R10">奉和九松惠韻　矩軒</ab>
+<ab xml:id="c040L01" type="column" n="L01">南來冠冕百年通、東去城池此地雄、短棹已經鮫鰐</ab>
+<ab xml:id="c040L02" type="column" n="L02">窟、新詩不屬馬牛風、</ab>
+<ab xml:id="c040L03" type="column" n="L03">啓書記海皐李公案下　九松軒</ab>
+<ab xml:id="c040L04" type="column" n="L04">西<hi rend="small">カタ</hi>見<hi rend="small">二</hi>蜃氣<hi rend="small">ヲ一</hi>逢閣<hi rend="small">ニ</hi>、欽<hi rend="small">テ二</hi>遲<hi rend="small">ス</hi>使節向<hi rend="small">フヲレ</hi>東<hi rend="small">ニ</hi>、猶<hi rend="small">コトシ二</hi>大旱<hi rend="small">ノ</hi>雲霓<hi rend="small">ノ一</hi>、崎嶇冒</ab>
+<ab xml:id="c040L05" type="column" n="L05">渉<hi rend="small">メ</hi>文興無<hi rend="small">シレ</hi>恙、恭喜々々、傳<hi rend="small">ヘ</hi>聞<hi rend="small">ク</hi>公逸才飄舉、高論妙趣</ab>
+<ab xml:id="c040L06" type="column" n="L06">噓<hi rend="small">ニレ</hi>枯<hi rend="small">ヲ</hi>吹<hi rend="small">メレ</hi>生、奉<hi rend="small">二</hi>行秘書<hi rend="small">ヲ一</hi>來<hi rend="small">ル</hi>、非<hi rend="small">ンハ二</hi>其彌<hi rend="small">テレ</hi>中<hi rend="small">ニ</hi>而彪<hi rend="small">アヤアルレ</hi>外<hi rend="small">ニ</hi>者<hi rend="small">ニ一</hi>、何<hi rend="small">ソ</hi>如<hi rend="small">クナランレ</hi>斯<hi rend="small">ノ</hi></ab>
+<ab xml:id="c040L07" type="column" n="L07">乎、僕寒郷<hi rend="small">ノ</hi>之處士、竊喜<hi rend="small">フ</hi>千載之一時、欲<hi rend="small">ス下</hi>一<hi rend="small">タヒ</hi>持<hi rend="small">メ二</hi>布鼓<hi rend="small">ヲ一</hi>過<hi rend="small">ント中</hi></ab>
+<ab xml:id="c040L08" type="column" n="L08">雷門<hi rend="small">ヲ上</hi>然<hi rend="small">ルニ</hi>為<hi rend="small">メニ二</hi>囿禁<hi rend="small">ノ</hi>所<hi rend="small">ノレ</hi>阻<hi rend="small">テ</hi>、誤<hi rend="small">テ</hi>賦<hi rend="small">メ二</hi>蕪詞<hi rend="small">ヲ一</hi>以<hi rend="small">テ</hi>奉<hi rend="small">二</hi>呈<hi rend="small">シ</hi>茲案下<hi rend="small">ニ一</hi>、伏<hi rend="small">メ</hi>乞<hi rend="small">フ</hi></ab>
+<ab xml:id="c040L09" type="column" n="L09">蒙<hi rend="small">ランコトヲ二</hi>電覽<hi rend="small">ヲ一</hi>賜<hi rend="small">ハハ二</hi>高和<hi rend="small">ヲ一</hi>是<hi rend="small">レ</hi>僕<hi rend="small">カ</hi>榮幸也、</ab>
+<ab xml:id="c040L10" type="column" n="L10">奉呈李海皐</ab>
+<pb n="041" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/40"/>
+<ab xml:id="c041R01" type="column" n="R01">騰雲蜃氣擁牙檣、彩鷁飄然度渺茫、灑々詩篇堆月</ab>
+<ab xml:id="c041R02" type="column" n="R02">露、翩々書記挾風霜、燈前説史自重席、窓下衝杯獨</ab>
+<ab xml:id="c041R03" type="column" n="R03">擅場、馬首東行望富嶽、賦成金玉滿奚囊、</ab>
+<ab xml:id="c041R04" type="column" n="R04">奉和九松瓊韻　海皐</ab>
+<ab xml:id="c041R05" type="column" n="R05">河橋銀浪動歸檣、爲別殊方極杳茫、病裡詩篇雷海</ab>
+<ab xml:id="c041R06" type="column" n="R06">嶽、天涯羈旅換星霜、高雲南北悲人事、明月尋常記</ab>
+<ab xml:id="c041R07" type="column" n="R07">夢場、遥想九松軒上倚、一般秋思滿笈囊、</ab>
+<ab xml:id="c041R08" type="column" n="R08">啓製述官矩軒朴公案下　九松軒</ab>
+<ab xml:id="c041R09" type="column" n="R09">東武大礼既<hi rend="small">ニ</hi>竣<hi rend="small">ヘテ</hi>、丈旆再<hi rend="small">タヒ</hi>憩<hi rend="small">フ二</hi>此<hi rend="small">ノ</hi>地<hi rend="small">ニ一</hi>、動定戩<hi rend="small">コク</hi>々穀<hi rend="small">ヨリ</hi>、恭喜々々、</ab>
+<ab xml:id="c041R10" type="column" n="R10">先月七日於<hi rend="small">テ二</hi>起<hi rend="small">ヲコシノ</hi>驛<hi rend="small">ニ一</hi>托<hi rend="small">レ</hi>人<hi rend="small">ニ</hi>奉<hi rend="small">二</hi>呈<hi rend="small">ス</hi>鄙詩二首及<hi rend="small">ヒ</hi>養蚯蚓索</ab>
+<ab xml:id="c041L01" type="column" n="L01">上険竿伎等<hi rend="small">ノ</hi>雜記<hi rend="small">一</hi>、辱<hi rend="small">ク</hi>賜<hi rend="small">フ二</hi>高和一絶<hi rend="small">ヲ一</hi>恩佩多々、見<hi rend="small">ル二</hi>公<hi rend="small">ノ</hi>之</ab>
+<ab xml:id="c041L02" type="column" n="L02">詩<hi rend="small">一</hi>、格律精嚴、詞調穩愜、實<hi rend="small">ニ</hi>是<hi rend="small">レ</hi>大雅<hi rend="small">ノ</hi>之音<hi rend="small">ナルカナ</hi>哉也星使東行</ab>
+<ab xml:id="c041L03" type="column" n="L03">之日、徒<hi rend="small">ニ</hi>有<hi rend="small">二</hi>半面<hi rend="small">ノ</hi>之識<hi rend="small">一</hi>、今日幸<hi rend="small">ニ</hi>接<hi rend="small">ス二</hi>清範<hi rend="small">ヲ一</hi>、其<hi rend="small">ノ</hi>喜可<hi rend="small">シレ</hi>掬<hi rend="small">ス</hi>也、混<hi rend="small">メ二</hi></ab>
+<ab xml:id="c041L04" type="column" n="L04">公<hi rend="small">ノ</hi>之涵量<hi rend="small">ニ一</hi>於僕<hi rend="small">カ</hi>一句<hi rend="small">ノ</hi>水<hi rend="small">ヲ一</hi>、寧<hi rend="small">ソ</hi>有<hi rend="small">ンヤ二</hi>淫<hi rend="small">ハシ</hi>以<hi rend="small">テレ</hi>渇湯<hi rend="small">ルノ</hi>之嘆<hi rend="small">一</hi>乎、仰</ab>
+<ab xml:id="c041L05" type="column" n="L05">冀<hi rend="small">ハ</hi>容<hi rend="small">メ二</hi>僕<hi rend="small">ヲ一</hi>便坐、和<hi rend="small">シ二</hi>答先所<hi rend="small">ノレ</hi>呈<hi rend="small">スル</hi>鄙作<hi rend="small">ヲ一</hi>以<hi rend="small">テ</hi>賜<hi rend="small">ヘレ</hi>之、重贈巴記一</ab>
+<ab xml:id="c041L06" type="column" n="L06">絶薄儀一包以<hi rend="small">テ</hi>為<hi rend="small">スレ</hi>贄<hi rend="small">ト</hi>伏<hi rend="small">メ</hi>乞<hi rend="small">フ</hi>哂領、餘<hi rend="small">ハ</hi>陳<hi rend="small">フ二</hi>筆語<hi rend="small">ヲ一</hi>不乙、</ab>
+<ab xml:id="c041L07" type="column" n="L07">奉呈朴矩軒</ab>
+<ab xml:id="c041L08" type="column" n="L08">冠佩巍々實使哉、翩々文華漢人才偏思分得金莖</ab>
+<ab xml:id="c041L09" type="column" n="L09">露、應是相如消渇來、</ab>
+<ab xml:id="c041L10" type="column" n="L10">奉和西河詞伯韻　矩軒</ab>
+<pb n="042" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/41"/>
+<ab xml:id="c042R01" type="column" n="R01">熬背山川氣壮哉、騷人筆下繡爲才、逢場宿債休相</ab>
+<ab xml:id="c042R02" type="column" n="R02">問、万里籃輿駄病來、</ab>
+<ab xml:id="c042R03" type="column" n="R03">奉寄李濟菴　九松軒</ab>
+<ab xml:id="c042R04" type="column" n="R04">夏亭緑樹動軽陰、相遇羨君白雪音、別後独看翠上</ab>
+<ab xml:id="c042R05" type="column" n="R05">月、秋風愁殺没絃琴</ab>
+<ab xml:id="c042R06" type="column" n="R06">奉和西河　濟菴</ab>
+<ab xml:id="c042R07" type="column" n="R07">知子讀書最桂陰、白雲流水抱奇音、萬里一詩初識</ab>
+<ab xml:id="c042R08" type="column" n="R08">面、毋問字之海山琴、</ab>
+<ab xml:id="c042R09" type="column" n="R09">奉呈李海皐　九松軒</ab>
+<ab xml:id="c042R10" type="column" n="R10">竹陰夏簟覓新知、杯酒豪談日影移、倒載蹇驢傷別</ab>
+<ab xml:id="c042L01" type="column" n="L01">去、似山簡想習家池、</ab>
+<ab xml:id="c042L02" type="column" n="L02">奉和九松惠韻　海皐</ab>
+<ab xml:id="c042L03" type="column" n="L03">重逢還似舊相知、樓影依々惜屢移、幾許離亭無限</ab>
+<ab xml:id="c042L04" type="column" n="L04">意、不禁風翻向天池、</ab>
+<ab xml:id="c042L05" type="column" n="L05">筆語</ab>
+<ab xml:id="c042L06" type="column" n="L06">翼</ab>
+<ab xml:id="c042L07" type="column" n="L07">五月七日於<hi rend="small">テ二</hi>起<hi rend="small">ノ</hi>驛<hi rend="small">ニ一</hi>所<hi rend="small">ノレ</hi>呈<hi rend="small">スル</hi>之養蚯蚓索上險竿伎等<hi rend="small">ノ</hi>之</ab>
+<ab xml:id="c042L08" type="column" n="L08">雜記見<hi rend="small">ルヤレ</hi>之<hi rend="small">ヲ</hi>手否<hi rend="small">ヤ</hi></ab>
+<ab xml:id="c042L09" type="column" n="L09">矩軒</ab>
+<ab xml:id="c042L10" type="column" n="L10">混<hi rend="small">メ</hi>已<hi rend="small">ニ</hi>兼見<hi rend="small">テ</hi>而入<hi rend="small">二</hi>於乱抽中<hi rend="small">ニ一</hi>、不<hi rend="small">レ</hi>能<hi rend="small">二</hi>搜出<hi rend="small">スルコト一</hi>矣、更<hi rend="small">ニ</hi>賜<hi rend="small">ヘ二</hi>一本<hi rend="small">ヲ一</hi>、當<hi rend="small">ニヘキ二</hi></ab>
+<pb n="043" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/42"/>
+<ab xml:id="c043R01" type="column" n="R01">徐<hi rend="small">リ</hi>觀<hi rend="small">テ</hi>而有<hi rend="small">ルレ</hi>報<hi rend="small">スルコト</hi>耳<hi rend="small">ノミ</hi>、</ab>
+<ab xml:id="c043R02" type="column" n="R02">翼</ab>
+<ab xml:id="c043R03" type="column" n="R03">推察<hi rend="small">スルニ</hi>乱<hi rend="small">テ</hi>在<hi rend="small">テ二</hi>篋中<hi rend="small">ニ一</hi>、而<hi rend="small">メ</hi>重<hi rend="small">テ</hi>謄<hi rend="small">二</hi>写<hi rend="small">メ</hi>一巻<hi rend="small">ヲ一</hi>、以<hi rend="small">テ</hi>已<hi rend="small">ニ</hi>附<hi rend="small">セ二</hi>贈詩之封中<hi rend="small">ニ一</hi>、</ab>
+<ab xml:id="c043R04" type="column" n="R04">矩軒</ab>
+<ab xml:id="c043R05" type="column" n="R05">諾</ab>
+<ab xml:id="c043R06" type="column" n="R06">翼</ab>
+<ab xml:id="c043R07" type="column" n="R07">詩<hi rend="small">ノ</hi>之有<hi rend="small">ル二</hi>倡和<hi rend="small">一</hi>古人已<hi rend="small">ニ</hi>然<hi rend="small">カリ</hi>、而<hi rend="small">メ</hi>初唐盛唐但<hi rend="small">シ</hi>和<hi rend="small">シ二</hi>其事<hi rend="small">ヲ一</hi>和<hi rend="small">メ二</hi>其</ab>
+<ab xml:id="c043R08" type="column" n="R08">意<hi rend="small">ヲ一</hi>而未<hi rend="small">タレ</hi>和<hi rend="small">ス二</hi>其韻<hi rend="small">ヲ一</hi>、元白以来、乃有<hi rend="small">二</hi>和韻<hi rend="small">一</hi>、後又有<hi rend="small">二</hi>用韻次</ab>
+<ab xml:id="c043R09" type="column" n="R09">韻及反韻<hi rend="small">一</hi>、總<hi rend="small">テ</hi>謂<hi rend="small">フレ</hi>之<hi rend="small">ヲ</hi>和韻<hi rend="small">ト一</hi>、今吾邦多<hi rend="small">ク</hi>用<hi rend="small">二</hi>次韻<hi rend="small">ヲ一</hi>、次韻<hi rend="small">ハ</hi>者因<hi rend="small">テ二</hi></ab>
+<ab xml:id="c043R10" type="column" n="R10">韻礙<hi rend="small">ノ</hi>之不<hi rend="small">ルニレ</hi>變<hi rend="small">一</hi>而有<hi rend="small">リレ</hi>窮<hi rend="small">スルコト</hi>焉、故<hi rend="small">ニ</hi>間犯<hi rend="small">メ二</hi>倡詩<hi rend="small">ノ</hi>之意<hi rend="small">ヲ一</hi>不<hi rend="small">レ</hi>雅<hi rend="small">ナラ</hi>也、明</ab>
+<ab xml:id="c043L01" type="column" n="L01">人<hi rend="small">ノ</hi>曰<hi rend="small">ク</hi>、和韻作<hi rend="small">スト二</hi>詩<hi rend="small">ノ</hi>崇<hi rend="small">ヲ一</hi>、嘉靖中<hi rend="small">ノ</hi>之諸子扣韻稀也、李濟南</ab>
+<ab xml:id="c043L02" type="column" n="L02">曾<hi rend="small">テ</hi>無<hi rend="small">シレ</hi>之、僕竊<hi rend="small">ニ</hi>謂<hi rend="small">ラク</hi>如<hi rend="small">ク二</hi>初唐盛唐<hi rend="small">ノ一</hi>和<hi rend="small">シ二</hi>其事<hi rend="small">ヲ一</hi>和<hi rend="small">セハ二</hi>其意<hi rend="small">ヲ一</hi>是雅也、</ab>
+<ab xml:id="c043L03" type="column" n="L03">請<hi rend="small">フ</hi>聞<hi rend="small">ン二</hi>高明<hi rend="small">ノ</hi>之説<hi rend="small">ヲ一</hi>、</ab>
+<ab xml:id="c043L04" type="column" n="L04">矩軒</ab>
+<ab xml:id="c043L05" type="column" n="L05">從容唱酬、不<hi rend="small">メ</hi>必<hi rend="small">シモ</hi>歩<hi rend="small">セレ</hi>韻<hi rend="small">ヲ</hi>、而至<hi rend="small">テハ二</hi>於逢場爛漫之際<hi rend="small">一</hi>、因<hi rend="small">テ二</hi>其韻<hi rend="small">ニ</hi></ab>
+<ab xml:id="c043L06" type="column" n="L06">而和<hi rend="small">スレ</hi>之、似<hi rend="small">レ</hi>無<hi rend="small">ニレ</hi>妨、歩<hi rend="small">スルト</hi>与<hi rend="small">トレ</hi>不<hi rend="small">ルトレ</hi>歩<hi rend="small">セ</hi>、不<hi rend="small">レ</hi>足<hi rend="small">レ</hi>関<hi rend="small">ルニレ</hi>念<hi rend="small">ヲ</hi>唯看<hi rend="small">ルヘシ二</hi>其意匠<hi rend="small">ヲ一</hi>而</ab>
+<ab xml:id="c043L07" type="column" n="L07">已、</ab>
+<ab xml:id="c043L08" type="column" n="L08">翼出<hi rend="small">シテ二</hi>小石<hi rend="small">ヲ一</hi>示<hi rend="small">メ二</hi>矩軒<hi rend="small">ニ一</hi>曰</ab>
+<ab xml:id="c043L09" type="column" n="L09">此<hi rend="small">ノ</hi>石出<hi rend="small">ツ二</hi>於大和州<hi rend="small">ノ</hi>山中<hi rend="small">ヨリ一</hi>、驟雨穿<hi rend="small">テハレ</hi>土、突然<hi rend="small">トメ</hi>自<hi rend="small">リ二</hi>其<hi rend="small">ノ</hi>中<hi rend="small">一</hi>出<hi rend="small">ツ</hi>、有<hi rend="small">二</hi></ab>
+<ab xml:id="c043L10" type="column" n="L10">大<hi rend="small">サ</hi>口<hi rend="small">ナル</hi>如<hi rend="small">シレ</hi>瓜<hi rend="small">ノ</hi>、始出<hi rend="small">ルトキハ</hi>無<hi rend="small">シレ</hi>口、以<hi rend="small">テレ</hi>錐<hi rend="small">ヲ</hi>徐<hi rend="small">カニ</hi>鑿<hi rend="small">テハ</hi>従<hi rend="small">リ二</hi>中<hi rend="small">一</hi>少<hi rend="small">シク</hi>出<hi rend="small">スレ</hi>砂<hi rend="small">ヲ</hi>、急<hi rend="small">ニ</hi>鑿<hi rend="small">テハ</hi>則口</ab>
+<pb n="044" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/43"/>
+<ab xml:id="c044R01" type="column" n="R01">吻爛<hi rend="small">トメ</hi>而如<hi rend="small">シレ</hi>鋸<hi rend="small">ノ</hi>、大<hi rend="small">ナル</hi>者<hi rend="small">ハ</hi>中空<hi rend="small">ニメ</hi>能<hi rend="small">ク</hi>受<hi rend="small">クレ</hi>水<hi rend="small">ヲ</hi>、宜<hi rend="small">シクヘシレ</hi>挿<hi rend="small">ムレ</hi>花<hi rend="small">ヲ</hi>此石小<hi rend="small">ニメ</hi>不<hi rend="small">レ</hi>可<hi rend="small">レ</hi></ab>
+<ab xml:id="c044R02" type="column" n="R02">挿<hi rend="small">ム二</hi>花枝<hi rend="small">ヲ一</hi>、然<hi rend="small">レトモ</hi>為<hi rend="small">ハ二</hi>水滴<hi rend="small">ト一</hi>是可也、献<hi rend="small">セン二</hi>之<hi rend="small">ヲ</hi>公<hi rend="small">ニ一</hi>、</ab>
+<ab xml:id="c044R03" type="column" n="R03">矩軒</ab>
+<ab xml:id="c044R04" type="column" n="R04">異<hi rend="small">ナルカナ</hi>哉、當<hi rend="small">ニヘシ下</hi>帰<hi rend="small">テ</hi>向<hi rend="small">フ二</hi>成都卜肆<hi rend="small">ニ一</hi></ab>
+<ab xml:id="c044R05" type="column" n="R05"><hi rend="small">此石少<hi rend="small">シク</hi>用<hi rend="small">ユレ</hi>漆<hi rend="small">ヲ</hi>知<hi rend="small">ル</hi>軒乃指<hi rend="small">メレ</hi>漆、書<hi rend="small">メ二</hi>席<hi rend="small">ニ一</hi>曰<hi rend="small">ク</hi>是<hi rend="small">レ</hi>如<hi rend="small">レ</hi>何<hi rend="small">ン</hi>、翼而<hi rend="small">メ</hi>以<hi rend="small">テレ</hi>｜指<hi rend="small">ヲ</hi>書<hi rend="small">シレ</hi>席<hi rend="small">ニ</hi>曰<hi rend="small">ク</hi>質有<hi rend="small">二</hi>頃側<hi rend="small">一</hi>、故<hi rend="small">ニ</hi>以<hi rend="small">レ</hi>漆<hi rend="small">ヲ</hi>正<hi rend="small">シ二</hi>直之<hi rend="small">ヲ一</hi></hi></ab>
+<ab xml:id="c044R06" type="column" n="R06">翼</ab>
+<ab xml:id="c044R07" type="column" n="R07">何遜<hi rend="small">カ</hi>曰、念<hi rend="small">ヘハ二</hi>此<hi rend="small">ノ</hi>一筵<hi rend="small">ノ</hi>笑<hi rend="small">ヲ一</hi>、分<hi rend="small">テ</hi>為<hi rend="small">ラント二</hi>兩地<hi rend="small">ノ</hi>愁<hi rend="small">ト一</hi>、是<hi rend="small">ノ</hi>會<hi rend="small">ノ</hi>之意<hi rend="small">カ</hi>乎、</ab>
+<ab xml:id="c044R08" type="column" n="R08">諸客各々點頭</ab>
+<ab xml:id="c044R09" type="column" n="R09">啓朴矩軒案下　九杏軒</ab>
+<ab xml:id="c044R10" type="column" n="R10">昨日於<hi rend="small">テ二</hi>鳴海驛<hi rend="small">ニ一</hi>初<hi rend="small">テ</hi>為<hi rend="small">ル二</hi>龍門<hi rend="small">ノ</hi>客<hi rend="small">ト一</hi>、公不<hi rend="small">レ</hi>拒<hi rend="small">二</hi>僕<hi rend="small">カ</hi>卑陋<hi rend="small">ヲ一</hi>、接誘惇</ab>
+<ab xml:id="c044L01" type="column" n="L01">惇不<hi rend="small">ス二</hi>啻<hi rend="small">メ</hi>倡<hi rend="small">ニ</hi>道<hi rend="small">スルカコトク</hi>兒童<hi rend="small">ヲ一</hi>、何<hi rend="small">ソ</hi>如<hi rend="small">クレ</hi>此厚情<hi rend="small">ナルヤ</hi>乎、然<hi rend="small">レトモ</hi>以<hi rend="small">テ二</hi>言語不<hi rend="small">ヲレ</hi>通<hi rend="small">セ</hi>、<hi rend="small">一</hi>不<hi rend="small">レ</hi></ab>
+<ab xml:id="c044L02" type="column" n="L02">能<hi rend="small">レ</hi>述<hi rend="small">ルコト二</hi>鄙懐<hi rend="small">ヲ一</hi>、黙々告<hi rend="small">テレ</hi>別<hi rend="small">ヲ</hi>歸<hi rend="small">ルレ</hi>家<hi rend="small">ニ</hi>、遺念多々、故<hi rend="small">ニ</hi>又來<hi rend="small">テ二</hi>此<hi rend="small">ノ</hi>地<hi rend="small">ニ一</hi>掃<hi rend="small">ス二</hi></ab>
+<ab xml:id="c044L03" type="column" n="L03">驛門<hi rend="small">ヲ一</hi>、冀<hi rend="small">ハ</hi>容<hi rend="small">メ二</hi>便坐<hi rend="small">ヲ一</hi>、不<hi rend="small">サレレ</hi>吝<hi rend="small">シムコト二</hi>牙後<hi rend="small">ノ</hi>慧<hi rend="small">ヲ一</hi>、奉<hi rend="small">二</hi>呈<hi rend="small">ス</hi>鄙詩二首<hi rend="small">ヲ一</hi>一絶請<hi rend="small">フ二</hi></ab>
+<ab xml:id="c044L04" type="column" n="L04">高和<hi rend="small">ヲ一</hi>律<hi rend="small">ハ</hi>不<hi rend="small">ス二</hi>必<hi rend="small">シモ</hi>請<hi rend="small">ハレ</hi>和<hi rend="small">ヲ</hi>、有<hi rend="small">ハレ</hi>聞賜<hi rend="small">ヘレ</hi>之<hi rend="small">ヲ</hi>、頓首、</ab>
+<ab xml:id="c044L05" type="column" n="L05">奉呈朴矩軒　九杏軒</ab>
+<ab xml:id="c044L06" type="column" n="L06">三韓使節是雄才、風動管絃宿霧開、富嶽奇雲漫曳</ab>
+<ab xml:id="c044L07" type="column" n="L07">袂、琵湖晴色自催杯、雕龍曾出墨池去、繡虎已過學</ab>
+<ab xml:id="c044L08" type="column" n="L08">海來、偏想昔時漢家傑、更令仙客問蓬萊、</ab>
+<ab xml:id="c044L09" type="column" n="L09">辭家万里思悠然、江海壮遊詩幾篇、君見野亭投轄</ab>
+<ab xml:id="c044L10" type="column" n="L10">地、明朝更在白雲辺、</ab>
+<pb n="045" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/44"/>
+<ab xml:id="c045R01" type="column" n="R01">和呈九杏詞案　矩軒</ab>
+<ab xml:id="c045R02" type="column" n="R02">蓬瀛帰意便超然、天與真縁付短篇、當記禪樓萍水</ab>
+<ab xml:id="c045R03" type="column" n="R03">會、參商一夜更何辺、</ab>
+<ab xml:id="c045R04" type="column" n="R04">奉呈濟菴詞仙　九杏軒</ab>
+<ab xml:id="c045R05" type="column" n="R05">鷃鴳蓬下少人知、幸遇大鵬南海移、乞那背時萍水</ab>
+<ab xml:id="c045R06" type="column" n="R06">會、一樽万里入天池、</ab>
+<ab xml:id="c045R07" type="column" n="R07">和贈九松　濟菴</ab>
+<ab xml:id="c045R08" type="column" n="R08">高松氣勢白雲知、邂逅每心信宿移、別懐萬里論多</ab>
+<ab xml:id="c045R09" type="column" n="R09">少、好把洋瀾作硯池、</ab>
+<ab xml:id="c045R10" type="column" n="R10">奉寄海皐詞仙　九松軒</ab>
+<ab xml:id="c045L01" type="column" n="L01">停車驛舎雅筵開韓客従來穩下才滿座薫風離別</ab>
+<ab xml:id="c045L02" type="column" n="L02">曲、偏疑使我在蘭臺、</ab>
+<ab xml:id="c045L03" type="column" n="L03">和贈九杏　海皐</ab>
+<ab xml:id="c045L04" type="column" n="L04">離歌漠々別尊開、巴曲慚酬倚馬才、征駕一分應萬</ab>
+<ab xml:id="c045L05" type="column" n="L05">里、張州落日滿樓臺、</ab>
+<ab xml:id="c045L06" type="column" n="L06">奉贈趙活菴　九松軒</ab>
+<ab xml:id="c045L07" type="column" n="L07">杏林茂穀物光新、帰國方逢揺落辰、肘下錦囊滿仙</ab>
+<ab xml:id="c045L08" type="column" n="L08">藥、知君仁術幾回春、</ab>
+<ab xml:id="c045L09" type="column" n="L09">次九松軒教　活菴</ab>
+<ab xml:id="c045L10" type="column" n="L10">異國相逢景蓋新、詩情酒意共茲辰、多慚拙業無長</ab>
+<pb n="046" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/45"/>
+<ab xml:id="c046R01" type="column" n="R01">術、豈望濟人壽域春、</ab>
+<ab xml:id="c046R02" type="column" n="R02">翼</ab>
+<ab xml:id="c046R03" type="column" n="R03">書<hi rend="small">メ</hi>曰<hi rend="small">ク</hi>臨<hi rend="small">テレ</hi>別<hi rend="small">ニ</hi>涙盈<hi rend="small">ツ二</hi>襟<hi rend="small">ニ一</hi>、鯢海萬里冒<hi rend="small">スレ</hi>險<hi rend="small">ヲ</hi>力<hi rend="small">メテ</hi>摂調可<hi rend="small">メ</hi>也、</ab>
+<ab xml:id="c046R04" type="column" n="R04">濟菴</ab>
+<ab xml:id="c046R05" type="column" n="R05">浮世如<hi rend="small">レ</hi>夢<hi rend="small">ノ</hi></ab>
+<ab xml:id="c046R06" type="column" n="R06">奉呈朴矩軒　幽篁軒</ab>
+<ab xml:id="c046R07" type="column" n="R07">客舎清樽對夕曛、風流才子喜同羣、文章多是州玄</ab>
+<ab xml:id="c046R08" type="column" n="R08">筆、千載佳名復在君、</ab>
+<ab xml:id="c046R09" type="column" n="R09">奉和幽篁軒　矩軒</ab>
+<ab xml:id="c046R10" type="column" n="R10">萍水賓筵日欲曛、聯翩詩侶爛成群、此去孤舟便千</ab>
+<ab xml:id="c046L01" type="column" n="L01">里、月到逢隱如見君、</ab>
+<ab xml:id="c046L02" type="column" n="L02">奉呈李濟菴　幽篁軒</ab>
+<ab xml:id="c046L03" type="column" n="L03">嗟君日々客逢新、野水山雲情最親、可怜枕辺窓下</ab>
+<ab xml:id="c046L04" type="column" n="L04">月、愁看萬里故國人、</ab>
+<ab xml:id="c046L05" type="column" n="L05">奉和幽篁軒　濟菴</ab>
+<ab xml:id="c046L06" type="column" n="L06">世間何限白頭新、萬里雲萍喜独親、青丘處々幽篁</ab>
+<ab xml:id="c046L07" type="column" n="L07">秀、月落庭空憶遠人、</ab>
+<ab xml:id="c046L08" type="column" n="L08">奉呈李海皐　幽篁軒</ab>
+<ab xml:id="c046L09" type="column" n="L09">白露梧桐半欲秋、天涯萬里夕雲愁、驛亭駐馬風騷</ab>
+<ab xml:id="c046L10" type="column" n="L10">客、賦就似王粲上樓、</ab>
+<pb n="047" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/46"/>
+<ab xml:id="c047R01" type="column" n="R01">奉和幽篁　海皐</ab>
+<ab xml:id="c047R02" type="column" n="R02">別路蟬声已帶秋、重逢蕭寺又離愁、青棕脩竹依々</ab>
+<ab xml:id="c047R03" type="column" n="R03">路、夢逐晨雲客下樓、</ab>
+<ab xml:id="c047R04" type="column" n="R04">奉呈李濟菴　幽篁軒</ab>
+<ab xml:id="c047R05" type="column" n="R05">萬里路程半値秋、寥々風露思悠々、太行山上不停</ab>
+<ab xml:id="c047R06" type="column" n="R06">駕、回首白雲增客愁、</ab>
+<ab xml:id="c047R07" type="column" n="R07">奉和幽篁　濟菴</ab>
+<ab xml:id="c047R08" type="column" n="R08">隨雲西及故園秋、蟬滿江州客路悠、別鶴天長琴自</ab>
+<ab xml:id="c047R09" type="column" n="R09">語、幽篁明月百年愁、</ab>
+<ab xml:id="c047R10" type="column" n="R10">奉呈李海皐　幽篁</ab>
+<ab xml:id="c047L01" type="column" n="L01">客情秋近動尊罍、宴会恰高陽酒徒、賦就扶桑方紙</ab>
+<ab xml:id="c047L02" type="column" n="L02">貴、金壺攜調惠投吾</ab>
+<ab xml:id="c047L03" type="column" n="L03">奉和幽篁別詩　海皐</ab>
+<ab xml:id="c047L04" type="column" n="L04">浅酌桑落値松鱸、離恨殊方惜我徒、明月幽篁琴曲</ab>
+<ab xml:id="c047L05" type="column" n="L05">遠、知君時節定思吾</ab>
+<pb n="048" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/47"/>
+<pb n="049" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/48"/>
+<pb n="050" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/49"/>
+<pb n="051" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/50"/>
+<ab xml:id="c051L01" type="label" n="L01">桑韓鏘鏗錄卷之下</ab>
+<ab xml:id="c051L02" type="column" n="L02">呈<hi rend="small">スル二</hi>朴學士<hi rend="small">ニ一</hi>書　鷄鶵軒</ab>
+<ab xml:id="c051L03" type="column" n="L03">伏<hi rend="small">メ</hi>聞<hi rend="small">ク</hi>今春貴國、令<hi rend="small">メ下</hi>聘使<hi rend="small">ヲ</hi>來<hi rend="small">テ</hi>修<hi rend="small">セ二</hi>隣好<hi rend="small">ヲ一</hi>、儀盛<hi rend="small">カンニ</hi>物腆<hi rend="small">シ</hi>、寔<hi rend="small">ニ</hi>為<hi rend="small">二</hi>國</ab>
+<ab xml:id="c051L04" type="column" n="L04">事<hi rend="small">ノ</hi>之巨標<hi rend="small">一</hi>也、坤神玄感<hi rend="small">メ</hi>、水族潛逃、跋涉<hi rend="small">シテ二</hi>於數千里<hi rend="small">ヲ一</hi>舟</ab>
+<ab xml:id="c051L05" type="column" n="L05">車無<hi rend="small">クレ</hi>恙、而<hi rend="small">メ</hi>入<hi rend="small">ル二</hi>於桑域<hi rend="small">ニ一</hi>、豈<hi rend="small">ニ</hi>貴國一方<hi rend="small">ノ</hi>之慶<hi rend="small">ナランヤ</hi>亦慰<hi rend="small">スル二</hi>茲土群</ab>
+<ab xml:id="c051L06" type="column" n="L06">姓<hi rend="small">ノ</hi>之望<hi rend="small">ヲ一</hi>而已矣、恭<hi rend="small">シク</hi>惟<hi rend="small">ルニ</hi>朝鮮箕封<hi rend="small">ノ</hi>之時、為<hi rend="small">二</hi>帝<hi rend="small">ノ</hi>師國<hi rend="small">一</hi>、九疇</ab>
+<ab xml:id="c051L07" type="column" n="L07">以<hi rend="small">テ</hi>起<hi rend="small">リ</hi>、聖教以<hi rend="small">テ</hi>行<hi rend="small">ハル</hi>、猶考<hi rend="small">ルニ二</hi>於上世<hi rend="small">ニ一</hi>、版圖通<hi rend="small">二</hi>禹籍<hi rend="small">ニ一</hi>、甲子並<hi rend="small">フ二</hi>堯</ab>
+<ab xml:id="c051L08" type="column" n="L08">璿<hi rend="small">ニ一</hi>、淵源故<hi rend="small">ニ</hi>當<hi rend="small">ニヘシレ</hi>然<hi rend="small">ル</hi>、是以<hi rend="small">テ</hi>世々皥熙淳曜<hi rend="small">ノ</hi>之化、涵育蘊積<hi rend="small">メ</hi>、</ab>
+<ab xml:id="c051L09" type="column" n="L09">優<hi rend="small">ニ二</hi>优儷<hi rend="small">ス</hi>乎中華<hi rend="small">ニ一</hi>、而無<hi rend="small">ニ二</hi>殊邦与<hi rend="small">トレ</hi>之爭<hi rend="small">フレ</hi>光<hi rend="small">ヲ一</hi>也、宜<hi rend="small">ナルカナ</hi>矣歷代有<hi rend="small">ル</hi></ab>
+<pb n="052" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/51"/>
+<ab xml:id="c052R01" type="column" n="R01">風神清通、忠誠激烈、負<hi rend="small">ヒ二</hi>經綸之才<hi rend="small">ヲ一</hi>、擅<hi rend="small">ニシ二</hi>文陣之命<hi rend="small">ヲ一</hi>、天下人</ab>
+<ab xml:id="c052R02" type="column" n="R02">先生<hi rend="small">ナル</hi>者、筍立棊布動<hi rend="small">カセリ二</hi>馳名<hi rend="small">ヲ</hi>於遐陬異域<hi rend="small">ニ一</hi>赫々<hi rend="small">タル</hi>乎、養仙</ab>
+<ab xml:id="c052R03" type="column" n="R03">不<hi rend="small">二</hi>自<hi rend="small">ラ</hi>揣<hi rend="small">ラ一</hi>昔曾<hi rend="small">テ</hi>以<hi rend="small">テ</hi>為<hi rend="small">ラク</hi>若<hi rend="small">シ</hi>他年、朝鮮修<hi rend="small">メ二</hi>交聘<hi rend="small">ヲ一</hi>有<hi rend="small">テ二</hi>夫大人君</ab>
+<ab xml:id="c052R04" type="column" n="R04">子者<hi rend="small">ノ一</hi>來<hi rend="small">ル</hi>時<hi rend="small">ハ</hi>、則星躔之所<hi rend="small">ノレ</hi>當<hi rend="small">ル</hi>、雖<hi rend="small">トモ二</hi>去<hi rend="small">ルコト</hi>敝邑<hi rend="small">ヲ</hi>遼遠<hi rend="small">ナリト一</hi>須<hi rend="small">ク</hi>笈<hi rend="small">ヲ</hi>鼓<hi rend="small">シテ二</hi>藜章<hi rend="small">ニ</hi></ab>
+<ab xml:id="c052R05" type="column" n="R05">執<hi rend="small">二</hi>謁<hi rend="small">ヲ</hi>於詩賦壇上<hi rend="small">ニ一</hi>、一<hi rend="small">タヒ</hi>有<hi rend="small">ントレ</hi>觀<hi rend="small">ルコト二</hi>於大國<hi rend="small">ノ</hi>之風<hi rend="small">ヲ一</hi>矣、今也其所<hi rend="small">ノレ</hi></ab>
+<ab xml:id="c052R06" type="column" n="R06">期<hi rend="small">スル</hi>之時<hi rend="small">ニメ</hi>而門下<hi rend="small">ハ</hi>者其<hi rend="small">ノ</hi>所<hi rend="small">ノレ</hi>望<hi rend="small">ム</hi>之人也、當<hi rend="small">ニヘシレ</hi>遂<hi rend="small">ク二</hi>素望<hi rend="small">ヲ一</hi>、惜哉、養</ab>
+<ab xml:id="c052R07" type="column" n="R07">仙頽齢過<hi rend="small">キ二</hi>古希<hi rend="small">ニヲ一</hi>筋力共<hi rend="small">ニ</hi>悴憊、不<hi rend="small">レ</hi>能<hi rend="small">下</hi>速<hi rend="small">ニ</hi>即<hi rend="small">テレ</hi>行<hi rend="small">ニ</hi>抠<hi rend="small">カル二</hi>衣<hi rend="small">ヲ</hi>於衣</ab>
+<ab xml:id="c052R08" type="column" n="R08">門<hi rend="small">ニ一上</hi>也、因思将<hi rend="small">ニレ</hi>為<hi rend="small">ニ二</hi>繞<hi rend="small">ルレ</hi>指<hi rend="small">ヲ</hi>柔<hi rend="small">ト一</hi>也、既<hi rend="small">ニメ</hi>而以為<hi rend="small">ラク</hi>古人一行之書</ab>
+<ab xml:id="c052R09" type="column" n="R09">信往來比<hi rend="small">スル</hi>時<hi rend="small">ハレ</hi>見<hi rend="small">ルニ二</hi>之顔色<hi rend="small">ヲ一</hi>、則若<hi rend="small">キレ</hi>僕<hi rend="small">カ</hi>懸憙<hi rend="small">メ二</hi>其人<hi rend="small">ヲ一</hi>無<hi rend="small">キ二</hi>縁御李者<hi rend="small">ノ一</hi></ab>
+<ab xml:id="c052R10" type="column" n="R10">之於<hi rend="small">ケル二</hi>書信<hi rend="small">ニ一</hi>、豈不<hi rend="small">スヤレ</hi>勝<hi rend="small">ラ二</hi>徒<hi rend="small">ニ</hi>已<hi rend="small">ムニ一</hi>哉、率<hi rend="small">ニ</hi>之<hi rend="small">レ</hi>修<hi rend="small">メ二</hi>尺素<hi rend="small">ヲ一</hi>、陳<hi rend="small">二</hi>駑馬積悰<hi rend="small">ヲ一</hi></ab>
+<ab xml:id="c052L01" type="column" n="L01">以<hi rend="small">テ</hi>呈<hi rend="small">ス二</hi>左右<hi rend="small">ニ一</hi>、養仙窮巷之鄙人、不<hi rend="small">レ</hi>知通<hi rend="small">スル二</hi>尊者<hi rend="small">ニ</hi>語<hi rend="small">ヲ一</hi>、只恐<hi rend="small">ラクハシテ二</hi>且<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c052L02" type="column" n="L02">煩<hi rend="small">ハシ二</hi>瀆<hi rend="small">ヲ一</hi>統祈恕察、別録<hi rend="small">メ二</hi>所<hi rend="small">ノレ</hi>著<hi rend="small">ス</hi>華夷辨及<hi rend="small">ヒ</hi>野詩數首<hi rend="small">ヲ一</hi>奉<hi rend="small">レ</hi>汚<hi rend="small">シ二</hi></ab>
+<ab xml:id="c052L03" type="column" n="L03">尊聴<hi rend="small">一</hi>、賜<hi rend="small">ハハ二</hi>是正<hi rend="small">ヲ一</hi>幸莫<hi rend="small">シレ</hi>甚<hi rend="small">シキハ</hi>焉、猶華夷辨揮<hi rend="small">ヒ二</hi>彩毫<hi rend="small">ヲ一</hi>投<hi rend="small">セハ二</hi>一篇<hi rend="small">ノ</hi>之</ab>
+<ab xml:id="c052L04" type="column" n="L04">題辞<hi rend="small">ヲ一</hi>、誇<hi rend="small">テ二</hi>郷黨<hi rend="small">ニ一</hi>為<hi rend="small">二</hi>華衮<hi rend="small">ト一</hi>傳<hi rend="small">ヘテ二</hi>子孫<hi rend="small">ニ一</hi>為<hi rend="small">二</hi>贏金<hi rend="small">ト一</hi>者也、薄號數百</ab>
+<ab xml:id="c052L05" type="column" n="L05">葉、遙充<hi rend="small">テ二</hi>贄儀<hi rend="small">ニ一</hi>畧表<hi rend="small">ス二</hi>區々<hi rend="small">ノ</hi>誠<hi rend="small">ヲ一</hi>、笑納為<hi rend="small">二</hi>至感<hi rend="small">ト一</hi></ab>
+<ab xml:id="c052L06" type="column" n="L06">振鐸韓夫子星槎道復東衣冠循聖曲礼樂儼皇衷</ab>
+<ab xml:id="c052L07" type="column" n="L07">滄海唯看日素波若駕空欲濟無一葦何歳坐春風</ab>
+<ab xml:id="c052L08" type="column" n="L08">奉朝鮮學士及諸公　鵲鶵軒</ab>
+<ab xml:id="c052L09" type="column" n="L09">僕日東野人、栁川寒士、巣<hi rend="small">二</hi>其林藪<hi rend="small">ニ一</hi>而不<hi rend="small">レ</hi>覩<hi rend="small">二</hi>華都<hi rend="small">ノ</hi>之壮</ab>
+<ab xml:id="c052L10" type="column" n="L10">麗<hi rend="small">ヲ一</hi>、歌<hi rend="small">フ二</hi>其墳砥<hi rend="small">ヲ一</hi>而未<hi rend="small">タレ</hi>知<hi rend="small">ラ二</hi>藍田<hi rend="small">ノ</hi>之美玉<hi rend="small">ヲ一</hi>、謭劣鄙薄無<hi rend="small">二</hi>有<hi rend="small">ルコト</hi>一</ab>
+<pb n="053" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/52"/>
+<ab xml:id="c053R01" type="column" n="R01">長焉<hi rend="small">一</hi>、只<hi rend="small">ス</hi>故<hi rend="small">ニ</hi>不<hi rend="small">レ</hi>能<hi rend="small">下</hi>斟<hi rend="small">二</hi>酌道德<hi rend="small">ヲ一</hi>、餔<hi rend="small">二</hi>歠<hi rend="small">メ</hi>仁義<hi rend="small">ヲ一</hi>、以<hi rend="small">テ</hi>漸<hi rend="small">ムコト中</hi>乎縉紳先</ab>
+<ab xml:id="c053R02" type="column" n="R02">生<hi rend="small">ノ</hi>之庭階<hi rend="small">ニ上</hi>也、無<hi rend="small">ラント二</hi>不<hi rend="small">レ</hi>祈<hi rend="small">ル</hi>而<hi rend="small">二</hi>恧乎、近<hi rend="small">コロ</hi>聞<hi rend="small">ク</hi>聘礼竣<hi rend="small">テレ</hi>事<hi rend="small">ヲ</hi>瑞旅再<hi rend="small">タヒ</hi></ab>
+<ab xml:id="c053R03" type="column" n="R03">抵<hi rend="small">ル二</hi>赤關<hi rend="small">ニ一</hi>、即擬<hi rend="small">スルニ二</hi>負<hi rend="small">ヒレ</hi>笈<hi rend="small">ヲ</hi>盤辜經<hi rend="small">テ</hi>問<hi rend="small">ント二</hi>聖賢<hi rend="small">ノ</hi>之風<hi rend="small">ヲ一</hi>、無如<hi rend="small">ロト下</hi>古稀<hi rend="small">ヲ</hi>、何<hi rend="small">ントモ</hi>徒<hi rend="small">ニ</hi></ab>
+<ab xml:id="c053R04" type="column" n="R04">悵々<hi rend="small">タルノミ</hi>耳、僕嘗<hi rend="small">テ</hi>述<hi rend="small">ブ二</hi>華夷辨<hi rend="small">ヲ一</hi>、非<hi rend="small">ス二</hi>卑<hi rend="small">シメレ</hi>人<hi rend="small">ヲ</hi>尊<hi rend="small">フニレ</hi>我<hi rend="small">ヲ一</hi>、実<hi rend="small">ニ</hi>是<hi rend="small">レ</hi>自然<hi rend="small">ノ</hi>之公</ab>
+<ab xml:id="c053R05" type="column" n="R05">論也、漫<hi rend="small">ニ</hi>塵<hi rend="small">メ二</hi>電聴<hi rend="small">ヲ一</hi>祈<hi rend="small">ル二</hi>塵教<hi rend="small">ヲ一</hi>尊慮如<hi rend="small">レ</hi>何<hi rend="small">ン</hi>如<hi rend="small">レ</hi>何、不<hi rend="small">レ</hi>吝<hi rend="small">マ下</hi>如<hi rend="small">ナルレ</hi>椽<hi rend="small">ノ</hi>氣</ab>
+<ab xml:id="c053R06" type="column" n="R06">鬚<hi rend="small">ヲ一</hi>、一<hi rend="small">タヒニ</hi>揮<hi rend="small">ヒ二</hi>擲瑶序<hi rend="small">ヲ一</hi>、為<hi rend="small">ルコト二</hi>其寵惠<hi rend="small">一</hi>、寧<hi rend="small">シロ</hi>僅<hi rend="small">ナランヤ二</hi>百朋<hi rend="small">ノ</hi>之賜<hi rend="small">ニ一</hi>乎、敬藏<hi rend="small">シ二</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c053R07" type="column" n="R07">金櫃<hi rend="small">ニ一</hi>永以為<hi rend="small">二</hi>家珍<hi rend="small">ト一</hi>、外呈<hi rend="small">ス二</hi>鄙詩<hi rend="small">ヲ一</hi>伏<hi rend="small">メ</hi>乞<hi rend="small">二</hi>郢斤<hi rend="small">ト</hi>與<hi rend="small">トヲ</hi>珍寶<hi rend="small">一</hi>、當今</ab>
+<ab xml:id="c053R08" type="column" n="R08">紅暑深<hi rend="small">ムレ</hi>人<hi rend="small">ヲ</hi>、為<hi rend="small">レ</hi>道<hi rend="small">ノ</hi>為<hi rend="small">メニレ</hi>國<hi rend="small">ノ</hi>自主<hi rend="small">セヨ</hi>、万祚々々</ab>
+<ab xml:id="c053R09" type="column" n="R09">熙運河清一千年、濟々聘使鶯臺連、三韓玉帛兼筐</ab>
+<ab xml:id="c053R10" type="column" n="R10">筥、萬國衣冠向真銓、鼓瑟吹笙且湛只式燕式敖豈</ab>
+<ab xml:id="c053L01" type="column" n="L01">其然旆々旌旗文従横皇々車馬錦鞍韉鸞夔逃去</ab>
+<ab xml:id="c053L02" type="column" n="L02">木蘭枻鬼神擁護沙棠船雷士琵湖笑大禹浅間岐</ab>
+<ab xml:id="c053L03" type="column" n="L03">岨仰史遷叱雷掣電挟函根押鵬攝鵰渉巨川洋々</ab>
+<ab xml:id="c053L04" type="column" n="L04">隣好爰其疆百姓撃壌樂上玄</ab>
+<ab xml:id="c053L05" type="column" n="L05">華招唯近日、東武東復東、祇傳志蓬矢、何異石尤風、</ab>
+<ab xml:id="c053L06" type="column" n="L06">聘使盡英雄、客星煥日東、詩腸吞夢沢德器小高嵩</ab>
+<ab xml:id="c053L07" type="column" n="L07">降駕探仙窟弭旌問国風華夷吾有辨天下幾人同</ab>
+<ab xml:id="c053L08" type="column" n="L08">僕姓櫻井名養仙字見甫号鵲鶵軒</ab>
+<ab xml:id="c053L09" type="column" n="L09">此附具以干尊聴耳</ab>
+<ab xml:id="c053L10" type="column" n="L10">戊辰季夏</ab>
+<pb n="054" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/53"/>
+<ab xml:id="c054R01" type="column" n="R01">寄<hi rend="small">二</hi>馬山阿比曹氏<hi rend="small">ニ一</hi>書　常山</ab>
+<ab xml:id="c054R02" type="column" n="R02">濟々<hi rend="small">タル</hi>多士、以<hi rend="small">テ二</hi>斯道<hi rend="small">ヲ一</hi>亨<hi rend="small">アリ二</hi>於侯國<hi rend="small">ニ一</hi>、每<hi rend="small">ニ</hi>聞<hi rend="small">ク二</hi>時論<hi rend="small">ノ</hi>之所<hi rend="small">ヲ上レ</hi>推<hi rend="small">ス</hi>、貴邦</ab>
+<ab xml:id="c054R03" type="column" n="R03">未<hi rend="small">タ二</hi>嘗<hi rend="small">テ</hi>不<hi rend="small">ンハアラスレ</hi>為<hi rend="small">ラ二</hi>之<hi rend="small">レ</hi>右<hi rend="small">ト一</hi>矣、僕雖<hi rend="small">モ二</hi>不便<hi rend="small">ニ一</hi>、欽<hi rend="small">二</hi>慕<hi rend="small">メ</hi>貴邦<hi rend="small">ノ</hi>之富<hi rend="small">メルヲレ</hi>賢士<hi rend="small">ニ一</hi>庶<hi rend="small">クハ</hi></ab>
+<ab xml:id="c054R04" type="column" n="R04">幾<hi rend="small">スルコト</hi>一<hi rend="small">タヒ</hi>修<hi rend="small">メン二</hi>荊識<hi rend="small">ヲ</hi>於其<hi rend="small">ノ</hi>人<hi rend="small">ニ一</hi>者、于<hi rend="small">ニレ</hi>茲有<hi rend="small">リレ</hi>年矣、而<hi rend="small">メ</hi>貴邦与<hi rend="small">ト二</hi>敝邑<hi rend="small">一</hi></ab>
+<ab xml:id="c054R05" type="column" n="R05">雖<hi rend="small">レ</hi>同<hi rend="small">スト二</hi>於西海<hi rend="small">ニヲ一</hi>蛇山重障<hi rend="small">シ</hi>、鱷水間隔<hi rend="small">メ</hi>、実<hi rend="small">ニ</hi>是<hi rend="small">レ</hi>遠<hi rend="small">フメ</hi>而未<hi rend="small">タレ</hi>遂<hi rend="small">ス</hi>其</ab>
+<ab xml:id="c054R06" type="column" n="R06">同<hi rend="small">ノ</hi>志<hi rend="small">ヲ一</hi>矣、天<hi rend="small">カ</hi>乎何<hi rend="small">ソ</hi>遭際<hi rend="small">ノ</hi>之弗<hi rend="small">ルヤレ</hi>偶<hi rend="small">ル</hi>乎、伏<hi rend="small">メ</hi>聞<hi rend="small">ク</hi>今茲朝鮮之聘</ab>
+<ab xml:id="c054R07" type="column" n="R07">使修<hi rend="small">メ二</hi>隣好<hi rend="small">ヲ一</hi>來<hi rend="small">ル</hi>、途依<hi rend="small">テ二</hi>於貴邦<hi rend="small">ニ一</hi>而東<hi rend="small">ニス</hi>、貴邦<hi rend="small">ノ</hi>多士<hi rend="small">ノ</hi>之領袖、阿</ab>
+<ab xml:id="c054R08" type="column" n="R08">比曹君等、祗事与<hi rend="small">ニ二</hi>聘使<hi rend="small">一</hi>同<hi rend="small">ク</hi>東<hi rend="small">ス</hi>矣、台臺千里<hi rend="small">ノ</hi>之逓<hi rend="small">テイ</hi>中、應<hi rend="small">ニ二</hi></ab>
+<ab xml:id="c054R09" type="column" n="R09">對文接<hi rend="small">メ二</hi>於遠人<hi rend="small">ニ一</hi>、其冗絆<hi rend="small">ノ</hi>之労、可<hi rend="small">キレ</hi>知<hi rend="small">ル</hi>而已、然<hi rend="small">レトモ</hi>台臺雅望</ab>
+<ab xml:id="c054R10" type="column" n="R10">夙<hi rend="small">ノ</hi>成、榮聞休暢、以<hi rend="small">テ</hi>當<hi rend="small">ル二</hi>是役<hi rend="small">ニ一</hi>、可<hi rend="small">シレ</hi>賀<hi rend="small">ス</hi>焉、僕向<hi rend="small">ニ</hi>不<hi rend="small">メ二</hi>自<hi rend="small">ラ</hi>揣<hi rend="small">ハカラ一</hi>以<hi rend="small">テ</hi>為<hi rend="small">ラク</hi></ab>
+<ab xml:id="c054L01" type="column" n="L01">一<hi rend="small">タヒ</hi>叩<hi rend="small">ン二</hi>聘使<hi rend="small">ノ</hi>之寓舘<hi rend="small">ヲ一</hi>觀<hi rend="small">二</hi>其<hi rend="small">ノ</hi>礼度文物<hi rend="small">ノ</hi>豔<hi rend="small">一</hi>、且<hi rend="small">ツ</hi>得<hi rend="small">ント下</hi>驗<hi rend="small">ルコトヲ二</hi>末技<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c054L02" type="column" n="L02">於其傍<hi rend="small">ニ一</hi>因<hi rend="small">テ</hi>想<hi rend="small">フ</hi>邂逅<hi rend="small">メ二</hi>台臺<hi rend="small">ニ一</hi>於韓人聯璧<hi rend="small">ノ</hi>之席<hi rend="small">ニ一</hi>、慰<hi rend="small">二</hi>暢<hi rend="small">スルコト</hi>夙昔</ab>
+<ab xml:id="c054L03" type="column" n="L03">之懷<hi rend="small">一</hi>是<hi rend="small">ナリシ</hi>、而在<hi rend="small">リ二</hi>於是行<hi rend="small">ニ一</hi>自<hi rend="small">ラ</hi>顧<hi rend="small">ルニ</hi>一身若<hi rend="small">シ二</hi>百慶之齊聚<hi rend="small">シツマルカ一</hi>、是<hi rend="small">ノ</hi>意有<hi rend="small">リ二</hi>愉々</ab>
+<ab xml:id="c054L04" type="column" n="L04">然<hi rend="small">タル一</hi>不<hi rend="small">レ</hi>圖負<hi rend="small">二</hi>笈<hi rend="small">ノ</hi>期<hi rend="small">ニ一</hi>、而有<hi rend="small">レ</hi>事故、奈<hi rend="small">セントレ</hi>不<hi rend="small">レ</hi>得<hi rend="small">ルコトヲレ</hi>行<hi rend="small">ヲ</hi>、久<hi rend="small">フメ</hi>之又以為<hi rend="small">ラク</hi></ab>
+<ab xml:id="c054L05" type="column" n="L05">人<hi rend="small">ノ</hi>之知遇、貴<hi rend="small">フレ</hi>通<hi rend="small">スルコトヲ二</hi>彼是<hi rend="small">ノ</hi>情<hi rend="small">ヲ一</hi>、何<hi rend="small">ソ</hi>必<hi rend="small">シモ</hi>見<hi rend="small">テレ</hi>顔<hi rend="small">ヲ</hi>知<hi rend="small">ル</hi>偶<hi rend="small">ト</hi>云<hi rend="small">ハンヤ</hi>哉、敬<hi rend="small">テ</hi>裁<hi rend="small">テ二</hi></ab>
+<ab xml:id="c054L06" type="column" n="L06">赤一二篇<hi rend="small">ヲ一</hi>、一<hi rend="small">ハ</hi>呈<hi rend="small">二</hi>台臺<hi rend="small">ノ</hi>之案下<hi rend="small">ニ一</hi>、述<hi rend="small">テ二</hi>懸憶非<hi rend="small">ル二</hi>一日<hi rend="small">ニ一</hi>者<hi rend="small">ヲ上</hi>、請<hi rend="small">フ</hi>自</ab>
+<ab xml:id="c054L07" type="column" n="L07">今神交、五<hi rend="small">ニ</hi>託<hi rend="small">シテ二</hi>雙鯉<hi rend="small">ニ一</hi>、莫<hi rend="small">ンハレ</hi>謂<hi rend="small">テ二</hi>我<hi rend="small">ヲ</hi>無<hi rend="small">ニ一</hi>似<hi rend="small">ノ</hi>、而舎<hi rend="small">スルコトレ</hi>我<hi rend="small">ヲ</hi>大幸<hi rend="small">トセン</hi>焉、一<hi rend="small">ハ</hi>寄</ab>
+<ab xml:id="c054L08" type="column" n="L08">学士及<hi rend="small">ヒ</hi>三記<hi rend="small">ニ一</hi>、遙<hi rend="small">カニ</hi>通<hi rend="small">二</hi>傾慕<hi rend="small">ノ</hi>之私<hi rend="small">ヲ一</hi>、不<hi rend="small">メ二</hi>糊封<hi rend="small">セ一</hi>、先達<hi rend="small">スルカ二</hi>之<hi rend="small">ヲ</hi>於台口</ab>
+<ab xml:id="c054L09" type="column" n="L09">之貴寓<hi rend="small">ニ一</hi>者<hi rend="small">ハ</hi>、彼<hi rend="small">ノ</hi>従殊域<hi rend="small">ノ</hi>之人、賓<hi rend="small">トメ二</hi>於　国家<hi rend="small">ニ一</hi>来<hi rend="small">ル</hi>、意<hi rend="small">フニ</hi>州野<hi rend="small">ノ</hi></ab>
+<ab xml:id="c054L10" type="column" n="L10">人、私<hi rend="small">ニ</hi>通<hi rend="small">スルコト二</hi>書信<hi rend="small">ヲ一</hi>有<hi rend="small">リ二</hi>禁<hi rend="small">一</hi>不<hi rend="small">レ</hi>許、是以<hi rend="small">テ</hi>謾<hi rend="small">ニ</hi>煩<hi rend="small">メ二</hi>台臺<hi rend="small">ヲ一</hi>達<hi rend="small">セシメンコト二</hi>卑懐<hi rend="small">ニ一</hi>是</ab>
+<pb n="055" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/54"/>
+<ab xml:id="c055R01" type="column" n="R01">冀<hi rend="small">フ</hi>而已々々、后<hi rend="small">ク</hi>寄<hi rend="small">ス二</hi>野詩數章<hi rend="small">ヲ一</hi>有<hi rend="small">レ</hi>意巧<hi rend="small">フニ二</hi>和章<hi rend="small">ヲ一</hi>台臺不<hi rend="small">レ</hi>難<hi rend="small">シトシ二</hi>浚</ab>
+<ab xml:id="c055R02" type="column" n="R02">想<hi rend="small">ヲ一</hi>、彼是<hi rend="small">レ</hi>荷<hi rend="small">ハ二</hi>厚惠<hi rend="small">ヲ一</hi>曷賞万惟<hi rend="small">レ</hi>、両鬢不備</ab>
+<ab xml:id="c055R03" type="column" n="R03">寄<hi rend="small">二</hi>朴學士及<hi rend="small">ヒ</hi>李柳李三書記<hi rend="small">ニ一</hi>書　常山</ab>
+<ab xml:id="c055R04" type="column" n="R04">日本筑後州、栁川<hi rend="small">ノ</hi>文學内山祐之、奉<hi rend="small">ル二</hi>書<hi rend="small">ヲ</hi>朝鮮大學士</ab>
+<ab xml:id="c055R05" type="column" n="R05">及<hi rend="small">ヒ</hi>三書記諸公<hi rend="small">ノ</hi>門下<hi rend="small">ニ一</hi>、伏<hi rend="small">メ</hi>聞<hi rend="small">ク</hi>今<hi rend="small">ノ</hi>茲上國修<hi rend="small">二</hi>交聘<hi rend="small">ヲ一</hi>三使臺</ab>
+<ab xml:id="c055R06" type="column" n="R06">及<hi rend="small">ヒ</hi>諸君子、數千里程、跋涉<hi rend="small">メ二</hi>於江山<hi rend="small">ヲニ一</hi>、許多日子、觸<hi rend="small">レ</hi>冒<hi rend="small">ス二</hi>於寒</ab>
+<ab xml:id="c055R07" type="column" n="R07">暑<hi rend="small">一</hi>、其<hi rend="small">ノ</hi>辛勤<hi rend="small">ノ</hi>之状可<hi rend="small">シレ</hi>知<hi rend="small">ル</hi>矣然<hi rend="small">レトモ</hi>星昭雲帆、景聘<hi rend="small">ノ</hi>如籠進<hi rend="small">ノ</hi>如、坦然<hi rend="small">トメ</hi></ab>
+<ab xml:id="c055R08" type="column" n="R08">抵<hi rend="small">ル二</hi>茲<hi rend="small">ノ</hi>土<hi rend="small">ニ一</hi>、寔<hi rend="small">ニ</hi>惟<hi rend="small">レ</hi>両國<hi rend="small">ノ</hi>慶幸、千載<hi rend="small">ノ</hi>美事、恭<hi rend="small">シク</hi>惟<hi rend="small">ルニ</hi>扶桑<hi rend="small">ノ</hi>西北、彼</ab>
+<ab xml:id="c055R09" type="column" n="R09">蒼<hi rend="small">ノ</hi>之外、別<hi rend="small">ニ</hi>有<hi rend="small">二</hi>一方<hi rend="small">ノ</hi>天地<hi rend="small">一</hi>、聲聞播溢<hi rend="small">メ二</hi>於殊域<hi rend="small">ニ一</hi>、稱<hi rend="small">メ</hi>為<hi rend="small">ス二</hi>大東</ab>
+<ab xml:id="c055R10" type="column" n="R10">有<hi rend="small">トレ</hi>義國<hi rend="small">一</hi>矣、此<hi rend="small">レ</hi>豈<hi rend="small">ニ</hi>為<hi rend="small">ノミナランヤ二</hi>名山大川雄都廣邑、融結布列<hi rend="small">シ</hi>乎</ab>
+<ab xml:id="c055L01" type="column" n="L01">其<hi rend="small">ノ</hi>宇<hi rend="small">ニ一</hi>、異獣珍卉、珠玉雑寶、育<hi rend="small">二</hi>産生<hi rend="small">二</hi>出<hi rend="small">スル</hi>乎其<hi rend="small">ノ</hi>土<hi rend="small">ニ一</hi>哉、蓋<hi rend="small">シ</hi>其<hi rend="small">ノ</hi></ab>
+<ab xml:id="c055L02" type="column" n="L02">国、聖學大<hi rend="small">ニ</hi>闡<hi rend="small">キ</hi>、庠序<hi rend="small">ノ</hi>之設、礼楽之制、莫<hi rend="small">シレ</hi>不<hi rend="small">ト</hi>云<hi rend="small">二</hi>具<hi rend="small">テ</hi>而備<hi rend="small">ハラ一</hi>、政洽</ab>
+<ab xml:id="c055L03" type="column" n="L03">修明<hi rend="small">ニシテ</hi>、礼義<hi rend="small">ノ</hi>之教、美<hi rend="small">シ二</hi>於上下<hi rend="small">ニ一</hi>、其所以能<hi rend="small">ク</hi>然<hi rend="small">ル</hi>者<hi rend="small">ハ</hi>始<hi rend="small">二</hi>于禹</ab>
+<ab xml:id="c055L04" type="column" n="L04">教箕條<hi rend="small">ニ一</hi>、流沢洽<hi rend="small">二</hi>襲<hi rend="small">シ</hi>世々<hi rend="small">一</hi>名賢大儒輩出<hi rend="small">シ</hi>、扶<hi rend="small">二</hi>植<hi rend="small">メ</hi>斯<hi rend="small">ノ</hi>道<hi rend="small">ヲ一</hi>以<hi rend="small">テ</hi></ab>
+<ab xml:id="c055L05" type="column" n="L05">迄<hi rend="small">ル二</hi>于今<hi rend="small">ニ一</hi>也、優稱<hi rend="small">ノ</hi>之所<hi rend="small">ノレ</hi>帰<hi rend="small">スル</hi>、其<hi rend="small">レ</hi>以<hi rend="small">テミラレ</hi>此而已矣、雖<hi rend="small">二</hi>異壌不<hi rend="small">レ</hi>同<hi rend="small">セレ</hi></ab>
+<ab xml:id="c055L06" type="column" n="L06">宇<hi rend="small">ヲ一</hi>、聞<hi rend="small">ク二</hi>其風<hi rend="small">ヲ一</hi>者孰<hi rend="small">レカ</hi>不<hi rend="small">ンヤ二</hi>欽慕<hi rend="small">メ</hi>而興起<hi rend="small">セ一</hi>哉、方<hi rend="small">ニ</hi>今諸公佐<hi rend="small">ケ二</hi>三使</ab>
+<ab xml:id="c055L07" type="column" n="L07">臺<hi rend="small">ヲ一</hi>、奉<hi rend="small">メ二</hi>浮槎<hi rend="small">ノ</hi>之役<hi rend="small">ヲ一</hi>、孔夫子<hi rend="small">ノ</hi>曰<hi rend="small">ク</hi>、使<hi rend="small">メ二</hi>乎四方<hi rend="small">ニ一</hi>不<hi rend="small">ルニレ</hi>辱<hi rend="small">メ二</hi>君命<hi rend="small">ヲ一</hi>可<hi rend="small">シレ</hi>謂<hi rend="small">フレ</hi></ab>
+<ab xml:id="c055L08" type="column" n="L08">士<hi rend="small">ト</hi>矣、使命<hi rend="small">ノ</hi>之為<hi rend="small">ルレ</hi>言不<hi rend="small">ヤ二</hi>亦重<hi rend="small">カラ一</hi>哉、諸公穎<hi rend="small">二</hi>脱<hi rend="small">メ</hi>於舉朝<hi rend="small">ノ</hi>群英<hi rend="small">ニ一</hi></ab>
+<ab xml:id="c055L09" type="column" n="L09">而膺<hi rend="small">ル二</hi>是重選<hi rend="small">ニ一</hi>為<hi rend="small">ル二</hi>所謂<hi rend="small">ル</hi>名賢大儒<hi rend="small">ノ</hi>之巨擘<hi rend="small">一</hi>、不<hi rend="small">レ</hi>贊<hi rend="small">セ</hi>而自露<hi rend="small">ハル</hi></ab>
+<ab xml:id="c055L10" type="column" n="L10">焉、聞<hi rend="small">ク</hi>繡節<hi rend="small">ノ</hi>之所<hi rend="small">ノレ</hi>過<hi rend="small">ル</hi>州郡縉紳處士、遐邇星<hi rend="small">ノ</hi>如馳<hi rend="small">セ</hi>雲<hi rend="small">ノ</hi>如<hi rend="small">ク</hi><gap reason="illegible"/>焉</ab>
+<pb n="056" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/55"/>
+<ab xml:id="c056R01" type="column" n="R01">々然<gap reason="illegible"/>々<hi rend="small">ト</hi>如<hi rend="small">シ</hi>、以<hi rend="small">テ</hi>諧<hi rend="small">テ二</hi>其一<hi rend="small">ツノ</hi>親<hi rend="small">ニ</hi>聆<hi rend="small">ク二</hi>其<hi rend="small">ノ</hi>謦咳<hi rend="small">ヲ一</hi>為<hi rend="small">ハ二</hi>登竜<hi rend="small">ノ</hi>之栄<hi rend="small">ヲ一</hi>矣、</ab>
+<ab xml:id="c056R02" type="column" n="R02">盛徳<hi rend="small">ノ</hi>之興<hi rend="small">二</hi>起<hi rend="small">スル</hi>人心<hi rend="small">ヲ一</hi>亦宜<hi rend="small">ナルヤ</hi>乎、僕侯家小臣、不<hi rend="small">レ</hi>過<hi rend="small">二</hi>所<hi rend="small">ノレ</hi>業<hi rend="small">トスル</hi>讀<hi rend="small">レ</hi></ab>
+<ab xml:id="c056R03" type="column" n="R03">書<hi rend="small">シ</hi>談<hi rend="small">スルニレ</hi>文<hi rend="small">ヲ一</hi>、枯<hi rend="small">二</hi>坐一爐<hi rend="small">ニ一</hi>、足休<hi rend="small">メ二</hi>菅鉿郷鄰<hi rend="small">ノ</hi>之外<hi rend="small">ヲ一</hi>、徒<hi rend="small">ニ</hi>同<hi rend="small">シ二</hi>窺窮<hi rend="small">ニ一</hi>、乃</ab>
+<ab xml:id="c056R04" type="column" n="R04">聞<hi rend="small">テ二</hi>諸公<hi rend="small">ノ</hi>之風<hi rend="small">ヲ一</hi>、而興起<hi rend="small">メ</hi>自以<hi rend="small">テ</hi>為<hi rend="small">ラク</hi>窮難<hi rend="small">二</hi>蘇<hi rend="small">シ</hi>河流<hi rend="small">ニ</hi>将來安<hi rend="small">スリ</hi>必<hi rend="small">ス</hi></ab>
+<ab xml:id="c056R05" type="column" n="R05">不<hi rend="small">ランレ</hi>達<hi rend="small">二</hi>三級<hi rend="small">ニ一</hi>、一<hi rend="small">タヒ</hi>干<hi rend="small">シ二</hi>於公館<hi rend="small">ヲ一</hi>、仰<hi rend="small">キ二</hi>威儀未光<hi rend="small">ヲ一</hi>得<hi rend="small">ントシテ</hi>不<hi rend="small">レトモ</hi>驗<hi rend="small">ミルコトヲ二</hi>平素所<hi rend="small">ノレ</hi></ab>
+<ab xml:id="c056R06" type="column" n="R06">学<hi rend="small">ヲ一</hi>、趣裝<hi rend="small">メ</hi>而将<hi rend="small">ニレ</hi>發<hi rend="small">ント</hi>等又有<hi rend="small">リテ二</hi>事故<hi rend="small">一</hi>不<hi rend="small">レ</hi>得<hi rend="small">レ</hi>行<hi rend="small">クコトヲ</hi>、不<hi rend="small">レ</hi>料<hi rend="small">テ</hi>區々丹心、致<hi rend="small">ス二</hi></ab>
+<ab xml:id="c056R07" type="column" n="R07">自<hi rend="small">レ</hi>外至<hi rend="small">ルコトヲ二</hi>於斯<hi rend="small">ニ一</hi>也、昔人好<hi rend="small">テ二</hi>竜<hi rend="small">ヲ一</hi>、圖畫以<hi rend="small">テ</hi>玩<hi rend="small">フレ</hi>之<hi rend="small">ヲ</hi>、一旦見<hi rend="small">テ二</hi>真竜<hi rend="small">ノ</hi></ab>
+<ab xml:id="c056R08" type="column" n="R08">之出<hi rend="small">ヲレ</hi>淵<hi rend="small">ヲ一</hi>、即破<hi rend="small">レ</hi>胆<hi rend="small">ヲ</hi>而走<hi rend="small">ル</hi>、僕<hi rend="small">モ</hi>亦莫<hi rend="small">シ二</hi>以<hi rend="small">テ</hi>異<hi rend="small">ナルコトナカラン</hi>焉、奈<hi rend="small">ンレ</hi>之<hi rend="small">ヲ</hi>何<hi rend="small">セン</hi>、中心<hi rend="small">ノ</hi>所<hi rend="small">ノ</hi></ab>
+<ab xml:id="c056R09" type="column" n="R09">蔵<hi rend="small">ス</hi>、不<hi rend="small">レ</hi>能<hi rend="small">二</hi>徒<hi rend="small">ニ</hi>自罷<hi rend="small">ム一</hi>、一端<hi rend="small">ニ</hi>修<hi rend="small">二</hi>尺素<hi rend="small">ヲ一</hi>、攄<hi rend="small">二</hi>私悰<hi rend="small">ヲ一</hi>、呈<hi rend="small">二</hi>執事<hi rend="small">ノ</hi>人<hi rend="small">ニ一</hi>、非<hi rend="small">スレ</hi>不<hi rend="small">ルニレ</hi></ab>
+<ab xml:id="c056R10" type="column" n="R10">知<hi rend="small">ラ二</hi>冒<hi rend="small">スコトヲレ</hi>分<hi rend="small">ヲ</hi>罪<hi rend="small">ヲ一</hi>惟願<hi rend="small">ハ</hi>為<hi rend="small">メニ二</hi>名賢大儒<hi rend="small">ノ</hi>所<hi rend="small">トレ</hi>知<hi rend="small">ラ一</hi>日出大荒海濱有<hi rend="small">リ二</hi></ab>
+<ab xml:id="c056L01" type="column" n="L01">慕<hi rend="small">ヒレ</hi>賢<hi rend="small">ヲ</hi>仰<hi rend="small">クレ</hi>徳<hi rend="small">ヲ</hi>之狂生<hi rend="small">一</hi>、是<hi rend="small">レ</hi>所<hi rend="small">二</hi>以不<hi rend="small">レ</hi>顧<hi rend="small">ミ二</hi>其他<hi rend="small">ヲ一</hi>也、外賦<hi rend="small">メ二</hi>野詩數</ab>
+<ab xml:id="c056L02" type="column" n="L02">章<hi rend="small">ヲ一</hi>拜呈<hi rend="small">ス</hi>、雖<hi rend="small">レ</hi>有<hi rend="small">トレ</hi>意<hi rend="small">下</hi>詠歌<hi rend="small">スルニ二</hi>於大國<hi rend="small">ノ</hi>盛典<hi rend="small">ヲ一</hi>使君皇華<hi rend="small">上</hi>、非<hi rend="small">ス二</hi>僕<hi rend="small">カ</hi>之</ab>
+<ab xml:id="c056L03" type="column" n="L03">所<hi rend="small">ニ二</hi>敢<hi rend="small">テ</hi>能<hi rend="small">スル一</hi>強<hi rend="small">テ</hi>奏<hi rend="small">メ二</hi>巴曲<hi rend="small">ヲ一</hi>、布<hi rend="small">ク二</hi>素懷<hi rend="small">ヲ一</hi>、諸公幸<hi rend="small">ニ</hi>一<hi rend="small">タヒ</hi>汗<hi rend="small">メ二</hi>電聴<hi rend="small">ヲ一</hi>、賜<hi rend="small">ハハ二</hi>尊和<hi rend="small">ヲ一</hi></ab>
+<ab xml:id="c056L04" type="column" n="L04">何<hi rend="small">ソ</hi>啻華衮百朋<hi rend="small">ノ</hi>富榮<hi rend="small">ノミナラン</hi>、冀<hi rend="small">クハ</hi>垂<hi rend="small">レヨ二</hi>昭亮<hi rend="small">ヲ一</hi>曷勝<hi rend="small">ヘン二</hi>銘感<hi rend="small">ニ一</hi></ab>
+<ab xml:id="c056L05" type="column" n="L05">呈學士及三書記　常山</ab>
+<ab xml:id="c056L06" type="column" n="L06">傳誦新詩錦不如風流高雅敵黄初竜門無路切瞻</ab>
+<ab xml:id="c056L07" type="column" n="L07">戀翔便寄呈一幅書</ab>
+<ab xml:id="c056L08" type="column" n="L08">声價数車一代雄飄杰意氣吐長虹詞壇盟主縛麟</ab>
+<ab xml:id="c056L09" type="column" n="L09">手六十六州仰下風</ab>
+<ab xml:id="c056L10" type="column" n="L10">帶砺千卜修舊歡騎轔仙侶自三韓霜華銷落非爐</ab>
+<pb n="057" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/56"/>
+<ab xml:id="c057R01" type="column" n="R01">剣星彩<unclear>飛</unclear>我珠玉冠周道泛來箕國興漢儀今<gap reason="illegible"/>李</ab>
+<ab xml:id="c057R02" type="column" n="R02">家吾料知故土榮旋後麟閣令名亦不難</ab>
+<ab xml:id="c057R03" type="column" n="R03">王命含來異域傳扶桑絶在鞠陵辺鵬瀛漸盡鵬瀛</ab>
+<ab xml:id="c057R04" type="column" n="R04">闊鳥道已窮鳥道連瀋思毎君靈運後壮游不讓子</ab>
+<ab xml:id="c057R05" type="column" n="R05">長先炎凉更迭雖為客名姓共輝海外天</ab>
+<ab xml:id="c057R06" type="column" n="R06">丹書西地鳳衝浮好音傳到羽韓江水奮身東海天</ab>
+<ab xml:id="c057R07" type="column" n="R07">幹朝知峻節瑞世見英賢慕蘭心如渇何時一執鞭</ab>
+<ab xml:id="c057R08" type="column" n="R08">桑域幾千里環瀛接紫虚周王輿跡外神禹版圖餘</ab>
+<ab xml:id="c057R09" type="column" n="R09">旄節來仙侶星昭重象胥太平邦好化東北混車書</ab>
+<ab xml:id="c057L01" type="label" n="L01">醫談</ab>
+<ab xml:id="c057L02" type="column" n="L02">浪華　百田安宅平格問　号金峯</ab>
+<ab xml:id="c057L03" type="column" n="L03">朝鮮　趙崇壽崇哉答　号活菴</ab>
+<ab xml:id="c057L04" type="column" n="L04">奉呈　良醫活菴趙公閣下</ab>
+<ab xml:id="c057L05" type="column" n="L05">海陸萬里、長途寒暑、山川之跋涉、溟海之浮帆、辛苦</ab>
+<ab xml:id="c057L06" type="column" n="L06">多状、天扶佳人、　貴容動履無恙、誠</ab>
+<ab xml:id="c057L07" type="column" n="L07">兩邦之福也、不勝歡喜、謹茲拜賀　戊辰四月</ab>
+<ab xml:id="c057L08" type="column" n="L08"><hi rend="small">活｜復</hi>涉盡重溟、幸到此　貴郡、得接　芝眉、委問深感、</ab>
+<ab xml:id="c057L09" type="column" n="L09">公　号何、住于何地也、審　示之</ab>
+<ab xml:id="c057L10" type="column" n="L10"><hi rend="small">金｜示</hi>不佞姓百田、名安宅、字子山、官名別平格、号金峯、</ab>
+<pb n="058" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/57"/>
+<ab xml:id="c058R01" type="column" n="R01">住于此地、<hi rend="small">活｜復</hi>僕姓趙、名崇壽、字崇哉、号活菴、此地駐</ab>
+<ab xml:id="c058R02" type="column" n="R02">節之際、若荷　盛眷、則幸甚<hi rend="small">金｜示</hi>春來既聞、　文旆向</ab>
+<ab xml:id="c058R03" type="column" n="R03">東、慇々情深、延頸日西望、願早接　芝眉、親成交</ab>
+<ab xml:id="c058R04" type="column" n="R04">歡也、今乃渥荷　太度深承　教誨、夙志頓足也、然</ab>
+<ab xml:id="c058R05" type="column" n="R05">以寡聞、接清筵、汚　高情、罪無所逃矣、雖然拱垓之</ab>
+<ab xml:id="c058R06" type="column" n="R06">良会、千載一遇之奇縁、以難再也、旦　高示懇々、故</ab>
+<ab xml:id="c058R07" type="column" n="R07">不顧厭困敢以告、邦域雖異人情不異、人情不異、則</ab>
+<ab xml:id="c058R08" type="column" n="R08">病患亦然矣、夫無人心之憂甚於病苦也、病苦者、君</ab>
+<ab xml:id="c058R09" type="column" n="R09">子仁人之所憂也、范文公既述焉、不佞以多病致仕、</ab>
+<ab xml:id="c058R10" type="column" n="R10">隱於医、処於医、不愽医、是亦処仕不當也、故示平日</ab>
+<ab xml:id="c058L01" type="column" n="L01">所疑、以謹問之、伏諸　諭卓見良術、則豈一人之幸</ab>
+<ab xml:id="c058L02" type="column" n="L02">乎、吾海内之幸也</ab>
+<ab xml:id="c058L03" type="column" n="L03"><hi rend="small">金｜問</hi>骨蒸、火動、皷脹、膈噎、此四者非急症、而難治也、其</ab>
+<ab xml:id="c058L04" type="column" n="L04">成也、病因雖多端、往萬日月、皆或一年、或二年、急者</ab>
+<ab xml:id="c058L05" type="column" n="L05">數月、兆氣頗雖早識、而不治者多也、間有治云者、非</ab>
+<ab xml:id="c058L06" type="column" n="L06">真者、是疑似之證也、予私明症不惑、難治是惑也、予</ab>
+<ab xml:id="c058L07" type="column" n="L07">師生涯、憂此四大病之難如何、而深慕貴邦此病治</ab>
+<ab xml:id="c058L08" type="column" n="L08">術如何、若有良術、則審　諭為</ab>
+<ab xml:id="c058L09" type="column" n="L09"><hi rend="small">活｜答</hi>骨蒸、火動、皷脹、膈噎、四者、朱張支所難治、僕何敢</ab>
+<ab xml:id="c058L10" type="column" n="L10">易言耶、然而火動而脾胃実者可治、皷脹而無熱症者</ab>
+<pb n="059" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/58"/>
+<ab xml:id="c059R01" type="column" n="R01">可治、<unclear>若</unclear>膈噎而年已老者、未如之何、以上諸病、只當</ab>
+<ab xml:id="c059R02" type="column" n="R02">臨時察其肥瘦、見其色相、診其脉問其因、得之於心、</ab>
+<ab xml:id="c059R03" type="column" n="R03">試之於方、何當有某藥治某病、某病用某藥如局方</ab>
+<ab xml:id="c059R04" type="column" n="R04">之謬乎</ab>
+<ab xml:id="c059R05" type="column" n="R05"><hi rend="small">金｜問</hi>火動而脾胃実者、治法如何、</ab>
+<ab xml:id="c059R06" type="column" n="R06"><hi rend="small">活｜答</hi>別無奇方、但脾胃實者、泻火補陰之藥、雖多用、病</ab>
+<ab xml:id="c059R07" type="column" n="R07">與藥相値久自奏効、脾胃弱者、藥未攻病、而脾胃先</ab>
+<ab xml:id="c059R08" type="column" n="R08">敗故也、中氣既傷、則亦未如之何、脾胃喜温悪寒故也</ab>
+<ab xml:id="c059R09" type="column" n="R09"><hi rend="small">金｜問</hi>補兼泻者如何<hi rend="small">活｜答</hi>補泻兼用之法、非不可、而病重</ab>
+<ab xml:id="c059R10" type="column" n="R10">者、若兼行、則彼此皆不及<hi rend="small">金｜問</hi>骨蒸之治法、同火動耶</ab>
+<ab xml:id="c059L01" type="column" n="L01"><hi rend="small">活｜答</hi>火動中之一證也、治法与火動同、而但補陰之藥、</ab>
+<ab xml:id="c059L02" type="column" n="L02">多於泻火藥也<hi rend="small">金｜問</hi>貴邦若灸之否<hi rend="small">活｜答</hi>火動者不灸虚</ab>
+<ab xml:id="c059L03" type="column" n="L03">労有陽虚陰虚之分、陽虚之類灸之<hi rend="small">金｜問</hi>皷脹而無熱者</ab>
+<ab xml:id="c059L04" type="column" n="L04">治法如何<hi rend="small">活｜答</hi>易除其寒水、而易補其濕土故也</ab>
+<ab xml:id="c059L05" type="column" n="L05"><hi rend="small">金｜問</hi>膈噎年壮者、有治法耶、不顧厭困敢問　<hi rend="small">活｜答</hi>何労</ab>
+<ab xml:id="c059L06" type="column" n="L06">之有、血液不衰者可治、慎色戒酒者、年紀不耗者、可</ab>
+<ab xml:id="c059L07" type="column" n="L07">治<hi rend="small">金｜問</hi>患瘡毒及濕病者、婦人經行不順者、浴温泉飲、</ab>
+<ab xml:id="c059L08" type="column" n="L08">且温泉中、應有温熱寒凉之違、辛苦鹹淡酸之異也、</ab>
+<ab xml:id="c059L09" type="column" n="L09">患人浴熟湯愛乎<hi rend="small">活｜答</hi>皮膚風濕之疾、時或見效、而濕</ab>
+<ab xml:id="c059L10" type="column" n="L10">病者、<unclear>係內</unclear>者非外病、未聞治其外而裡自平者也、但</ab>
+<pb n="060" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/59"/>
+<ab xml:id="c060R01" type="column" n="R01">浴法、日行於平常無病之人、非病者之宜也、水温則</ab>
+<ab xml:id="c060R02" type="column" n="R02">味多辛苦、水寒則味多鹹淡、又不可同也<hi rend="small">金｜問</hi>貴邦温</ab>
+<ab xml:id="c060R03" type="column" n="R03">泉入湯之法如何、今之所答、則異於吾之所問、但似</ab>
+<ab xml:id="c060R04" type="column" n="R04">平生之浴法也<hi rend="small">活｜答</hi>弊邦亦有温泉、而但試之於皮膚</ab>
+<ab xml:id="c060R05" type="column" n="R05">之疾<hi rend="small">金｜問</hi>弊邦瘡毒濕病經不順者、多浴温泉而得效</ab>
+<ab xml:id="c060R06" type="column" n="R06">矣、素問所謂、血氣喜温而悪寒、寒則泣不能流、温則</ab>
+<ab xml:id="c060R07" type="column" n="R07">消而去之、即是意哉乎、故審問焉<hi rend="small">活｜答</hi>弊邦不過一時</ab>
+<ab xml:id="c060R08" type="column" n="R08">解外之寒而已、終不見效也<hi rend="small">金｜問</hi>貴邦治瘤之法如何</ab>
+<ab xml:id="c060R09" type="column" n="R09"><hi rend="small">活｜答</hi>瘤者、熱氣所聚、治之以鹹寒、然年久者不可已</ab>
+<ab xml:id="c060R10" type="column" n="R10"><hi rend="small">金｜問</hi>小兒、従十歳至十五六歳之中間、有結項頸之間</ab>
+<ab xml:id="c060L01" type="column" n="L01">而難潰爛者、為瘤乎、治法如何<hi rend="small">活｜答</hi>小兒、多是瘰癧非</ab>
+<ab xml:id="c060L02" type="column" n="L02">瘤也、瘰癧之症、多灸為上、其次如雲母膏、碧霞膏之</ab>
+<ab xml:id="c060L03" type="column" n="L03">類、皆可用、而内治、則伐肝之火、補少陰之血<hi rend="small">金｜問</hi>鍼</ab>
+<ab xml:id="c060L04" type="column" n="L04">之如何<hi rend="small">活｜答</hi>若膿則鍼之、然鍼後亦當灸<hi rend="small">金｜問</hi>疳積久腹</ab>
+<ab xml:id="c060L05" type="column" n="L05">痛之類、諸薬難奏効者、灸之欤、且腹部背部點穴孰</ab>
+<ab xml:id="c060L06" type="column" n="L06">属多、壮数之多寡亦如何<hi rend="small">活｜答</hi>疳之為病、小兒多有之、</ab>
+<ab xml:id="c060L07" type="column" n="L07">以其飲食無節、易聚易積故也、若不用吐下法薬、亦</ab>
+<ab xml:id="c060L08" type="column" n="L08">難效矣</ab>
+<ab xml:id="c060L09" type="column" n="L09">腹、痛若久者、如是下焦伏熱、不當以火灸之、時或暫</ab>
+<ab xml:id="c060L10" type="column" n="L10">愈者、以其熱能宜散故也、然豈可常試耶、如是之類、</ab>
+<pb n="061" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/60"/>
+<ab xml:id="c061R01" type="column" n="R01">當以大黃之属蕩滌後以凉薬調之也</ab>
+<ab xml:id="c061R02" type="column" n="R02">背腹部点灸穴及壮數之多寡照々於論中但灸不</ab>
+<ab xml:id="c061R03" type="column" n="R03">過百壮過百壮而不效者不更灸也</ab>
+<ab xml:id="c061R04" type="column" n="R04"><hi rend="small">金｜示</hi>弊邦人有故則一歳中有月々灸之者月中或重</ab>
+<ab xml:id="c061R05" type="column" n="R05">日而灸之者壮数自百至千自千至萬而得效者多</ab>
+<ab xml:id="c061R06" type="column" n="R06">矣如何<hi rend="small">活｜復</hi>僕之管見未知如何<hi rend="small">金｜問</hi>諸病孰属多耶</ab>
+<ab xml:id="c061R07" type="column" n="R07"><hi rend="small">活｜復</hi>嘗見虚症與熱病最多<hi rend="small">金｜問</hi>貴國服薬中汗吐下何</ab>
+<ab xml:id="c061R08" type="column" n="R08">多用<hi rend="small">活｜答</hi>汗法多用、吐下寧稀<hi rend="small">金｜問</hi>小兒之養育如何<hi rend="small">活｜答</hi></ab>
+<ab xml:id="c061R09" type="column" n="R09">小児、如艸木之長春不假人巧、但慎其飲食而已</ab>
+<ab xml:id="c061R10" type="column" n="R10"><hi rend="small">金｜問</hi>薬一貼之两目、軽重如何<hi rend="small">活｜答</hi>弊邦多用一两重</ab>
+<ab xml:id="c061L01" type="column" n="L01"><hi rend="small">金｜問</hi>味好甘耶<hi rend="small">活｜答</hi>此則天下人皆同<hi rend="small">金｜問</hi>弊邦之人漢華</ab>
+<ab xml:id="c061L02" type="column" n="L02">之薬方直用之則不堪味者有之<hi rend="small">活｜答</hi>脾胃為中州、甘</ab>
+<ab xml:id="c061L03" type="column" n="L03">属脾、如何不喜甘也<hi rend="small">金｜問</hi>理則然也、人物之異、薬法煎</ab>
+<ab xml:id="c061L04" type="column" n="L04">法頗異也、　貴邦如漢華為法方乎<hi rend="small">活｜答</hi>比漢差小其</ab>
+<ab xml:id="c061L05" type="column" n="L05">剤耳<hi rend="small">金｜問</hi>稱秤貴邦與弊邦同耶、分量如何<hi rend="small">活｜答</hi>銭則百</ab>
+<ab xml:id="c061L06" type="column" n="L06">葉為一两、銀則以稱錘量之、　貴国一目即我国十</ab>
+<ab xml:id="c061L07" type="column" n="L07">葉耳<hi rend="small">金｜問</hi>秤两如何<hi rend="small">活｜答</hi>上則一分前則一銭後則一两</ab>
+<ab xml:id="c061L08" type="column" n="L08"><hi rend="small">金｜問</hi>鄙意未解秤两請審　示焉<hi rend="small">活｜答</hi>自上一目計至百</ab>
+<ab xml:id="c061L09" type="column" n="L09">目為一两<hi rend="small">金｜問</hi>然則百目即一两乎<hi rend="small">活｜答</hi>正是<hi rend="small">金｜問</hi>然則明</ab>
+<ab xml:id="c061L10" type="column" n="L10">漢之两目不用耶<hi rend="small">活｜答</hi>明則多用七八戔重</ab>
+<pb n="062" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/61"/>
+<ab xml:id="c062R01" type="column" n="R01"><hi rend="small">海皐｜示</hi>君能知吾輩以何任來于此耶<hi rend="small">金｜復</hi>未審<hi rend="small">海｜示</hi>以　三</ab>
+<ab xml:id="c062R02" type="column" n="R02">使相書室為文字酬應之事<hi rend="small">金｜復</hi>此地駐節之間與</ab>
+<ab xml:id="c062R03" type="column" n="R03">公等當為雅交示　姓名則幸甚<hi rend="small">海｜示</hi>僕姓李号海皐</ab>
+<ab xml:id="c062R04" type="column" n="R04">従事書記彼姓李号濟菴上使書記此人姓柳号醉</ab>
+<ab xml:id="c062R05" type="column" n="R05">雪副使書記<hi rend="small">松齋｜示</hi>此文章封固奈何<hi rend="small">金｜復</hi>習漢華<hi rend="small">松｜示</hi>可</ab>
+<ab xml:id="c062R06" type="column" n="R06">一覽否<hi rend="small">金｜復</hi>足下　姓名如何<hi rend="small">松｜示</hi>僕即医員趙主簿号</ab>
+<ab xml:id="c062R07" type="column" n="R07">松齋<hi rend="small">金｜示</hi>公不識良医活菴氏乎<hi rend="small">松｜示</hi>欲見趙太医問何</ab>
+<ab xml:id="c062R08" type="column" n="R08">事耶<hi rend="small">金｜復</hi>僕頃日為医談故問安否<hi rend="small">松｜示</hi>君亦知医理否</ab>
+<ab xml:id="c062R09" type="column" n="R09"><hi rend="small">金｜復</hi>僕以多病致仕隱於医<hi rend="small">松｜示</hi>君既知医理則亦識九鍼</ab>
+<ab xml:id="c062R10" type="column" n="R10">經<hi rend="small">金｜復</hi>公者鍼医耶僕非鍼醫也</ab>
+<ab xml:id="c062L01" type="column" n="L01">従　東都帰後再会筆語　金峯</ab>
+<ab xml:id="c062L02" type="column" n="L02">暑天無炎蒸之疲、経嶮難千里之馬蹄、而還此地、珍</ab>
+<ab xml:id="c062L03" type="column" n="L03">重萬福、恭候　動定也<hi rend="small">活｜復</hi>僕無事、還到此州、而更得</ab>
+<ab xml:id="c062L04" type="column" n="L04">相奉其德、不浅曷勝忻幸、僕頃接数多医士、面名々</ab>
+<ab xml:id="c062L05" type="column" n="L05">別耳、今留此地数日、當乗船、其間如得頃　枉訪焉、</ab>
+<ab xml:id="c062L06" type="column" n="L06">則何幸如之<hi rend="small">金｜示</hi>荷　盛眷、則鄙人之所願也、明日當</ab>
+<ab xml:id="c062L07" type="column" n="L07">來見、前日与　公、所同居之一屋其齋、在何所耶、太</ab>
+<ab xml:id="c062L08" type="column" n="L08">暑之長路無恙歸乎、如何<hi rend="small">活｜復</hi>君欲見之耶否乎<hi rend="small">金｜示</hi>嚮</ab>
+<ab xml:id="c062L09" type="column" n="L09">者於此房中、通姓名、清談之後厚書盡、故問安否<hi rend="small">活｜復</hi></ab>
+<ab xml:id="c062L10" type="column" n="L10">君與居其齋、相見之事、僕忘却故耳、苦熱以難耐、移</ab>
+<pb n="063" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/62"/>
+<ab xml:id="c063R01" type="column" n="R01">君於他所　舉手指示<hi rend="small">金｜示</hi>朝鮮国之俗字、　公附真字</ab>
+<ab xml:id="c063R02" type="column" n="R02">教諭、則幸甚<hi rend="small">活｜復</hi>此後當如　教耳</ab>
+<ab xml:id="c063R03" type="column" n="R03">示示李書記海皐公　金峯</ab>
+<ab xml:id="c063R04" type="column" n="R04">炎蒸中長路關山、無恙還乎、昨所來候、聞有微恙如何</ab>
+<ab xml:id="c063R05" type="column" n="R05"><hi rend="small">海皐｜復</hi>再奉安否、多感多感、僕非無恙、自路中毒瘧、昨</ab>
+<ab xml:id="c063R06" type="column" n="R06">月幾死堇生、此悶如何、以是昨日、不得與　足下従容</ab>
+<ab xml:id="c063R07" type="column" n="R07">耳<hi rend="small">金｜示</hi>昨所聞于李書記濟菴子、只曰中暑之軽症、明</ab>
+<ab xml:id="c063R08" type="column" n="R08">日病當愈、勿使心不安也、故呈鄙詩一章、　公之今所</ab>
+<ab xml:id="c063R09" type="column" n="R09">告、病甚驚、謹祈保護<hi rend="small">海皐｜復</hi>病甚、實難唱酬、而不可重</ab>
+<ab xml:id="c063R10" type="column" n="R10">違勤意、草々和呈</ab>
+<ab xml:id="c063L01" type="column" n="L01">呈　李書記海皐公　金峯</ab>
+<ab xml:id="c063L02" type="column" n="L02">才子吟毫漢代同、一時班馬動雄風、各天明日重相</ab>
+<ab xml:id="c063L03" type="column" n="L03">憶、只見仙槎入碧空</ab>
+<ab xml:id="c063L04" type="column" n="L04">奉和金峯贈別　海皐</ab>
+<ab xml:id="c063L05" type="column" n="L05">重上禪樓與子同、一蟬何処又秋風、浪華明日雲無</ab>
+<ab xml:id="c063L06" type="column" n="L06">跡、回首瑶岑月滿空</ab>
+<ab xml:id="c063L07" type="column" n="L07"><hi rend="small">金｜示</hi>病中之高和、誠有金石之調、揮筆走龍蛇、多感多</ab>
+<ab xml:id="c063L08" type="column" n="L08">謝、公受病以来、日数幾耶、截瘧之藥未用耶、服藥法</ab>
+<ab xml:id="c063L09" type="column" n="L09">方如何<hi rend="small">海皐｜復</hi>已再痛而症甚重方服柴平湯<hi rend="small">金｜示</hi>活菴</ab>
+<ab xml:id="c063L10" type="column" n="L10">氏療之乎<hi rend="small">海皐｜復</hi>乃医員金氏所命也　即請診察</ab>
+<pb n="064" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/63"/>
+<ab xml:id="c064R01" type="column" n="R01">医員探玄筆語　姓金名徳崙字子潤号探玄</ab>
+<ab xml:id="c064R02" type="column" n="R02">入　江戸時、　貴邦太医、以素問運氣皆棄之云、公</ab>
+<ab xml:id="c064R03" type="column" n="R03">之所見如何<hi rend="small">金｜復</hi>管見未能窮如何<hi rend="small">探｜示</hi>運氣　公亦不</ab>
+<ab xml:id="c064R04" type="column" n="R04">信云耶、文字多間、未能窮云耶<hi rend="small">金｜復</hi>非以間不能窮、唯</ab>
+<ab xml:id="c064R05" type="column" n="R05">僕管見未窮取捨如何耳<hi rend="small">探｜示</hi>僕生好讀医書、而終不能</ab>
+<ab xml:id="c064R06" type="column" n="R06">通見腑臓之明、毎想高名之士一得聞見、今幸奉</ab>
+<ab xml:id="c064R07" type="column" n="R07">明公、今日説話、以破前日疑惑之所、如何<hi rend="small">金｜復</hi>示意実</ab>
+<ab xml:id="c064R08" type="column" n="R08">是大義之切礉、僕亦所願也、敢不陳管見乎、今日及</ab>
+<ab xml:id="c064R09" type="column" n="R09">暮、明日可來見<hi rend="small">為拝礼｜別去</hi><hi rend="small">金｜示</hi>昨所約之金峯也、當医談、</ab>
+<ab xml:id="c064R10" type="column" n="R10">席上呈鄙詩一章<hi rend="small">探｜復</hi>適有緊意、暫留則當於還來去</ab>
+<ab xml:id="c064L01" type="column" n="L01">活菴筆語</ab>
+<ab xml:id="c064L02" type="column" n="L02"><hi rend="small">金｜問</hi>嘗讀李氏本草綱目人参條下、載李言聞人参傳</ab>
+<ab xml:id="c064L03" type="column" n="L03">二巻、僅未見此書、示其畧幸甚<hi rend="small">活｜答</hi>若論人参、無過</ab>
+<ab xml:id="c064L04" type="column" n="L04">数言而止、又何二巻之多耶此所書雖有之、不欲視</ab>
+<ab xml:id="c064L05" type="column" n="L05">也<hi rend="small">金｜問</hi>李時珍嘗云、人参精其書、故審問焉<hi rend="small">活｜答</hi>李氏者、</ab>
+<ab xml:id="c064L06" type="column" n="L06">類俗非大家也<hi rend="small">金｜問</hi>李言聞者、李時珍之先考、著人参</ab>
+<ab xml:id="c064L07" type="column" n="L07">傳二巻、李氏家深藏焉、故公未見也、人参製法如何</ab>
+<ab xml:id="c064L08" type="column" n="L08"><hi rend="small">活｜答</hi>人参或蜜製而終不如生用也<hi rend="small">金｜問</hi>今自　貴邦所将</ab>
+<ab xml:id="c064L09" type="column" n="L09">來之参、蜜製乎生参乎<hi rend="small">活｜答</hi>生耳<hi rend="small">金｜問</hi>湯参云者如何</ab>
+<ab xml:id="c064L10" type="column" n="L10"><hi rend="small">活｜答</hi>湯参云者、採取時以熱湯浸洗耳<hi rend="small">金｜問</hi>其色如何</ab>
+<pb n="065" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/64"/>
+<ab xml:id="c065R01" type="column" n="R01"><hi rend="small">活｜答</hi>若不以熱湯洗之、則色黒也<hi rend="small">金｜問</hi>今自貴邦所将來</ab>
+<ab xml:id="c065R02" type="column" n="R02">之参、熱湯浸洗之外別無製耶、殆似干修製者<hi rend="small">活｜答</hi>人</ab>
+<ab xml:id="c065R03" type="column" n="R03">参味甘小苦、有皺紋頭蘆、分明形状、與凡艸木有異、</ab>
+<ab xml:id="c065R04" type="column" n="R04">若鳳凰之飛鳥、雞奴隷一見輒解之也、何有他製矣</ab>
+<ab xml:id="c065R05" type="column" n="R05"><hi rend="small">金｜問</hi>今如　公之所示、則貴邦所将來者皆湯参耶</ab>
+<ab xml:id="c065R06" type="column" n="R06"><hi rend="small">活｜答</hi>非別有湯参熟参生参之分、初採時以熱湯洗之</ab>
+<ab xml:id="c065R07" type="column" n="R07">而已、生参之名、未嘗不在也、別無他巧法耳、惟因本</ab>
+<ab xml:id="c065R08" type="column" n="R08">性而用之、初採時例以熱湯洗之耳<hi rend="small">金｜問</hi>本草曰、有薄</ab>
+<ab xml:id="c065R09" type="column" n="R09">夫以人参先浸取汁、乃晒乾復售謂之湯参如何</ab>
+<ab xml:id="c065R10" type="column" n="R10"><hi rend="small">活｜答</hi>人<hi rend="small">ニ</hi>用病之品物、豈如此為虚乎、且壮実之人飲</ab>
+<ab xml:id="c065L01" type="column" n="L01">人参汁、豈不病乎、此言皆忘也<hi rend="small">金｜答</hi>人参用盛過麻油</ab>
+<ab xml:id="c065L02" type="column" n="L02">瓦罐、泡淨焙乾、泡淨之義如何<hi rend="small">活｜答</hi>人参無湯泡之法、</ab>
+<ab xml:id="c065L03" type="column" n="L03">只生用<hi rend="small">金｜問</hi>百済人参者、形細而氣味薄於上黨、如何</ab>
+<ab xml:id="c065L04" type="column" n="L04"><hi rend="small">活｜答</hi>不下於上黨<hi rend="small">金｜問</hi>高麗即是遼東、形大而虚軟、不及</ab>
+<ab xml:id="c065L05" type="column" n="L05">百済、実然乎<hi rend="small">活｜答</hi>地不同故然<hi rend="small">金｜問</hi>新羅者如何<hi rend="small">活｜答</hi>新羅</ab>
+<ab xml:id="c065L06" type="column" n="L06">者、即高麗無間<hi rend="small">金｜問</hi>公此草根、為何耶　示吉野人参</ab>
+<ab xml:id="c065L07" type="column" n="L07"><hi rend="small">活｜答</hi>甚能似人参不能審<hi rend="small">金｜問</hi>所産于弊邦之人参也、貴</ab>
+<ab xml:id="c065L08" type="column" n="L08">壌之人参、採取、則如此色乎<hi rend="small">微笑而｜不答</hi><hi rend="small">金｜問</hi>公此艸何名、</ab>
+<ab xml:id="c065L09" type="column" n="L09">貴壌有之耶　示术<hi rend="small">活｜答</hi>此艸藿香乎<hi rend="small">金｜問</hi>此艸為何耶<hi rend="small">示｜百</hi></ab>
+<ab xml:id="c065L10" type="column" n="L10"><unclear>日根</unclear><hi rend="small">活｜答</hi>此是鳳尾草乎、不能審也<hi rend="small">金｜示</hi>不顧疲労、侍高筵</ab>
+<pb n="066" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/65"/>
+<ab xml:id="c066R01" type="column" n="R01"><unclear>咫</unclear>天涯萬里之別、遺念以難堪也<hi rend="small">活｜復</hi>僕亦如　公矣、一</ab>
+<ab xml:id="c066R02" type="column" n="R02">別之後、音信難通、可不恨悵耶、公得間則<unclear>明</unclear>日<unclear>更來</unclear></ab>
+<ab xml:id="c066R03" type="column" n="R03">席上奉　活菴公　金峯</ab>
+<ab xml:id="c066R04" type="column" n="R04">相逢池水更通神、復値郢詞離曲新、淑氣自南秋未</ab>
+<ab xml:id="c066R05" type="column" n="R05">老、仙郎明日乘舟人</ab>
+<ab xml:id="c066R06" type="column" n="R06">奉酬　金峯　韻　活菴</ab>
+<ab xml:id="c066R07" type="column" n="R07">知　君術業叶於神、袖裏靑囊砭石新、今世誰知眞</ab>
+<ab xml:id="c066R08" type="column" n="R08">國手、可憐着作等閒人</ab>
+<ab xml:id="c066R09" type="column" n="R09">謹呈　良医活菴趙公書　金峯</ab>
+<ab xml:id="c066R10" type="column" n="R10">嚮者日々到　賓館、深受　眷厚、人々爭先而見之、</ab>
+<ab xml:id="c066L01" type="column" n="L01">僕最　教誨懇懇、論所未傳導所未及也、古不云</ab>
+<ab xml:id="c066L02" type="column" n="L02">乎、盛世之人民、嬉遊于光天化日之下、方今　星</ab>
+<ab xml:id="c066L03" type="column" n="L03">雲召祥、萬邦清治、文華盛也、人物厚也、海外海內、</ab>
+<ab xml:id="c066L04" type="column" n="L04">皆恭敬之交也、今年</ab>
+<ab xml:id="c066L05" type="column" n="L05">兩邦、有　盛礼之親、因茲　公等逐　信使、遠渡海</ab>
+<ab xml:id="c066L06" type="column" n="L06">濵、征旆　綠袍、皆命世之才、而君子之人也、蒙以</ab>
+<ab xml:id="c066L07" type="column" n="L07">太平之　恩波、無際無極矣、如　予淺才小人、棲高</ab>
+<ab xml:id="c066L08" type="column" n="L08">遐得聞道也、夫習小邑而不觀　大都者、未知文物</ab>
+<ab xml:id="c066L09" type="column" n="L09">之所美、局近規而不攬宏綱者未得造化<unclear>之</unclear><gap reason="illegible"/>妙、<unclear>況</unclear></ab>
+<ab xml:id="c066L10" type="column" n="L10">人與君子乎、然　公之　博愛、以予爲可　教、辱</ab>
+<pb n="067" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/66"/>
+<ab xml:id="c067R01" type="column" n="R01">以医術之深淵于逆旅于僕、豈不感觸乎、歷年之所</ab>
+<ab xml:id="c067R02" type="column" n="R02">疑、盡研窮、誠如大寐之頓覺也、倍信　公之<gap reason="illegible"/><unclear>懷</unclear>之</ab>
+<ab xml:id="c067R03" type="column" n="R03">殷、而医之精妙也、公謬稱僕医足以医国矣、慚愧</ab>
+<ab xml:id="c067R04" type="column" n="R04">汗流不知所言、嗚呼　公之於史扁之術、審且盡矣</ab>
+<ab xml:id="c067R05" type="column" n="R05">博之於文、約之於実、當機　制變、因有　官命</ab>
+<ab xml:id="c067R06" type="column" n="R06">官命　賜　良之字、而遙來</ab>
+<ab xml:id="c067R07" type="column" n="R07">桑域、公者是万世之衡鑒矣、非吾儕小人之所及</ab>
+<ab xml:id="c067R08" type="column" n="R08">也、夫世之言医者多矣、自軒岐以來、諸子百家、立言</ab>
+<ab xml:id="c067R09" type="column" n="R09">設論、豈止數十家哉、雖然發明斯道、以爲後世之法</ab>
+<ab xml:id="c067R10" type="column" n="R10">者、才不滿十人、仲景劉張朱李耳、公兼爲、公之臨</ab>
+<ab xml:id="c067L01" type="column" n="L01">此　都、千載一遇、若意有所思而不言、何時質問于</ab>
+<ab xml:id="c067L02" type="column" n="L02">公　教言不顧陸於支離、不堪感佩、取叙、唯以　垂諒、</ab>
+<ab xml:id="c067L03" type="column" n="L03">謹呈鄙言、伏祈千萬　丙照不宣</ab>
+<ab xml:id="c067L04" type="column" n="L04">奉　送別　金峯</ab>
+<ab xml:id="c067L05" type="column" n="L05">昨祖秋風初渡河間　君明日唱離歌、對今一語兩</ab>
+<ab xml:id="c067L06" type="column" n="L06">行淚、無那歸舟万里波　戊辰七月</ab>
+<ab xml:id="c067L07" type="column" n="L07">謹奉復　金峯百太醫</ab>
+<ab xml:id="c067L08" type="column" n="L08">公昨日　枉臨、今又以書　來慰、其情可謂至矣、不</ab>
+<ab xml:id="c067L09" type="column" n="L09">勝忻忻、但　言辭之間、過獎至此、令人不<gap reason="illegible"/><gap reason="illegible"/>心、僕</ab>
+<ab xml:id="c067L10" type="column" n="L10">僻箕邦一腐仗、論其術與文、不足以齒論於古人</ab>
+<pb n="068" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/67"/>
+<ab xml:id="c068R01" type="column" n="R01">一万一、而對稱譽窮、爲　公赧然也、惠但多而在</ab>
+<ab xml:id="c068R02" type="column" n="R02">情不在物、何其　眷念若是、尤爲感二</ab>
+<ab xml:id="c068R03" type="column" n="R03">奉和　金峯韻</ab>
+<ab xml:id="c068R04" type="column" n="R04">樓船十二泝長河、鼓角聲中雜櫓歌、更見金峯明日</ab>
+<ab xml:id="c068R05" type="column" n="R05">去、昭前浩々万章波</ab>
+<ab xml:id="c068R06" type="column" n="R06">呈　矩汀朴学士案下　金峯</ab>
+<ab xml:id="c068R07" type="column" n="R07">曲笠東移奎偉勳、輔行千客孰如　君、風流自耐起</ab>
+<ab xml:id="c068R08" type="column" n="R08">詞格、康樂由來有異聞</ab>
+<ab xml:id="c068R09" type="column" n="R09">奉次　金峯韻　矩汀</ab>
+<ab xml:id="c068R10" type="column" n="R10">麟臺無意羨奇勳、天外神受付与　君、山水樓臺桑</ab>
+<ab xml:id="c068L01" type="column" n="L01">佛懈、彩雲笙鶴駐帆聞</ab>
+<ab xml:id="c068L02" type="column" n="L02">呈　李書記濟著公　金峯</ab>
+<ab xml:id="c068L03" type="column" n="L03">龍昂西帰万里餘、東方鳳著百篇書、詩神若吐胸中</ab>
+<ab xml:id="c068L04" type="column" n="L04">墨、海上誰傳飛飛美譽</ab>
+<ab xml:id="c068L05" type="column" n="L05">奉和　金峯韻　濟著</ab>
+<ab xml:id="c068L06" type="column" n="L06">瑤花隨処想秦餘、滄海帰程有草書、山水烟靈浸古</ab>
+<ab xml:id="c068L07" type="column" n="L07">意、喜　君能擅鳳毛譽</ab>
+<ab xml:id="c068L08" type="column" n="L08">奉　柳書記醉雪公　金峯</ab>
+<ab xml:id="c068L09" type="column" n="L09">事已黃門發棹歌、班簪西向意如何、遙知<unclear>万</unclear>里帰家</ab>
+<ab xml:id="c068L10" type="column" n="L10"><gap reason="illegible"/>、應有攜琴阿<unclear>紋</unclear>和</ab>
+<pb n="069" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/68"/>
+<ab xml:id="c069R01" type="column" n="R01">和贈　金峯　醉雪</ab>
+<ab xml:id="c069R02" type="column" n="R02">汀雲漠々雨微々、徒倚禪樓對落暉、萬里流波天共</ab>
+<ab xml:id="c069R03" type="column" n="R03">遠、一詩珍重送人帰</ab>
+<ab xml:id="c069R04" type="column" n="R04">桑韓鏘鏗錄卷醫談　終</ab>
+<ab xml:id="c069R05" type="column" n="R05">寛延紀元戊辰冬十一月　皇都　書林圓屋清兵衞櫻行</ab>
+<ab xml:id="c069L01" type="column" n="L01">刊<hi rend="small">刊</hi>鏘鏗錄跋</ab>
+<ab xml:id="c069L02" type="column" n="L02">韓客應酬、以之所<unclear>輯</unclear><hi rend="small">スル</hi>詩文郎</ab>
+<ab xml:id="c069L03" type="column" n="L03"><unclear>姓</unclear><hi rend="small">トメ</hi>、而此編<hi rend="small">編</hi><hi rend="small">ヤ</hi>、載<hi rend="small">テ二</hi>至所<hi rend="small">ヲレレ</hi>見<hi rend="small">ル</hi>不<hi rend="small">レ</hi></ab>
+<ab xml:id="c069L04" type="column" n="L04">可<hi rend="small">トセ二</hi><unclear>概</unclear>宗<hi rend="small">シレ</hi>、<unclear>詠</unclear>字百筆、桑韓</ab>
+<ab xml:id="c069L05" type="column" n="L05"><unclear>消</unclear><hi rend="small">スレ</hi><unclear>好</unclear><hi rend="small">好<hi rend="small">ヨミシ</hi></hi>、勝會<hi rend="small">會</hi>形<hi rend="small">ニ</hi>得<hi rend="small">テニ</hi>際、歡<hi rend="small">ヲ</hi>以數</ab>
+<pb n="070" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/69"/>
+<ab xml:id="c070R01" type="column" n="R01">何<hi rend="small">ノ</hi>其<hi rend="small">レ</hi>盛<hi rend="small"><hi rend="small">サカンナルヤ</hi></hi>也、出丹<unclear>之</unclear>言<hi rend="small">言</hi>於才<hi rend="small">テ</hi></ab>
+<ab xml:id="c070R02" type="column" n="R02">漫<hi rend="small">ム二</hi>索<hi rend="small">カ</hi>擇<hi rend="small">ヲ一</hi>、余<hi rend="small">余</hi>、唯謄錄<hi rend="small">メ</hi>而附<hi rend="small">スルノミレ</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c070R03" type="column" n="R03">可、何<hi rend="small">ノ</hi>擇<hi rend="small"><hi rend="small">ト</hi>云<hi rend="small">フカ</hi></hi>之有<hi rend="small">ラン</hi></ab>
+<ab xml:id="c070R04" type="column" n="R04">寛延戊辰冬至石雲<unclear>庵</unclear><unclear>叟</unclear>題</ab>
+<ab xml:id="c070L01" type="column" n="L01">廣文堂藏板目錄</ab>
+<ab xml:id="c070L02" type="column" n="L02">汪南明文選評林　汪道昆著</ab>
+<ab xml:id="c070L03" type="column" n="L03">滄溟文選補註　李攀龍著</ab>
+<ab xml:id="c070L04" type="column" n="L04">滄溟尺牘<hi rend="small">續編</hi>　同前</ab>
+<ab xml:id="c070L05" type="column" n="L05">李滄溟詩集　同前</ab>
+<ab xml:id="c070L06" type="column" n="L06">俞仲尉尺牘　允文　著</ab>
+<ab xml:id="c070L07" type="column" n="L07">宛委餘編　王世貞著</ab>
+<ab xml:id="c070L08" type="column" n="L08">林塾明月篇<hi rend="small">附錄東涯先生近作詩文｜仲秋作毎年板行</hi></ab>
+<ab xml:id="c070L09" type="column" n="L09">大學定本釋義　古義堂藏板　發行</ab>
+<ab xml:id="c070L10" type="column" n="L10">桑韓鏘鏗錄<hi rend="small">朝鮮人醫談｜唱和十三家集</hi>　出來</ab>
+<ab xml:id="c070L11" type="column" n="L11">外臺秘要<hi rend="small">全部四十卷｜養壽院藏板</hi>　發行</ab>
+<ab xml:id="c070L12" type="column" n="L12">金匱玉函經<hi rend="small">全部八卷｜美成堂藏板</hi>　發行</ab>
+<ab xml:id="c070L13" type="column" n="L13">文徵明詩帖尺牘　石刻</ab>
+<ab xml:id="c070L14" type="column" n="L14">唐李邕福清帖　石刻</ab>
+<ab xml:id="c070L15" type="column" n="L15">歐陽恂曾娥碑銘　石刻</ab>
+<ab xml:id="c070L16" type="column" n="L16">祝枝山飲中八仙歌　石刻</ab>
+<ab xml:id="c070L17" type="column" n="L17">趙子昻歸田賦　石刻</ab>
+<ab xml:id="c070L18" type="column" n="L18">文徵明赤壁賦</ab>
+<ab xml:id="c070L19" type="column" n="L19">京都書林　圓屋清兵衞</ab>
+<pb n="071" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/70"/>
+<ab xml:id="c071R01" type="column" n="R01">何<hi rend="small">ノ</hi>其<hi rend="small">レ</hi>盛<hi rend="small"><hi rend="small">サカンナルヤ</hi></hi>也、出丹<unclear>之</unclear>言<hi rend="small">言</hi>於才<hi rend="small">テ</hi></ab>
+<ab xml:id="c071R02" type="column" n="R02">漫<hi rend="small">ム二</hi>索<hi rend="small">カ</hi>擇<hi rend="small">ヲ一</hi>、余<hi rend="small">余</hi>、唯謄錄<hi rend="small">メ</hi>而附<hi rend="small">スルノミレ</hi>之<hi rend="small">ヲ</hi></ab>
+<ab xml:id="c071R03" type="column" n="R03">可、何<hi rend="small">ノ</hi>擇<hi rend="small"><hi rend="small">ト</hi>云<hi rend="small">フカ</hi></hi>之有<hi rend="small">ラン</hi></ab>
+<ab xml:id="c071R04" type="column" n="R04">寛延戊辰冬至石雲<unclear>庵</unclear><unclear>叟</unclear>題</ab>
+<ab xml:id="c071L01" type="column" n="L01">廣文堂藏板目錄</ab>
+<ab xml:id="c071L02" type="column" n="L02">汪南明文選評林　汪道昆著</ab>
+<ab xml:id="c071L03" type="column" n="L03">滄溟文選補註　李攀龍著</ab>
+<ab xml:id="c071L04" type="column" n="L04">滄溟尺牘<hi rend="small">續編</hi>　同前</ab>
+<ab xml:id="c071L05" type="column" n="L05">李滄溟詩集　同前</ab>
+<ab xml:id="c071L06" type="column" n="L06">俞仲尉尺牘　允文　著</ab>
+<ab xml:id="c071L07" type="column" n="L07">宛委餘編　王世貞著</ab>
+<ab xml:id="c071L08" type="column" n="L08">林塾明月篇<hi rend="small">附錄東涯先生近作詩文｜仲秋作毎年板行</hi></ab>
+<ab xml:id="c071L09" type="column" n="L09">大學定本釋義　古義堂藏板　發行</ab>
+<ab xml:id="c071L10" type="column" n="L10">桑韓鏘鏗錄<hi rend="small">朝鮮人醫談｜唱和十三家集</hi>　出來</ab>
+<ab xml:id="c071L11" type="column" n="L11">外臺秘要<hi rend="small">全部四十卷｜養壽院藏板</hi>　發行</ab>
+<ab xml:id="c071L12" type="column" n="L12">金匱玉函經<hi rend="small">全部八卷｜美成堂藏板</hi>　發行</ab>
+<ab xml:id="c071L13" type="column" n="L13">文徵明詩帖尺牘　石刻</ab>
+<ab xml:id="c071L14" type="column" n="L14">唐李邕福清帖　石刻</ab>
+<ab xml:id="c071L15" type="column" n="L15">歐陽恂曾娥碑銘　石刻</ab>
+<ab xml:id="c071L16" type="column" n="L16">祝枝山飲中八仙歌　石刻</ab>
+<ab xml:id="c071L17" type="column" n="L17">趙子昻歸田賦　石刻</ab>
+<ab xml:id="c071L18" type="column" n="L18">文徵明赤壁賦</ab>
+<ab xml:id="c071L19" type="column" n="L19">京都書林　圓屋清兵<gap reason="illegible"/></ab>
+<pb n="072" facs="https://kokusho.nijl.ac.jp/biblio/300055465/canvas/71"/></div></body></text></TEI>
