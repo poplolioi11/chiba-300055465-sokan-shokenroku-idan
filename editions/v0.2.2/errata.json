@@ -1,0 +1,32 @@
+{
+  "base_version": "0.2.1",
+  "version": "0.2.2",
+  "base_version_doi": "10.5281/zenodo.25465202",
+  "concept_doi": "10.5281/zenodo.25465152",
+  "base_archive_sha256": "6c80f31622dd36316d666afe3d17ab956a0690ad2dd932f041b643fc6505a414",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted AI review of the cited locations with earlier readings visible. Not human verified.",
+  "position_convention": "Unicode code points from zero in the marked unit of the earlier text. End excluded. Approximate image bounds in pixels, [left, top, right, bottom].",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 66,
+      "unit": "066R08",
+      "start": 5,
+      "end": 6,
+      "before": "着",
+      "after": "看",
+      "decision": "採用",
+      "reason": "頂部有斜撇，下面短橫接長橫，左撇貫穿橫畫，下見目框。按此處筆形取看。",
+      "source_image_sha256": "c6e7b82cf7f2b46222b55668cc1943c1cc4d5640b7c7c66aabd9ea4495c8536f",
+      "source_image": "https://kokusho.nijl.ac.jp/api/iiif/300055465/v4/CBUL/CBUL-11082/CBUL-11082-00065.tif/full/4800,/0/default.jpg",
+      "bbox_xyxy": [
+        3007,
+        689,
+        3205,
+        3123
+      ],
+      "bbox_image_sha256": "c6e7b82cf7f2b46222b55668cc1943c1cc4d5640b7c7c66aabd9ea4495c8536f"
+    }
+  ]
+}
